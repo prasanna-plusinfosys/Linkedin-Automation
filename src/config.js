@@ -1,0 +1,35 @@
+require('dotenv').config();
+
+module.exports = {
+  database: {
+    host: process.env.DB_HOST || 'localhost',
+    port: process.env.DB_PORT || 5432,
+    database: process.env.DB_NAME || 'linkedin_automation',
+    user: process.env.DB_USER || 'postgres',
+    password: process.env.DB_PASSWORD || 'postgres',
+  },
+  ollama: {
+    baseURL: process.env.OLLAMA_BASE_URL || 'http://localhost:11434',
+    model: process.env.OLLAMA_MODEL || 'llama3.1:8b',
+    timeout: 60000,
+  },
+  linkedin: {
+    email: process.env.LINKEDIN_EMAIL,
+    password: process.env.LINKEDIN_PASSWORD,
+  },
+  automation: {
+    dailyMessageLimit: parseInt(process.env.DAILY_MESSAGE_LIMIT || '20'),
+    messagesPerHour: parseInt(process.env.MESSAGES_PER_HOUR || '5'),
+    maxSessionDuration: 7200000, // 2 hours
+    breakFrequency: 900000, // 15 min
+    debug: process.env.DEBUG === 'true',
+  },
+  delays: {
+    minBetweenActions: 800,
+    maxBetweenActions: 3000,
+    minBetweenMessages: 30000,
+    maxBetweenMessages: 60000, // Reduced for testing
+    sessionBreakMin: 300000,
+    sessionBreakMax: 600000,
+  },
+};

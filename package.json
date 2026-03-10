@@ -1,0 +1,27 @@
+{
+  "name": "automation",
+  "version": "1.0.0",
+  "description": "LinkedIn message automation with Ollama and PostgreSQL",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "start-real": "node src/index-real.js",
+    "debug-snapshot": "node src/utils/debugSnapshot.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "setup-db": "node src/database/setup.js",
+    "dev": "node src/index.js"
+  },
+  "keywords": ["linkedin", "automation", "ollama", "postgresql"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@ai-sdk/openai": "^3.0.41",
+    "ai": "^6.0.116",
+    "zod": "^4.3.6",
+    "pg": "^8.11.0",
+    "dotenv": "^16.0.3",
+    "uuid": "^9.0.0",
+    "winston": "^3.11.0"
+  }
+}
