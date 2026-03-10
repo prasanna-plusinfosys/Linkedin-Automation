@@ -2,15 +2,44 @@
 
 Automate LinkedIn message sending with local Ollama LLM, PostgreSQL tracking, and Vercel agent-browser.
 
-## Current Status: Prototype Phase 🚀
+## Current Status: Phase 1.9 & 2.0 Complete 🚀
 
-This is a basic prototype with core functionality:
-- ✅ Database schema for contacts and messages
-- ✅ Ollama integration for message generation
-- ✅ Anti-blocking delays and rate limiting
-- ✅ Session tracking and logging
-- ⏳ Browser automation (basic structure)
-- ⏳ Advanced pagination handling
+This project has evolved into a fully functional automation suite:
+- ✅ **Database Tracking**: PostgreSQL logs all contacts and messages.
+- ✅ **Ollama Personalization**: Unique messages generated per contact.
+- ✅ **Real Browser Mode**: Connects to Chrome (port 9222) via CDP.
+- ✅ **Robust Parsing**: Dual-parser handles both LinkedIn buttons and link-based message triggers.
+- ✅ **Human-Like Typing**: Advanced simulation with word-by-word typing, rhythmic pauses, and simulated typos/fixes.
+- ✅ **Anti-Blocking**: Random delays and rate limiting built-in.
+
+---
+
+## Real Browser Automation
+
+### 1. Prerequisites
+- **Chrome** running with Remote Debugging:
+  ```bash
+  chrome.exe --remote-debugging-port=9222
+  ```
+- **Login**: Navigate to LinkedIn and log in manually in that Chrome instance.
+
+### 2. Usage
+```bash
+# First, capture a snapshot of your network page
+agent-browser --cdp 9222 snapshot -i > doc4.md
+
+# Run the real browser automation
+npm run start-real
+```
+
+### 3. Safety & Human Presence
+The automation now mimics human behavior using the following strategies:
+- **Rhythmic Typing**: Instead of pasting text, it types word-by-word with 200-600ms pauses.
+- **Thinking Pauses**: Longer delays (0.8-1.5s) after punctuation marks.
+- **Natural Errors**: 5% chance of making a typo, followed by a "confused" pause, backspacing, and correcting.
+- **Dynamic Interaction**: It finds "Close" or "Dismiss" buttons after sending to reset the UI state.
+
+---
 
 ## Tech Stack
 
