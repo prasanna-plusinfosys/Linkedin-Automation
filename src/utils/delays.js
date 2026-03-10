@@ -59,11 +59,19 @@ async function sessionBreak() {
   await randomDelay(sessionBreakMin, sessionBreakMax);
 }
 
+/**
+ * Delay for typing a single character (simulates human keystroke speed)
+ */
+async function randomTypingDelay() {
+  await randomDelay(80, 250);
+}
+
 module.exports = {
   randomDelay,
   delayBetweenActions,
   delayBetweenMessages,
   delayPageLoad,
   delayTyping,
+  randomTypingDelay,
   sessionBreak,
 };

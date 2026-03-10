@@ -22,6 +22,10 @@ const browserTool = tool({
         timeout: 30000,
       });
       
+      if (output) {
+        logger.info(`📄 Browser output: ${output.trim().substring(0, 200).replace(/\n/g, ' ')}${output.length > 200 ? '...' : ''}`);
+      }
+      
       // Add delay after action
       await delayBetweenActions();
       

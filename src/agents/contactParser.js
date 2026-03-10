@@ -13,35 +13,66 @@ function parseSnapshot(snapshotText) {
     return contacts;
   }
   
-  // Refined pattern to match message buttons
-  const messageButtonPattern = /button\s+"Send a message to ([^"]+)"\s+\[ref=(e\d+)\]/gm;
-  
-  let match;
   const contactMap = {};
-  
-  while ((match = messageButtonPattern.exec(snapshotText)) !== null) {
-    const contactName = match[1].trim();
-    const ref = match[2].trim();
+
+  // Pattern A: Traditional "Send a message to [Name]" button
+  const buttonPattern = /button\s+"Send a message to ([^"]+)"\s+\[ref=(e\d+)\]/gm;
+  let match;
+  while ((match = buttonPattern.exec(snapshotText)) !== null) {
+    const name = match[1].trim();
+    if (!contactMap[name]) {
+      contactMap[name] = { name, messageButtonRef: match[2], headline: 'LinkedIn Connection' };
+    }
+  }
+
+  // Pattern B: New style "- link "Name" [ref=eX]" followed by "- link "Message" [ref=eY]"
+  // This usually appears in the "Manage Connections" list
+  const lines = snapshotText.split('\n');
+  for (let i = 0; i < lines.length - 1; i++) {
+    const currentLine = lines[i].trim();
+    const nextLine = lines[i+1]?.trim() || '';
     
-    // Extract headline by looking for the link containing the name and occupation
-    const escapedName = contactName.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    // Flexible pattern to handle encoding variations of "Member's" and different quotes
-    const headlinePattern = new RegExp(
+    const nameMatch = currentLine.match(/^-?\s*link\s+"([^"]+)"\s+\[ref=(e\d+)\]/);
+    const messageMatch = nextLine.match(/^-?\s*link\s+"Message"\s+\[ref=(e\d+)\]/);
+
+    if (nameMatch && messageMatch) {
+      const name = nameMatch[1].trim();
+      // Filter out common UI elements that aren't names
+      if (name.length > 3 && !['Message', 'Connect', 'Follow', 'About', 'Jobs'].includes(name)) {
+         if (!contactMap[name]) {
+            contactMap[name] = { name, messageButtonRef: messageMatch[1], headline: 'LinkedIn Connection' };
+         }
+      }
+    }
+  }
+
+  // Final Step: Refine headlines for all found contacts
+  Object.values(contactMap).forEach(contact => {
+    const escapedName = contact.name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    
+    // Strategy 1: Look for "Member's occupation" pattern
+    const memberPattern = new RegExp(
       `link "Member.*?name ${escapedName}.*?Member.*?occupation\\s+([^\\n|"]+?)(?=\\"|\\||\\n|Member|time|$)`,
       'is'
     );
-    
-    const headlineMatch = headlinePattern.exec(snapshotText);
-    const headline = headlineMatch ? headlineMatch[1].trim() : 'LinkedIn Connection';
-    
-    if (!contactMap[contactName]) {
-      contactMap[contactName] = {
-        name: contactName,
-        messageButtonRef: ref,
-        headline: headline
-      };
+    const memberMatch = memberPattern.exec(snapshotText);
+    if (memberMatch) {
+      contact.headline = memberMatch[1].trim();
+      return;
     }
-  }
+
+    // Strategy 2: Look for a link that starts with the name and contains a pipe or is very long
+    // Format: - link "Name Headline" [ref=eX]
+    const combinedPattern = new RegExp(
+      `- link "(${escapedName}\\s+[^"]+)"\\s+\\[ref=e\\d+\\]`,
+      'i'
+    );
+    const combinedMatch = combinedPattern.exec(snapshotText);
+    if (combinedMatch) {
+      // Remove the name part to get the headline
+      contact.headline = combinedMatch[1].replace(new RegExp(`^${escapedName}\\s+`, 'i'), '').trim();
+    }
+  });
   
   const results = Object.values(contactMap);
   logger.info(`✓ Parsed ${results.length} contacts from snapshot`);
@@ -108,8 +139,49 @@ function getUserConfirmation() {
 }
 
 /**
+ * Simulation of human typing using multiple keyboard commands
+ * Includes word-by-word typing, typos, and corrections
+ */
+async function executeHumanTyping(message, browserTool) {
+  const { randomDelay } = require('../utils/delays');
+  const words = message.split(' ');
+  
+  for (let i = 0; i < words.length; i++) {
+    const word = words[i];
+    
+    // Randomly introduce a typo (5% chance)
+    const shouldMakeTypo = Math.random() < 0.05 && word.length > 3;
+    
+    if (shouldMakeTypo) {
+      // Create a typo by replacing the last character
+      const typoWord = word.substring(0, word.length - 1) + String.fromCharCode(97 + Math.floor(Math.random() * 26));
+      await browserTool.execute({ command: `keyboard type "${typoWord}"` });
+      await randomDelay(500, 1500); // Pause in "confusion"
+      
+      // Fix: Backspace and type correct char
+      await browserTool.execute({ command: `press Backspace` });
+      await randomDelay(200, 500);
+      await browserTool.execute({ command: `keyboard type "${word.slice(-1)}"` });
+    } else {
+      await browserTool.execute({ command: `keyboard type "${word}"` });
+    }
+
+    // Add space after word
+    if (i < words.length - 1) {
+      await browserTool.execute({ command: `keyboard type " "` });
+    }
+
+    // Pause between words (longer after punctuation)
+    const isEndofSentence = /[.!?]$/.test(word);
+    const pauseMin = isEndofSentence ? 800 : 200;
+    const pauseMax = isEndofSentence ? 1800 : 600;
+    await randomDelay(pauseMin, pauseMax);
+  }
+}
+
+/**
  * Execute browser commands to send message to a contact
- * Follows the flow: Click Message -> Type -> Control+Enter -> Close
+ * Follows the flow: Click Message -> Human Typing -> Control+Enter -> Close
  */
 async function executeMessageSend(contact, message, browserTool) {
   try {
@@ -120,10 +192,9 @@ async function executeMessageSend(contact, message, browserTool) {
     await browserTool.execute({ command: `click @${contact.messageButtonRef}` });
     await delayBetweenActions();
     
-    // Step 2: Use keyboard to type the message
-    // Note: Typing directly after click assumes focus is in the textbox
-    logger.info(`  2️⃣ Typing message...`);
-    await browserTool.execute({ command: `keyboard type "${message}"` });
+    // Step 2: Use human-like keyboard typing
+    logger.info(`  2️⃣ Typing message with human-like rhythm...`);
+    await executeHumanTyping(message, browserTool);
     await delayBetweenActions();
     
     // Step 3: Press Control+Enter to send
