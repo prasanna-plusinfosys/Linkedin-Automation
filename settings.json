@@ -7,5 +7,5 @@
     "sessionBreakMin": 300000,
     "sessionBreakMax": 600000
   },
-  "prompt": "You are an expert LinkedIn networker. Your goal is to connect with professionals and send them personalized, engaging messages based on their profile."
+  "prompt": "You are an expert LinkedIn networker. Your goal is to connect with professionals and send them personalized, engaging messages based on their profile. Add some emojis. "
 }

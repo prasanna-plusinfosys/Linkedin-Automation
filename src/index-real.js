@@ -35,6 +35,13 @@ async function main() {
     logger.info('\n📄 Loading snapshot from doc4.md...');
     const snapshotContent = loadSnapshotFromFile('doc4.md');
     
+    try {
+      logger.info('\n📸 Taking initial screenshot of the browser state...');
+      require('child_process').execSync('npx agent-browser --cdp 9222 screenshot out.png', { stdio: 'ignore' });
+    } catch (e) {
+      logger.warn('Failed to take initial screenshot', e.message);
+    }
+    
     if (!snapshotContent) {
       throw new Error('Could not load snapshot. Make sure to run: agent-browser --cdp 9222 snapshot -i > doc4.md');
     }

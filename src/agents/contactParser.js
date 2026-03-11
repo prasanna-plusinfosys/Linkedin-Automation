@@ -192,6 +192,13 @@ async function executeMessageSend(contact, message, browserTool) {
     await browserTool.execute({ command: `click @${contact.messageButtonRef}` });
     await delayBetweenActions();
     
+    try {
+      logger.info(`  📸 Taking screenshot of message popup...`);
+      require('child_process').execSync('npx agent-browser --cdp 9222 screenshot out.png', { stdio: 'ignore' });
+    } catch (e) {
+      logger.debug('Failed to take screenshot', e.message);
+    }
+
     // Step 2: Use human-like keyboard typing
     logger.info(`  2️⃣ Typing message with human-like rhythm...`);
     await executeHumanTyping(message, browserTool);
@@ -208,16 +215,30 @@ async function executeMessageSend(contact, message, browserTool) {
     
     // Look for close/dismiss buttons
     // Common patterns: "Close your conversation", "Dismiss", or buttons near the top
-    const closeMatch = popupSnapshot.match(/button\s+"(?:Close|Dismiss)[^"]*"\s+\[ref=(e\d+)\]/i) || 
-                      popupSnapshot.match(/button\s+"[^"]*conversation"[^[]*\[ref=(e\d+)\]/i);
+    const closeMatch = popupSnapshot.match(/(?:button|link|svg|div|span)\s+"[^"]*(?:Close|Dismiss)[^"]*"\s+\[ref=(e\d+)\]/i) || 
+                      popupSnapshot.match(/(?:button|link|svg)\s+"(?:Close|Dismiss)"\s+\[ref=(e\d+)\]/i) ||
+                      popupSnapshot.match(/(?:button|link)\s+"[^"]*conversation"[^\]]*\[ref=(e\d+)\]/i) ||
+                      popupSnapshot.match(/\[ref=(e\d+)\][^|]*?(?:Close|Dismiss)/i); // Fallback to any ref followed by close/dismiss
     
     if (closeMatch) {
       const closeRef = closeMatch[1];
       logger.info(`  5️⃣ Clicking close button (@${closeRef})`);
       await browserTool.execute({ command: `click @${closeRef}` });
     } else {
-      logger.warn('  ⚠️ Could not find close button, attempting to press Escape');
+      logger.warn('  ⚠️ Could not find close button, attempting to press Escape multiple times');
       await browserTool.execute({ command: 'press Escape' });
+      await delayBetweenActions();
+      await browserTool.execute({ command: 'press Escape' });
+      await delayBetweenActions();
+      await browserTool.execute({ command: 'press Escape' });
+    }
+    
+    await delayBetweenActions();
+    try {
+      logger.info(`  📸 Taking screenshot after closing popup...`);
+      require('child_process').execSync('npx agent-browser --cdp 9222 screenshot out.png', { stdio: 'ignore' });
+    } catch (e) {
+      logger.debug('Failed to take screenshot', e.message);
     }
     
     logger.info(`✅ Message sequence completed for ${contact.name}`);

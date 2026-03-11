@@ -139,7 +139,7 @@ export default function LiveView() {
           <div className="px-4 py-3 border-b border-neutral-800 bg-neutral-900/50">
             <span className="text-sm font-medium text-neutral-400">Terminal Output</span>
           </div>
-          <div className="flex-1 p-4 overflow-y-auto min-h-[400px] text-sm text-neutral-300 space-y-1">
+          <div className="max-h-[500px] h-full overflow-y-auto p-4 text-sm text-neutral-300 space-y-1">
             {logs.map((log, i) => {
               // Simple color coding based on log content
               let color = 'text-neutral-300';
