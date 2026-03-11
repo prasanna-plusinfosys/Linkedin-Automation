@@ -1,4 +1,16 @@
 require('dotenv').config();
+const fs = require('fs');
+const path = require('path');
+
+const userSettingsPath = path.join(__dirname, '..', 'settings.json');
+let userSettings = {};
+if (fs.existsSync(userSettingsPath)) {
+  try {
+    userSettings = JSON.parse(fs.readFileSync(userSettingsPath, 'utf8'));
+  } catch (err) {
+    console.error('Error reading settings.json', err);
+  }
+}
 
 module.exports = {
   database: {
@@ -12,6 +24,7 @@ module.exports = {
     baseURL: process.env.OLLAMA_BASE_URL || 'http://localhost:11434',
     model: process.env.OLLAMA_MODEL || 'llama3.1:8b',
     timeout: 60000,
+    prompt: userSettings.prompt || undefined
   },
   linkedin: {
     email: process.env.LINKEDIN_EMAIL,
@@ -31,5 +44,6 @@ module.exports = {
     maxBetweenMessages: 60000, // Reduced for testing
     sessionBreakMin: 300000,
     sessionBreakMax: 600000,
+    ...(userSettings.delays || {})
   },
 };
