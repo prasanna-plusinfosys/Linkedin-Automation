@@ -103,6 +103,30 @@ function snapshotToJson(snapshotText) {
 }
 
 /**
+ * Find the close button ref for an open LinkedIn message conversation modal.
+ */
+function findConversationCloseRef(snapshotText) {
+  if (!snapshotText || snapshotText.trim().length === 0) {
+    return null;
+  }
+
+  const patterns = [
+    /button\s+"Close your conversation with [^"]+"\s+\[ref=(e\d+)\]/i,
+    /link\s+"Close your conversation with [^"]+"\s+\[ref=(e\d+)\]/i,
+    /"Close your conversation with [^"]+"\s+\[ref=(e\d+)\]/i,
+  ];
+
+  for (const pattern of patterns) {
+    const match = snapshotText.match(pattern);
+    if (match) {
+      return match[1];
+    }
+  }
+
+  return null;
+}
+
+/**
  * Display contacts for user confirmation
  */
 function displayContacts(contacts) {
@@ -145,6 +169,29 @@ function getUserConfirmation() {
 async function executeHumanTyping(message, browserTool) {
   const { randomDelay } = require('../utils/delays');
   const words = message.split(' ');
+
+  const splitWordIntoChunks = (word) => {
+    const chunks = [];
+    let index = 0;
+
+    while (index < word.length) {
+      const remaining = word.length - index;
+      let chunkSize;
+
+      if (remaining <= 2) {
+        chunkSize = remaining;
+      } else if (remaining <= 4) {
+        chunkSize = Math.min(2, remaining - 1);
+      } else {
+        chunkSize = Math.floor(Math.random() * 2) + 2; // 2-3 chars
+      }
+
+      chunks.push(word.slice(index, index + chunkSize));
+      index += chunkSize;
+    }
+
+    return chunks;
+  };
   
   for (let i = 0; i < words.length; i++) {
     const word = words[i];
@@ -156,14 +203,22 @@ async function executeHumanTyping(message, browserTool) {
       // Create a typo by replacing the last character
       const typoWord = word.substring(0, word.length - 1) + String.fromCharCode(97 + Math.floor(Math.random() * 26));
       await browserTool.execute({ command: `keyboard type "${typoWord}"` });
-      await randomDelay(300, 700); // Quick "confusion" pause
+      await randomDelay(120, 260); // Brief "confusion" pause
       
       // Fix: Backspace and type correct char
       await browserTool.execute({ command: `press Backspace` });
-      await randomDelay(100, 200);
+      await randomDelay(60, 140);
       await browserTool.execute({ command: `keyboard type "${word.slice(-1)}"` });
     } else {
-      await browserTool.execute({ command: `keyboard type "${word}"` });
+      const chunks = splitWordIntoChunks(word);
+
+      for (let j = 0; j < chunks.length; j++) {
+        await browserTool.execute({ command: `keyboard type "${chunks[j]}"` });
+
+        if (j < chunks.length - 1) {
+          await randomDelay(70, 160);
+        }
+      }
     }
 
     // Add space after word
@@ -171,10 +226,11 @@ async function executeHumanTyping(message, browserTool) {
       await browserTool.execute({ command: `keyboard type " "` });
     }
 
-    // Natural pauses between words (human-like speed)
+    // Natural pauses closer to normal chat typing speed.
     const isEndofSentence = /[.!?]$/.test(word);
-    const pauseMin = isEndofSentence ? 400 : 100;
-    const pauseMax = isEndofSentence ? 900 : 400;
+    const isMidSentencePause = /[,;:]$/.test(word);
+    const pauseMin = isEndofSentence ? 260 : isMidSentencePause ? 140 : 45;
+    const pauseMax = isEndofSentence ? 520 : isMidSentencePause ? 260 : 140;
     await randomDelay(pauseMin, pauseMax);
   }
 }
@@ -214,20 +270,14 @@ async function executeMessageSend(contact, message, browserTool) {
     // Step 4: Take FRESH snapshot of the popup to find the close button
     logger.info(`  4️⃣ Finding cross button to close popup (taking fresh snapshot)...`);
     const popupSnapshot = await browserTool.execute({ command: 'snapshot -i' });
-    
-    // Look for close/dismiss buttons with improved patterns
-    const closeMatch = popupSnapshot.match(/(?:button|link|svg|div|span)\s+"[^"]*(?:Close|Dismiss|Exit|Done)[^"]*"\s+\[ref=(e\d+)\]/i) || 
-                      popupSnapshot.match(/(?:button|link|svg)\s+"(?:Close|Dismiss)"\s+\[ref=(e\d+)\]/i) ||
-                      popupSnapshot.match(/(?:button|link)\s+"[^"]*conversation"[^\]]*\[ref=(e\d+)\]/i) ||
-                      // Look for aria-label or title like "Dismiss"
-                      popupSnapshot.match(/\[ref=(e\d+)\][^|]*?(?:Dismiss|Close window)/i);
-    
-    if (closeMatch) {
-      const closeRef = closeMatch[1];
+
+    const closeRef = findConversationCloseRef(popupSnapshot);
+
+    if (closeRef) {
       logger.info(`  5️⃣ Clicking close button (@${closeRef})`);
       await browserTool.execute({ command: `click @${closeRef}` });
     } else {
-      logger.warn('  ⚠️ Could not find close button, attempting to press Escape multiple times');
+      logger.warn('  ⚠️ Could not find "Close your conversation with ..." button, attempting to press Escape multiple times');
       await browserTool.execute({ command: 'press Escape' });
       await delayBetweenActions();
       await browserTool.execute({ command: 'press Escape' });
@@ -235,9 +285,17 @@ async function executeMessageSend(contact, message, browserTool) {
     
     await delayBetweenActions();
 
-    // Step 6: Final snapshot to ensure UI is clear for next iteration
-    logger.info(`  🔄 Taking final snapshot to ensure UI is clear...`);
-    await browserTool.execute({ command: 'snapshot -i' });
+    // Step 6: Take another snapshot after closing so the next profile uses fresh refs
+    logger.info(`  🔄 Taking post-close snapshot before continuing to the next profile...`);
+    const postCloseSnapshot = await browserTool.execute({ command: 'snapshot -i' });
+    const remainingCloseRef = findConversationCloseRef(postCloseSnapshot);
+
+    if (remainingCloseRef) {
+      logger.warn(`  ⚠️ Conversation modal still appears open after close attempt (@${remainingCloseRef}), retrying once with the fresh ref...`);
+      await browserTool.execute({ command: `click @${remainingCloseRef}` });
+      await delayBetweenActions();
+      await browserTool.execute({ command: 'snapshot -i' });
+    }
 
     try {
       logger.info(`  📸 Taking final screenshot...`);
@@ -282,4 +340,5 @@ module.exports = {
   executeMessageSend,
   loadSnapshotFromFile,
   snapshotToJson,
+  findConversationCloseRef,
 };

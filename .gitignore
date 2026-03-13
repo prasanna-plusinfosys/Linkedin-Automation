@@ -9,3 +9,6 @@ build/
 docs/
 *.png
 doc4.md
+doc5.md
+*txt
+*json
