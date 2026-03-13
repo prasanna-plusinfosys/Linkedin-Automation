@@ -149,18 +149,18 @@ async function executeHumanTyping(message, browserTool) {
   for (let i = 0; i < words.length; i++) {
     const word = words[i];
     
-    // Randomly introduce a typo (5% chance)
-    const shouldMakeTypo = Math.random() < 0.05 && word.length > 3;
+    // Randomly introduce a typo (2% chance)
+    const shouldMakeTypo = Math.random() < 0.02 && word.length > 3;
     
     if (shouldMakeTypo) {
       // Create a typo by replacing the last character
       const typoWord = word.substring(0, word.length - 1) + String.fromCharCode(97 + Math.floor(Math.random() * 26));
       await browserTool.execute({ command: `keyboard type "${typoWord}"` });
-      await randomDelay(500, 1500); // Pause in "confusion"
+      await randomDelay(300, 700); // Quick "confusion" pause
       
       // Fix: Backspace and type correct char
       await browserTool.execute({ command: `press Backspace` });
-      await randomDelay(200, 500);
+      await randomDelay(100, 200);
       await browserTool.execute({ command: `keyboard type "${word.slice(-1)}"` });
     } else {
       await browserTool.execute({ command: `keyboard type "${word}"` });
@@ -171,10 +171,10 @@ async function executeHumanTyping(message, browserTool) {
       await browserTool.execute({ command: `keyboard type " "` });
     }
 
-    // Pause between words (longer after punctuation)
+    // Natural pauses between words (human-like speed)
     const isEndofSentence = /[.!?]$/.test(word);
-    const pauseMin = isEndofSentence ? 800 : 200;
-    const pauseMax = isEndofSentence ? 1800 : 600;
+    const pauseMin = isEndofSentence ? 400 : 100;
+    const pauseMax = isEndofSentence ? 900 : 400;
     await randomDelay(pauseMin, pauseMax);
   }
 }
@@ -207,18 +207,20 @@ async function executeMessageSend(contact, message, browserTool) {
     // Step 3: Press Control+Enter to send
     logger.info(`  3️⃣ Sending message (Pressing Control+Enter)...`);
     await browserTool.execute({ command: `press Control+Enter` });
-    await delayBetweenActions();
     
-    // Step 4: Take snapshot of the popup to find the close button
-    logger.info(`  4️⃣ Finding cross button to close tab...`);
+    // Wait for message to be sent and UI to update
+    await new Promise(resolve => setTimeout(resolve, 2000));
+    
+    // Step 4: Take FRESH snapshot of the popup to find the close button
+    logger.info(`  4️⃣ Finding cross button to close popup (taking fresh snapshot)...`);
     const popupSnapshot = await browserTool.execute({ command: 'snapshot -i' });
     
-    // Look for close/dismiss buttons
-    // Common patterns: "Close your conversation", "Dismiss", or buttons near the top
-    const closeMatch = popupSnapshot.match(/(?:button|link|svg|div|span)\s+"[^"]*(?:Close|Dismiss)[^"]*"\s+\[ref=(e\d+)\]/i) || 
+    // Look for close/dismiss buttons with improved patterns
+    const closeMatch = popupSnapshot.match(/(?:button|link|svg|div|span)\s+"[^"]*(?:Close|Dismiss|Exit|Done)[^"]*"\s+\[ref=(e\d+)\]/i) || 
                       popupSnapshot.match(/(?:button|link|svg)\s+"(?:Close|Dismiss)"\s+\[ref=(e\d+)\]/i) ||
                       popupSnapshot.match(/(?:button|link)\s+"[^"]*conversation"[^\]]*\[ref=(e\d+)\]/i) ||
-                      popupSnapshot.match(/\[ref=(e\d+)\][^|]*?(?:Close|Dismiss)/i); // Fallback to any ref followed by close/dismiss
+                      // Look for aria-label or title like "Dismiss"
+                      popupSnapshot.match(/\[ref=(e\d+)\][^|]*?(?:Dismiss|Close window)/i);
     
     if (closeMatch) {
       const closeRef = closeMatch[1];
@@ -229,13 +231,16 @@ async function executeMessageSend(contact, message, browserTool) {
       await browserTool.execute({ command: 'press Escape' });
       await delayBetweenActions();
       await browserTool.execute({ command: 'press Escape' });
-      await delayBetweenActions();
-      await browserTool.execute({ command: 'press Escape' });
     }
     
     await delayBetweenActions();
+
+    // Step 6: Final snapshot to ensure UI is clear for next iteration
+    logger.info(`  🔄 Taking final snapshot to ensure UI is clear...`);
+    await browserTool.execute({ command: 'snapshot -i' });
+
     try {
-      logger.info(`  📸 Taking screenshot after closing popup...`);
+      logger.info(`  📸 Taking final screenshot...`);
       require('child_process').execSync('npx agent-browser --cdp 9222 screenshot out.png', { stdio: 'ignore' });
     } catch (e) {
       logger.debug('Failed to take screenshot', e.message);

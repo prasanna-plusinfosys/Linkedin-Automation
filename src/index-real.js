@@ -31,27 +31,26 @@ async function main() {
     // Start session in database
     await dbQueries.startSession(sessionId);
     
-    // Step 1: Load snapshot from doc4.md
-    logger.info('\n📄 Loading snapshot from doc4.md...');
-    const snapshotContent = loadSnapshotFromFile('doc4.md');
+    // Step 1: Take live snapshot instead of loading from file
+    logger.info('\n📸 Taking live snapshot of LinkedIn connections...');
+    let snapshotContent = await browserTool.execute({ command: 'snapshot -i' });
     
     try {
-      logger.info('\n📸 Taking initial screenshot of the browser state...');
+      logger.info('\n📸 Taking initial screenshot...');
       require('child_process').execSync('npx agent-browser --cdp 9222 screenshot out.png', { stdio: 'ignore' });
     } catch (e) {
       logger.warn('Failed to take initial screenshot', e.message);
     }
     
-    if (!snapshotContent) {
-      throw new Error('Could not load snapshot. Make sure to run: agent-browser --cdp 9222 snapshot -i > doc4.md');
+    if (!snapshotContent || snapshotContent.includes('Error:')) {
+      throw new Error('Could not take live snapshot. Ensure the browser is open at the correct page.');
     }
     
-    logger.info(`✓ Snapshot loaded (${snapshotContent.length} chars)`);
-    logger.debug(`First 500 chars: ${snapshotContent.substring(0, 500)}`);
+    logger.info(`✓ Live snapshot captured (${snapshotContent.length} chars)`);
     
     // Step 2: Parse contacts from snapshot
     logger.info('\n🔍 Parsing contacts from snapshot...');
-    const contacts = parseSnapshot(snapshotContent);
+    let contacts = parseSnapshot(snapshotContent);
     
     if (contacts.length === 0) {
       logger.warn('⚠️ No contacts found in snapshot');
@@ -82,7 +81,9 @@ async function main() {
     let sentCount = 0;
     let processedCount = 0;
     
-    for (const contact of contacts) {
+    for (let i = 0; i < contacts.length; i++) {
+      let contact = contacts[i];
+      
       // Check daily limit
       const dailyLimitExceeded = await dbQueries.checkDailyLimitExceeded(
         config.automation.dailyMessageLimit
@@ -130,6 +131,19 @@ async function main() {
           continue;
         }
         
+        // IMPORTANT: Before sending, we should ensure we have the most up-to-date ref for this contact
+        // especially if we've already processed previous contacts which might have shifted the DOM
+        if (processedCount > 0) {
+          logger.info(`🔍 Refreshing ref for ${contact.name}...`);
+          const refreshSnapshot = await browserTool.execute({ command: 'snapshot -i' });
+          const refreshedContacts = parseSnapshot(refreshSnapshot);
+          const matchedContact = refreshedContacts.find(c => c.name === contact.name);
+          if (matchedContact) {
+            contact = matchedContact;
+            logger.info(`✅ Refreshed ref: ${contact.messageButtonRef}`);
+          }
+        }
+
         // Step 4c: Send message via browser
         const success = await executeMessageSend(contact, message, browserTool);
         
