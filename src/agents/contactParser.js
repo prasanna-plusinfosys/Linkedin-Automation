@@ -197,7 +197,7 @@ async function executeHumanTyping(message, browserTool) {
     const word = words[i];
     
     // Randomly introduce a typo (2% chance)
-    const shouldMakeTypo = Math.random() < 0.02 && word.length > 3;
+    const shouldMakeTypo = Math.random() < 0.01 && word.length > 3;
     
     if (shouldMakeTypo) {
       // Create a typo by replacing the last character
@@ -216,7 +216,7 @@ async function executeHumanTyping(message, browserTool) {
         await browserTool.execute({ command: `keyboard type "${chunks[j]}"` });
 
         if (j < chunks.length - 1) {
-          await randomDelay(70, 160);
+          await randomDelay(1,9);
         }
       }
     }
@@ -229,8 +229,8 @@ async function executeHumanTyping(message, browserTool) {
     // Natural pauses closer to normal chat typing speed.
     const isEndofSentence = /[.!?]$/.test(word);
     const isMidSentencePause = /[,;:]$/.test(word);
-    const pauseMin = isEndofSentence ? 260 : isMidSentencePause ? 140 : 45;
-    const pauseMax = isEndofSentence ? 520 : isMidSentencePause ? 260 : 140;
+    const pauseMin = isEndofSentence ? 5 : isMidSentencePause ? 5 : 15;
+    const pauseMax = isEndofSentence ? 15 : isMidSentencePause ? 5 : 10;
     await randomDelay(pauseMin, pauseMax);
   }
 }

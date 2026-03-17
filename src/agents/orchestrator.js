@@ -139,15 +139,18 @@ async function runMessageAgent(contact) {
  */
 async function generatePersonalizedMessage(contact) {
   try {
-    logger.info(`🤖 Generating message for ${contact.fullName} using Ollama...`);
+    logger.info(`🤖 Generating message for ${contact.name} using Ollama...`);
     
     const prompt = `Generate a short, professional LinkedIn message to connect with this person. 
-    Keep it under 300 characters. Be personalized based on their profile.
-    
-    Name: ${contact.fullName}
+    Keep it under 450 characters. Be personalized based on their profile. Base the main content on their headline, company, and experience.
+    Always start the message with a greeting using their first name.
+    Name: ${contact.name}
     Headline: ${contact.headline || 'Not provided'}
     Company: ${contact.company || 'Not provided'}
     Location: ${contact.location || 'Not provided'}
+    
+    ALWAYS end your message with exactly this text (you may modify the version of it, but keep the core content and the link):
+    "PMPeople AI-enabled EPPM platform aligning with all 40 PMI processes (schedule, cost, scope, resources, risk, etc.). As a PMP, you may find it valuable. I'd be glad to learn about your PM interests. Regards, Jose https://www.pmpeople.ai"
     
     Generate only the message text, no explanations.`;
     
