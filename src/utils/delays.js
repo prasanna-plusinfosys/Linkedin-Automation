@@ -47,7 +47,7 @@ async function delayPageLoad() {
 async function delayTyping(textLength) {
   // Average typing speed: 5-7 chars per second
   const baseDelay = textLength * 100;
-  await randomDelay(baseDelay, baseDelay * 1.5);
+  await randomDelay(baseDelay, baseDelay * 1.2);
 }
 
 /**
@@ -63,7 +63,7 @@ async function sessionBreak() {
  * Delay for typing a single character (simulates human keystroke speed)
  */
 async function randomTypingDelay() {
-  await randomDelay(80, 250);
+  await randomDelay(1, 8);
 }
 
 module.exports = {

@@ -204,6 +204,56 @@ async function endSession(sessionId, status = 'completed') {
   }
 }
 
+/**
+ * Add contact to blocklist
+ */
+async function addToBlocklist(linkedinProfileUrl, reason = null) {
+  try {
+    // First, ensure the contact exists in contacts table
+    const contactResult = await db.query(
+      `SELECT id FROM contacts WHERE linkedin_profile_url = $1`,
+      [linkedinProfileUrl]
+    );
+    
+    let contactId = null;
+    if (contactResult.rows.length > 0) {
+      contactId = contactResult.rows[0].id;
+    }
+    
+    // Add to blocklist - use linkedin_profile_url as the conflict target since it's always present
+    await db.query(
+      `INSERT INTO blocklist (contact_id, linkedin_profile_url, reason)
+       VALUES ($1, $2, $3)
+       ON CONFLICT (linkedin_profile_url) DO NOTHING`,
+      [contactId, linkedinProfileUrl, reason]
+    );
+    
+    logger.info(`Contact blocked: ${linkedinProfileUrl}`);
+  } catch (error) {
+    logger.error('Error adding to blocklist', { error: error.message });
+    throw error;
+  }
+}
+
+/**
+ * Check if contact is blocked
+ */
+async function isBlocked(linkedinProfileUrl) {
+  try {
+    const result = await db.query(
+      `SELECT EXISTS(
+        SELECT 1 FROM blocklist 
+        WHERE linkedin_profile_url = $1
+      ) AS is_blocked`,
+      [linkedinProfileUrl]
+    );
+    return result.rows[0].is_blocked;
+  } catch (error) {
+    logger.error('Error checking blocklist', { error: error.message });
+    throw error;
+  }
+}
+
 module.exports = {
   contactAlreadyMessaged,
   saveContact,
@@ -214,4 +264,6 @@ module.exports = {
   startSession,
   updateSession,
   endSession,
+  addToBlocklist,
+  isBlocked,
 };

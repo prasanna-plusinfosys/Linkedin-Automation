@@ -1,9 +1,10 @@
 const { generateText } = require('ai');
 const logger = require('../utils/logger');
 const { browserTool } = require('../browser/browserTool');
-const { delayBetweenMessages, sessionBreak } = require('../utils/delays');
+const { delayBetweenMessages, sessionBreak, randomDelay } = require('../utils/delays');
 const dbQueries = require('../database/queries');
 const config = require('../config');
+const { hasExistingMessages, findConversationCloseRef, sendMessageWhenDialogOpen } = require('./contactParser');
 
 /**
  * Main Orchestrator Agent - coordinates the entire automation workflow
@@ -114,16 +115,60 @@ async function runOrchestratorAgent(sessionId, contactList = []) {
  */
 async function runMessageAgent(contact) {
   try {
-    // Step 1: Generate personalized message using Ollama
+    logger.info(`📨 Processing message for ${contact.name}...`);
+    
+    // Add an explicit delay before interacting with this contact's row
+    await randomDelay(3000, 5000);
+    
+    // Step 1: Click message button to open dialog
+    logger.info(`  1️⃣ Clicking message button (@${contact.messageButtonRef})`);
+    await browserTool.execute({ command: `click @${contact.messageButtonRef}` });
+    await randomDelay(3000, 5000);
+    
+    // Step 2: Take snapshot of the dialog
+    logger.info(`  📸 Taking snapshot of message dialog...`);
+    const snapshot = await browserTool.execute({ command: 'snapshot' });
+    
+    // Step 3: Check if there are existing messages
+    if (hasExistingMessages(snapshot)) {
+      logger.info(`  ⏭️ Skipping ${contact.name} - chat already has messages`);
+      
+      // Close the dialog
+      await randomDelay(1000, 2000);
+      const closeRef = findConversationCloseRef(snapshot);
+      if (closeRef) {
+        logger.info(`  4️⃣ Closing dialog (@${closeRef})`);
+        await browserTool.execute({ command: `click @${closeRef}` });
+      } else {
+        logger.info(`  4️⃣ Closing dialog (pressing Escape)`);
+        await browserTool.execute({ command: 'press Escape' });
+      }
+      await randomDelay(2000, 4000);
+      
+      // Save to database to mark as already messaged
+      contact.linkedinProfileUrl = `https://www.linkedin.com/in/${contact.name.toLowerCase().replace(/\s+/g, '-')}/`;
+      contact.fullName = contact.name;
+      const contactId = await dbQueries.saveContact(contact);
+      await dbQueries.saveMessage(contactId, 'Skipped - existing conversation');
+      logger.info(`  💾 Recorded skip for ${contact.name}`);
+      
+      return null;
+    }
+    
+    // Step 4: No existing messages, generate and send message
+    logger.info(`  🤖 Generating personalized message for ${contact.name}...`);
     const message = await generatePersonalizedMessage(contact);
     
-    // Step 2: Execute browser commands to send message
-    const messageId = await sendMessageViaLinkedIn(contact, message);
+    logger.info(`  📤 Sending message...`);
+    const messageId = await sendMessageWhenDialogOpen(message, browserTool);
     
     if (messageId) {
-      // Step 3: Save to database
+      // Step 5: Save to database
+      contact.linkedinProfileUrl = `https://www.linkedin.com/in/${contact.name.toLowerCase().replace(/\s+/g, '-')}/`;
+      contact.fullName = contact.name;
       const contactId = await dbQueries.saveContact(contact);
       await dbQueries.saveMessage(contactId, message);
+      logger.info(`  ✅ Message sent to ${contact.name}`);
       return messageId;
     }
     
@@ -135,24 +180,36 @@ async function runMessageAgent(contact) {
 }
 
 /**
- * Generate personalized message using Ollama
+ * Ask user for confirmation before sending message
  */
 async function generatePersonalizedMessage(contact) {
   try {
     logger.info(`🤖 Generating message for ${contact.name} using Ollama...`);
     
+    const firstName = (contact.name || contact.fullName || 'there').split(' ')[0];
+    
     const prompt = `Generate a short, professional LinkedIn message to connect with this person. 
-    Keep it under 450 characters. Be personalized based on their profile. Base the main content on their headline, company, and experience.
+    Keep it under 150 characters. Be personalized based on their profile just one line of greeting. Base the main content on their headline, company, and experience.
     Always start the message with a greeting using their first name.
     Name: ${contact.name}
     Headline: ${contact.headline || 'Not provided'}
     Company: ${contact.company || 'Not provided'}
     Location: ${contact.location || 'Not provided'}
     
-    ALWAYS end your message with exactly this text (you may modify the version of it, but keep the core content and the link):
-    "PMPeople AI-enabled EPPM platform aligning with all 40 PMI processes (schedule, cost, scope, resources, risk, etc.). As a PMP, you may find it valuable. I'd be glad to learn about your PM interests. Regards, Jose https://www.pmpeople.ai"
+    Example message:
+
+    Hi ${firstName},
+
+    Personalised short message here.
     
-    Generate only the message text, no explanations.`;
+    ALWAYS end your message with exactly this text (you may modify the version of it, but keep the core content and the link):
+    "PMPeople AI-enabled EPPM platform aligning with all 40 PMI processes. As a PMP, you may find it valuable. I'd be glad to learn about your PM interests. 
+    
+    Regards,
+    Jose
+    https://www.pmpeople.ai"
+    
+    Generate only the message text with proper spacing and newlines, no explanations.`;
     
     // Make direct Ollama API call
     const response = await fetch(`${config.ollama.baseURL}/api/generate`, {
@@ -171,14 +228,20 @@ async function generatePersonalizedMessage(contact) {
     }
     
     const data = await response.json();
-    const message = data.response.trim();
+    let message = data.response.trim();
+    
+    // Make sure the LLM didn't hallucinate "undefined"
+    if (message.includes('undefined')) {
+      message = message.replace(/undefined/gi, firstName);
+    }
     
     logger.info(`📝 Generated message: ${message.substring(0, 100)}...`);
     return message;
   } catch (error) {
     logger.error('Failed to generate message', { error: error.message });
-    // Fallback message
-    return `Hi ${contact.fullName}, I'd like to connect with you on LinkedIn. Looking forward to networking!`;
+    // Robust Fallback message
+    const fallbackName = (contact.name || contact.fullName || 'there').split(' ')[0];
+    return `Hi ${fallbackName}, I'd like to connect with you on LinkedIn. Looking forward to networking!\n\nPMPeople AI-enabled EPPM platform aligning with all 40 PMI processes. As a PMP, you may find it valuable.\n\nRegards,\nJose\nhttps://www.pmpeople.ai`;
   }
 }
 

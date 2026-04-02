@@ -1,7 +1,7 @@
 {
   "delays": {
-    "minBetweenActions": 800,
-    "maxBetweenActions": 3000,
+    "minBetweenActions": 100,
+    "maxBetweenActions": 200,
     "minBetweenMessages": 30000,
     "maxBetweenMessages": 60000,
     "sessionBreakMin": 300000,

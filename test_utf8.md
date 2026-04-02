@@ -1,0 +1,2679 @@
+﻿- document:
+  - heading "0 notifications" [ref=e1] [level=2]
+  - banner:
+    - button "LinkedIn" [ref=e2]:
+      - img "LinkedIn"
+    - search:
+      - textbox "Search" [ref=e3]
+    - navigation:
+      - list:
+        - listitem:
+          - button "Home, 1 new notification" [ref=e4]: Home
+        - listitem:
+          - link "My Network, 0 new notifications" [ref=e5]:
+            - /url: https://www.linkedin.com/mynetwork
+            - text: My Network
+        - listitem:
+          - button "Jobs, 0 new notifications" [ref=e6]: Jobs
+        - listitem:
+          - link "Messaging, 0 new notifications" [ref=e7]:
+            - /url: https://www.linkedin.com/messaging/
+            - text: Messaging
+        - listitem:
+          - link "Notifications, 0 new notifications" [ref=e8]:
+            - /url: https://www.linkedin.com/notifications/
+            - text: Notifications
+        - listitem:
+          - button "Me" [ref=e9]
+    - navigation:
+      - list:
+        - listitem:
+          - button "For Business" [ref=e10]
+        - listitem:
+          - link "0 new notifications" [ref=e11]:
+            - /url: https://www.linkedin.com/campaignmanager/accounts/
+            - text: Advertise
+  - main:
+    - main:
+      - paragraph: 10,275 connections
+      - paragraph: "Sort by:"
+      - button "Recently added" [ref=e12]:
+        - paragraph: Recently added
+      - textbox "Search by name" [ref=e13]
+      - link "Search with filters" [ref=e14]:
+        - /url: https://www.linkedin.com/search/results/people/?network=["F"]&origin=MEMBER_PROFILE_CANNED_SEARCH
+        - paragraph: Search with filters
+      - link [ref=e15]:
+        - /url: https://www.linkedin.com/in/brenda-ruiz-l%C3%B3pez/
+        - figure:
+          - img "Brenda Ruiz L├│pezÔÇÖs profile picture"
+      - link "Brenda Ruiz L├│pez Directora de Gesti├│n de Investigaci├│n Internacional - UNIR | Gesti├│n acad├®mica e investigadora | Desarrollo institucional en educaci├│n superior online." [ref=e16]:
+        - /url: https://www.linkedin.com/in/brenda-ruiz-l%C3%B3pez/
+        - paragraph: Brenda Ruiz L├│pez
+        - paragraph: Directora de Gesti├│n de Investigaci├│n Internacional - UNIR | Gesti├│n acad├®mica e investigadora | Desarrollo institucional en educaci├│n superior online.
+      - paragraph: Connected on March 30, 2026
+      - link "Message" [ref=e17]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAw5BosBtbiA8RJ42rmICV6eZItMZ9OnPas&recipient=ACoAAAw5BosBtbiA8RJ42rmICV6eZItMZ9OnPas&interop=msgOverlay
+      - button "Show more actions" [ref=e18]
+      - link [ref=e19] [nth=1]:
+        - /url: https://www.linkedin.com/in/jos%C3%A9cabreramart%C3%ADn/en/
+        - figure:
+          - img "Jos├® Cabrera Mart├¡nÔÇÖs profile picture"
+      - link "Jos├® Cabrera Mart├¡n CTO | IT Manager | I lead the technology strategy and IT teams, driving operational efficiency, security, and digital transformation to deliver results that strengthen business growth." [ref=e20]:
+        - /url: https://www.linkedin.com/in/jos%C3%A9cabreramart%C3%ADn/en/
+        - paragraph: Jos├® Cabrera Mart├¡n
+        - paragraph: CTO | IT Manager | I lead the technology strategy and IT teams, driving operational efficiency, security, and digital transformation to deliver results that strengthen business growth.
+      - paragraph: Connected on March 30, 2026
+      - link "Message" [ref=e21] [nth=1]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAARng2wBiLHg6XbGgOji8-1QgsJupr6sfwA&recipient=ACoAAARng2wBiLHg6XbGgOji8-1QgsJupr6sfwA&interop=msgOverlay
+      - button "Show more actions" [ref=e22] [nth=1]
+      - link [ref=e23] [nth=2]:
+        - /url: https://www.linkedin.com/in/tamarayanezorbea/
+        - figure:
+          - img "Tamara Y├ínezÔÇÖs profile picture"
+      - link "Tamara Y├ínez ESG & Sustainability Specialist | Social Impact | Alliances | Corporate Social Responsibility" [ref=e24]:
+        - /url: https://www.linkedin.com/in/tamarayanezorbea/
+        - paragraph: Tamara Y├ínez
+        - paragraph: ESG & Sustainability Specialist | Social Impact | Alliances | Corporate Social Responsibility
+      - paragraph: Connected on March 29, 2026
+      - link "Message" [ref=e25] [nth=2]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAACXjem0BKOtNWpxkUATWUVlI_Y-cOt8n88E&recipient=ACoAACXjem0BKOtNWpxkUATWUVlI_Y-cOt8n88E&interop=msgOverlay
+      - button "Show more actions" [ref=e26] [nth=2]
+      - link [ref=e27] [nth=3]:
+        - /url: https://www.linkedin.com/in/recioroberto/en/
+        - figure:
+          - img "ROBERTO RECIO V├üZQUEZÔÇÖs profile picture"
+      - link "ROBERTO RECIO V├üZQUEZ General Secretary InterNaciones University. Proeduca delegate for Central America and Caribbean" [ref=e28]:
+        - /url: https://www.linkedin.com/in/recioroberto/en/
+        - paragraph: ROBERTO RECIO V├üZQUEZ
+        - paragraph: General Secretary InterNaciones University. Proeduca delegate for Central America and Caribbean
+      - paragraph: Connected on March 26, 2026
+      - link "Message" [ref=e29] [nth=3]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAeh92MBuQseo3XQTv24YlJ-NppKp90cshE&recipient=ACoAAAeh92MBuQseo3XQTv24YlJ-NppKp90cshE&interop=msgOverlay
+      - button "Show more actions" [ref=e30] [nth=3]
+      - link [ref=e31] [nth=4]:
+        - /url: https://www.linkedin.com/in/v%C3%ADctor-osuna/
+        - figure:
+          - img "V├¡ctor Osuna CarmonaÔÇÖs profile picture"
+      - link "V├¡ctor Osuna Carmona Director General de Modernizaci├│n Digital del Ayuntamiento de C├│rdoba. Funcionario del Cuerpo Superior Facultativo de la Junta de Andaluc├¡a." [ref=e32]:
+        - /url: https://www.linkedin.com/in/v%C3%ADctor-osuna/
+        - paragraph: V├¡ctor Osuna Carmona
+        - paragraph: Director General de Modernizaci├│n Digital del Ayuntamiento de C├│rdoba. Funcionario del Cuerpo Superior Facultativo de la Junta de Andaluc├¡a.
+      - paragraph: Connected on March 26, 2026
+      - link "Message" [ref=e33] [nth=4]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAplG44B4nnzj0Fx6tsr5LFa6XnbL_vTIvg&recipient=ACoAAAplG44B4nnzj0Fx6tsr5LFa6XnbL_vTIvg&interop=msgOverlay
+      - button "Show more actions" [ref=e34] [nth=4]
+      - link [ref=e35] [nth=5]:
+        - /url: https://www.linkedin.com/in/patricia-blanco-89594741/
+        - figure:
+          - img "Patricia BlancoÔÇÖs profile picture"
+      - link "Patricia Blanco Formaci├│n - Gesti├│n de proyectos" [ref=e36]:
+        - /url: https://www.linkedin.com/in/patricia-blanco-89594741/
+        - paragraph: Patricia Blanco
+        - paragraph: Formaci├│n - Gesti├│n de proyectos
+      - paragraph: Connected on March 25, 2026
+      - link "Message" [ref=e37] [nth=5]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAjcNDEBTIIoJf4y-SpWJXDqb3kv6jugJ1E&recipient=ACoAAAjcNDEBTIIoJf4y-SpWJXDqb3kv6jugJ1E&interop=msgOverlay
+      - button "Show more actions" [ref=e38] [nth=5]
+      - link [ref=e39] [nth=6]:
+        - /url: https://www.linkedin.com/in/gabrielaespaillat/
+        - figure:
+          - img "Gabriela EspaillatÔÇÖs profile picture"
+      - link "Gabriela Espaillat Psicolog├¡a | Estudiante de M├íster en Direcci├│n y Organizaci├│n de Eventos (EAE Madrid)" [ref=e40]:
+        - /url: https://www.linkedin.com/in/gabrielaespaillat/
+        - paragraph: Gabriela Espaillat
+        - paragraph: Psicolog├¡a | Estudiante de M├íster en Direcci├│n y Organizaci├│n de Eventos (EAE Madrid)
+      - paragraph: Connected on March 25, 2026
+      - link "Message" [ref=e41] [nth=6]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAEOScf8Bnw-31gnv8O1_l_MdPwWFFsovQ44&recipient=ACoAAEOScf8Bnw-31gnv8O1_l_MdPwWFFsovQ44&interop=msgOverlay
+      - button "Show more actions" [ref=e42] [nth=6]
+      - link [ref=e43] [nth=7]:
+        - /url: https://www.linkedin.com/in/beatrizmartinprieto/
+        - figure:
+          - img "Beatriz Mart├¡n PrietoÔÇÖs profile picture"
+      - link "Beatriz Mart├¡n Prieto Responsable Delivery Center en Serbatic_VASS Company | Impulsando el desarrollo del talento y la transformaci├│n cultural | Liderazgo y alineaci├│n estrat├®gica de equipos" [ref=e44]:
+        - /url: https://www.linkedin.com/in/beatrizmartinprieto/
+        - paragraph: Beatriz Mart├¡n Prieto
+        - paragraph: Responsable Delivery Center en Serbatic_VASS Company | Impulsando el desarrollo del talento y la transformaci├│n cultural | Liderazgo y alineaci├│n estrat├®gica de equipos
+      - paragraph: Connected on March 23, 2026
+      - link "Message" [ref=e45] [nth=7]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAABHE4NkBuD8zafN1E_7pHnKLlhYDhrASoFI&recipient=ACoAABHE4NkBuD8zafN1E_7pHnKLlhYDhrASoFI&interop=msgOverlay
+      - button "Show more actions" [ref=e46] [nth=7]
+      - link [ref=e47] [nth=8]:
+        - /url: https://www.linkedin.com/in/asier-gamallo-valls-63160a205/
+        - figure:
+          - img "Asier Gamallo VallsÔÇÖ profile picture"
+      - link "Asier Gamallo Valls Agricultural, Food and Rural Environment Engineer" [ref=e48]:
+        - /url: https://www.linkedin.com/in/asier-gamallo-valls-63160a205/
+        - paragraph: Asier Gamallo Valls
+        - paragraph: Agricultural, Food and Rural Environment Engineer
+      - paragraph: Connected on March 23, 2026
+      - link "Message" [ref=e49] [nth=8]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADQ83wUB4eRGKqHxJ55AcbYBoH8TdWFyCyI&recipient=ACoAADQ83wUB4eRGKqHxJ55AcbYBoH8TdWFyCyI&interop=msgOverlay
+      - button "Show more actions" [ref=e50] [nth=8]
+      - link [ref=e51] [nth=9]:
+        - /url: https://www.linkedin.com/in/anna-deac-2ab910165/
+        - figure:
+          - img "Anna DeacÔÇÖs profile picture"
+      - link "Anna Deac Global Clinical Supplies Project Manager (ICON PLC), Clinical Trials, Cell and Gene Therapies, BN, PgDip, MSc PM, Prince 2, Risk Management certified." [ref=e52]:
+        - /url: https://www.linkedin.com/in/anna-deac-2ab910165/
+        - paragraph: Anna Deac
+        - paragraph: Global Clinical Supplies Project Manager (ICON PLC), Clinical Trials, Cell and Gene Therapies, BN, PgDip, MSc PM, Prince 2, Risk Management certified.
+      - paragraph: Connected on March 23, 2026
+      - link "Message" [ref=e53] [nth=9]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAACd3zqMBuAcIU3YS1f4xcVH-MN9i3S9Uuw4&recipient=ACoAACd3zqMBuAcIU3YS1f4xcVH-MN9i3S9Uuw4&interop=msgOverlay
+      - button "Show more actions" [ref=e54] [nth=9]
+      - link [ref=e55] [nth=10]:
+        - /url: https://www.linkedin.com/in/xavierperezserret/
+        - figure:
+          - img "Xavier P├®rez SerretÔÇÖs profile picture"
+      - link "Xavier P├®rez Serret Ceinsa / RRHH / CTO / CIO / Desarrollo de software / Product Owner ( LION )" [ref=e56]:
+        - /url: https://www.linkedin.com/in/xavierperezserret/
+        - paragraph: Xavier P├®rez Serret
+        - paragraph: Ceinsa / RRHH / CTO / CIO / Desarrollo de software / Product Owner ( LION )
+      - paragraph: Connected on March 23, 2026
+      - link "Message" [ref=e57] [nth=10]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAK0RSgBabu3kNW44cW6kutMoBHfvHh6bKU&recipient=ACoAAAK0RSgBabu3kNW44cW6kutMoBHfvHh6bKU&interop=msgOverlay
+      - button "Show more actions" [ref=e58] [nth=10]
+      - link [ref=e59] [nth=11]:
+        - /url: https://www.linkedin.com/in/iker-gonzalezn/
+        - figure:
+          - img "Iker Gonzalez NavarroÔÇÖs profile picture"
+      - link "Iker Gonzalez Navarro Ingeniero en Organizaci├│n Industrial & Master in Project Management Student at EAE Business School" [ref=e60]:
+        - /url: https://www.linkedin.com/in/iker-gonzalezn/
+        - paragraph: Iker Gonzalez Navarro
+        - paragraph: Ingeniero en Organizaci├│n Industrial & Master in Project Management Student at EAE Business School
+      - paragraph: Connected on March 20, 2026
+      - link "Message" [ref=e61] [nth=11]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADjHnUcB8hdZulUk5_YgMPoQ552O9LLeRwU&recipient=ACoAADjHnUcB8hdZulUk5_YgMPoQ552O9LLeRwU&interop=msgOverlay
+      - button "Show more actions" [ref=e62] [nth=11]
+      - link [ref=e63] [nth=12]:
+        - /url: https://www.linkedin.com/in/deiviovalle/
+        - figure:
+          - img "Deivi Felipe Ovalle FlorezÔÇÖs profile picture"
+      - link "Deivi Felipe Ovalle Florez Project Management | Analista de Proyectos | Gestor de Proyectos | Figma | GSuite | Estrategia de Proyectos | Investigaci├│n | Desarrollo de Pilotos" [ref=e64]:
+        - /url: https://www.linkedin.com/in/deiviovalle/
+        - paragraph: Deivi Felipe Ovalle Florez
+        - paragraph: Project Management | Analista de Proyectos | Gestor de Proyectos | Figma | GSuite | Estrategia de Proyectos | Investigaci├│n | Desarrollo de Pilotos
+      - paragraph: Connected on March 20, 2026
+      - link "Message" [ref=e65] [nth=12]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADTajuIBxqcze-pn9Gju3i0KTWFYvH_8txk&recipient=ACoAADTajuIBxqcze-pn9Gju3i0KTWFYvH_8txk&interop=msgOverlay
+      - button "Show more actions" [ref=e66] [nth=12]
+      - link [ref=e67] [nth=13]:
+        - /url: https://www.linkedin.com/in/gmtorres82/
+        - figure:
+          - img "GEMA MART├ìNEZ TORRESÔÇÖ profile picture"
+      - link "GEMA MART├ìNEZ TORRES Gema" [ref=e68]:
+        - /url: https://www.linkedin.com/in/gmtorres82/
+        - paragraph: GEMA MART├ìNEZ TORRES
+        - paragraph: Gema
+      - paragraph: Connected on March 20, 2026
+      - link "Message" [ref=e69] [nth=13]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAClvv18BYOUvuxoIei3H7G4ZbW9_PN07-fw&recipient=ACoAAClvv18BYOUvuxoIei3H7G4ZbW9_PN07-fw&interop=msgOverlay
+      - button "Show more actions" [ref=e70] [nth=13]
+      - link [ref=e71] [nth=14]:
+        - /url: https://www.linkedin.com/in/pilar-garrido/
+        - figure:
+          - img "Pilar Garrido OrozcoÔÇÖs profile picture"
+      - link "Pilar Garrido Orozco Organizaci├│n y Compensaci├│n. N├│minas. UNIR-Universidad Internacional de La Rioja. Grupo Proeduca" [ref=e72]:
+        - /url: https://www.linkedin.com/in/pilar-garrido/
+        - paragraph: Pilar Garrido Orozco
+        - paragraph: Organizaci├│n y Compensaci├│n. N├│minas. UNIR-Universidad Internacional de La Rioja. Grupo Proeduca
+      - paragraph: Connected on March 18, 2026
+      - link "Message" [ref=e73] [nth=14]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAhqWDEBrwbk40TucmY3OTak4pj9Fzc5bjs&recipient=ACoAAAhqWDEBrwbk40TucmY3OTak4pj9Fzc5bjs&interop=msgOverlay
+      - button "Show more actions" [ref=e74] [nth=14]
+      - link [ref=e75] [nth=15]:
+        - /url: https://www.linkedin.com/in/michellescottharris/
+        - figure:
+          - img "Michelle Scott Harris, MBA, MSITM, CLSSGBÔÇÖs profile picture"
+      - link "Michelle Scott Harris, MBA, MSITM, CLSSGB PMO Expert | Executive Strategist | Artificial Intelligence Trailblazer | Agile & Scrum Master | Dynamic Leader | Enterprise Agility Advocate | Program Management Commander" [ref=e76]:
+        - /url: https://www.linkedin.com/in/michellescottharris/
+        - paragraph: Michelle Scott Harris, MBA, MSITM, CLSSGB
+        - paragraph: PMO Expert | Executive Strategist | Artificial Intelligence Trailblazer | Agile & Scrum Master | Dynamic Leader | Enterprise Agility Advocate | Program Management Commander
+      - paragraph: Connected on March 18, 2026
+      - link "Message" [ref=e77] [nth=15]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAANG19gBAcldKF7u33Y3HZjLuEAqcjomGUA&recipient=ACoAAANG19gBAcldKF7u33Y3HZjLuEAqcjomGUA&interop=msgOverlay
+      - button "Show more actions" [ref=e78] [nth=15]
+      - link [ref=e79] [nth=16]:
+        - /url: https://www.linkedin.com/in/diego-vazquez-teba/
+        - figure:
+          - img "Diego V├ízquez TebaÔÇÖs profile picture"
+      - link "Diego V├ízquez Teba Double Degree in Computer Engineering & Business Administration and Management | MasterÔÇÖs student in Design and Management of Technological Projects | R&D Consultant" [ref=e80]:
+        - /url: https://www.linkedin.com/in/diego-vazquez-teba/
+        - paragraph: Diego V├ízquez Teba
+        - paragraph: Double Degree in Computer Engineering & Business Administration and Management | MasterÔÇÖs student in Design and Management of Technological Projects | R&D Consultant
+      - paragraph: Connected on March 17, 2026
+      - link "Message" [ref=e81] [nth=16]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAC2nzcQBvEXvPIYd1osgmqPUZJupxvyz42s&recipient=ACoAAC2nzcQBvEXvPIYd1osgmqPUZJupxvyz42s&interop=msgOverlay
+      - button "Show more actions" [ref=e82] [nth=16]
+      - link [ref=e83] [nth=17]:
+        - /url: https://www.linkedin.com/in/javier-sep%C3%BAlveda-carranza-38382b389/
+        - figure:
+          - img "Javier Sep├║lveda CarranzaÔÇÖs profile picture"
+      - link "Javier Sep├║lveda Carranza ." [ref=e84]:
+        - /url: https://www.linkedin.com/in/javier-sep%C3%BAlveda-carranza-38382b389/
+        - paragraph: Javier Sep├║lveda Carranza
+        - paragraph: .
+      - paragraph: Connected on March 14, 2026
+      - link "Message" [ref=e85] [nth=17]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAF-yXlMBTUXyXpe0px0437twNOEPI4SEb5U&recipient=ACoAAF-yXlMBTUXyXpe0px0437twNOEPI4SEb5U&interop=msgOverlay
+      - button "Show more actions" [ref=e86] [nth=17]
+      - link [ref=e87] [nth=18]:
+        - /url: https://www.linkedin.com/in/oqgallardo/en/
+        - figure:
+          - img "Olga QuintanaÔÇÖs profile picture"
+      - link "Olga Quintana Project manager | Arquitect & Interior Designer | Customer Journey Strategist." [ref=e88]:
+        - /url: https://www.linkedin.com/in/oqgallardo/en/
+        - paragraph: Olga Quintana
+        - paragraph: Project manager | Arquitect & Interior Designer | Customer Journey Strategist.
+      - paragraph: Connected on March 13, 2026
+      - link "Message" [ref=e89] [nth=18]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAWhVOUBoRsQoh3kl6o4BwusbxS1R-yKlj4&recipient=ACoAAAWhVOUBoRsQoh3kl6o4BwusbxS1R-yKlj4&interop=msgOverlay
+      - button "Show more actions" [ref=e90] [nth=18]
+      - link [ref=e91] [nth=19]:
+        - /url: https://www.linkedin.com/in/nadiagamezgomez/
+        - figure:
+          - img "Nadia G├ímez G├│mezÔÇÖs profile picture"
+      - link "Nadia G├ímez G├│mez Directora Acad├®mica y Ejecutiva de M├ísteres Oficiales | Profesora Universitaria (Contratado Doctor) | Doctora en Ingenier├¡a Inform├ítica | Especialista en Creaci├│n de Contenido, RRSS e IA Generativa para Marcas Personales" [ref=e92]:
+        - /url: https://www.linkedin.com/in/nadiagamezgomez/
+        - paragraph: Nadia G├ímez G├│mez
+        - paragraph: Directora Acad├®mica y Ejecutiva de M├ísteres Oficiales | Profesora Universitaria (Contratado Doctor) | Doctora en Ingenier├¡a Inform├ítica | Especialista en Creaci├│n de Contenido, RRSS e IA Generativa para Marcas Personales
+      - paragraph: Connected on March 13, 2026
+      - link "Message" [ref=e93] [nth=19]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAEHsd0MBYf7sKlJ2uNFVr6Tc6Ktrr8Ug-vo&recipient=ACoAAEHsd0MBYf7sKlJ2uNFVr6Tc6Ktrr8Ug-vo&interop=msgOverlay
+      - button "Show more actions" [ref=e94] [nth=19]
+      - link [ref=e95] [nth=20]:
+        - /url: https://www.linkedin.com/in/lucianafernandezjuarez/
+        - figure:
+          - img "Luciana Fernandez JuarezÔÇÖs profile picture"
+      - link "Luciana Fernandez Juarez Business Management | Social Media Manager | Marketing Internship | Project Management Internship" [ref=e96]:
+        - /url: https://www.linkedin.com/in/lucianafernandezjuarez/
+        - paragraph: Luciana Fernandez Juarez
+        - paragraph: Business Management | Social Media Manager | Marketing Internship | Project Management Internship
+      - paragraph: Connected on March 12, 2026
+      - link "Message" [ref=e97] [nth=20]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAC27dqUBQhGaHDYmw2ZZThra8NDTrvXwMkA&recipient=ACoAAC27dqUBQhGaHDYmw2ZZThra8NDTrvXwMkA&interop=msgOverlay
+      - button "Show more actions" [ref=e98] [nth=20]
+      - link [ref=e99] [nth=21]:
+        - /url: https://www.linkedin.com/in/dale-howard-a1534b1/
+        - figure:
+          - img "Dale HowardÔÇÖs profile picture"
+      - link "Dale Howard One of the world's top Microsoft Project experts | Trainer | Author | Consultant | Training Leader | Coach | Helping companies to master the use of Microsoft's project management tools for almost 30 years" [ref=e100]:
+        - /url: https://www.linkedin.com/in/dale-howard-a1534b1/
+        - paragraph: Dale Howard
+        - paragraph: One of the world's top Microsoft Project experts | Trainer | Author | Consultant | Training Leader | Coach | Helping companies to master the use of Microsoft's project management tools for almost 30 years
+      - paragraph: Connected on March 11, 2026
+      - link "Message" [ref=e101] [nth=21]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAA6h_EB76SOWTgCJYgz4GVR5XKTHAsgrh8&recipient=ACoAAAA6h_EB76SOWTgCJYgz4GVR5XKTHAsgrh8&interop=msgOverlay
+      - button "Show more actions" [ref=e102] [nth=21]
+      - link [ref=e103] [nth=22]:
+        - /url: https://www.linkedin.com/in/rahul-shukla-a912848/
+        - figure:
+          - img "Rahul ShuklaÔÇÖs profile picture"
+      - link "Rahul Shukla Chief Financial Officer" [ref=e104]:
+        - /url: https://www.linkedin.com/in/rahul-shukla-a912848/
+        - paragraph: Rahul Shukla
+        - paragraph: Chief Financial Officer
+      - paragraph: Connected on March 11, 2026
+      - link "Message" [ref=e105] [nth=22]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAF2wQ0BDhDnI0wrCmSTrifeT96o26awnoc&recipient=ACoAAAF2wQ0BDhDnI0wrCmSTrifeT96o26awnoc&interop=msgOverlay
+      - button "Show more actions" [ref=e106] [nth=22]
+      - link [ref=e107] [nth=23]:
+        - /url: https://www.linkedin.com/in/jos%C3%A9-antonio-ariza-soria-945a46269/
+        - figure:
+          - img "Jos├® Antonio Ariza SoriaÔÇÖs profile picture"
+      - link "Jos├® Antonio Ariza Soria Ingeniero de Caminos, Canales y Puertos en Junta de Andaluc├¡a Ingeniero T├®cnico de Obras P├║blicas del Estado Project Management Professional (PMP)" [ref=e108]:
+        - /url: https://www.linkedin.com/in/jos%C3%A9-antonio-ariza-soria-945a46269/
+        - paragraph: Jos├® Antonio Ariza Soria
+        - paragraph: Ingeniero de Caminos, Canales y Puertos en Junta de Andaluc├¡a Ingeniero T├®cnico de Obras P├║blicas del Estado Project Management Professional (PMP)
+      - paragraph: Connected on March 9, 2026
+      - link "Message" [ref=e109] [nth=23]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAEHT-cUB9M5E910JRVtbfS3MvEHB4nP0uIY&recipient=ACoAAEHT-cUB9M5E910JRVtbfS3MvEHB4nP0uIY&interop=msgOverlay
+      - button "Show more actions" [ref=e110] [nth=23]
+      - link [ref=e111] [nth=24]:
+        - /url: https://www.linkedin.com/in/amitabha-bhattacharya-62a07378/
+        - figure:
+          - img "Amitabha BhattacharyaÔÇÖs profile picture"
+      - link "Amitabha Bhattacharya Ex. Chief General Manager at MECON Limited |Head Automation & Industry 4.0 |Corporate IT Head |Head Smart City & Intelligent Building |Head Tele Communication & Networking |Chairman Recruitment Comm |President CSI" [ref=e112]:
+        - /url: https://www.linkedin.com/in/amitabha-bhattacharya-62a07378/
+        - paragraph: Amitabha Bhattacharya
+        - paragraph: Ex. Chief General Manager at MECON Limited |Head Automation & Industry 4.0 |Corporate IT Head |Head Smart City & Intelligent Building |Head Tele Communication & Networking |Chairman Recruitment Comm |President CSI
+      - paragraph: Connected on March 9, 2026
+      - link "Message" [ref=e113] [nth=24]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAABBiDsIBWGS1gbg0X0uwbvuj5mpGbuum-TI&recipient=ACoAABBiDsIBWGS1gbg0X0uwbvuj5mpGbuum-TI&interop=msgOverlay
+      - button "Show more actions" [ref=e114] [nth=24]
+      - link [ref=e115] [nth=25]:
+        - /url: https://www.linkedin.com/in/desmondchua2024/
+        - figure:
+          - img "Desmond ChuaÔÇÖs profile picture"
+      - link "Desmond Chua Business Analyst | Data Analyst | Healthcare & Enterprise Systems | Power BI ┬À SQL ┬À Python | VCH ┬À Oracle NetSuite | BC-Based" [ref=e116]:
+        - /url: https://www.linkedin.com/in/desmondchua2024/
+        - paragraph: Desmond Chua
+        - paragraph: Business Analyst | Data Analyst | Healthcare & Enterprise Systems | Power BI ┬À SQL ┬À Python | VCH ┬À Oracle NetSuite | BC-Based
+      - paragraph: Connected on March 9, 2026
+      - link "Message" [ref=e117] [nth=25]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAd6ufIBKe5-wjjQQ6sko1DkkiQzj2ldm6o&recipient=ACoAAAd6ufIBKe5-wjjQQ6sko1DkkiQzj2ldm6o&interop=msgOverlay
+      - button "Show more actions" [ref=e118] [nth=25]
+      - link [ref=e119] [nth=26]:
+        - /url: https://www.linkedin.com/in/cristina-lobo-cervera/
+        - figure:
+          - img "Cristina Lobo cerveraÔÇÖs profile picture"
+      - link "Cristina Lobo cervera Responsable de Prevenci├│n de Riesgos Laborales" [ref=e120]:
+        - /url: https://www.linkedin.com/in/cristina-lobo-cervera/
+        - paragraph: Cristina Lobo cervera
+        - paragraph: Responsable de Prevenci├│n de Riesgos Laborales
+      - paragraph: Connected on March 8, 2026
+      - link "Message" [ref=e121] [nth=26]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAABTqCz4BuzDBHXeBG3Tcz42BEptYa4lYrVw&recipient=ACoAABTqCz4BuzDBHXeBG3Tcz42BEptYa4lYrVw&interop=msgOverlay
+      - button "Show more actions" [ref=e122] [nth=26]
+      - link [ref=e123] [nth=27]:
+        - /url: https://www.linkedin.com/in/inmaculada-torres/
+        - figure:
+          - img "Inmaculada Torres PalopÔÇÖs profile picture"
+      - link "Inmaculada Torres Palop Gerente de Decesos y Responsable ├ürea Reembolsos y Pagos en Iris Global Soluciones - Grupo Santalucia" [ref=e124]:
+        - /url: https://www.linkedin.com/in/inmaculada-torres/
+        - paragraph: Inmaculada Torres Palop
+        - paragraph: Gerente de Decesos y Responsable ├ürea Reembolsos y Pagos en Iris Global Soluciones - Grupo Santalucia
+      - paragraph: Connected on March 6, 2026
+      - link "Message" [ref=e125] [nth=27]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAC-MS_cBTQcw05a-GtgSnOUs0Vk5G493jvw&recipient=ACoAAC-MS_cBTQcw05a-GtgSnOUs0Vk5G493jvw&interop=msgOverlay
+      - button "Show more actions" [ref=e126] [nth=27]
+      - link [ref=e127] [nth=28]:
+        - /url: https://www.linkedin.com/in/gregcbrown/
+        - figure:
+          - img "Greg BrownÔÇÖs profile picture"
+      - link "Greg Brown Strategic PMO advocate | Transform PMO from executors of mandates to strategic orchestrators | AI Future-ready your PMO team | 4x IPO | Salesforce emp 234" [ref=e128]:
+        - /url: https://www.linkedin.com/in/gregcbrown/
+        - paragraph: Greg Brown
+        - paragraph: Strategic PMO advocate | Transform PMO from executors of mandates to strategic orchestrators | AI Future-ready your PMO team | 4x IPO | Salesforce emp 234
+      - paragraph: Connected on March 3, 2026
+      - link "Message" [ref=e129] [nth=28]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAAOTWgBO1xCXWohelMb9PjcMtSjWsLeNFI&recipient=ACoAAAAOTWgBO1xCXWohelMb9PjcMtSjWsLeNFI&interop=msgOverlay
+      - button "Show more actions" [ref=e130] [nth=28]
+      - link [ref=e131] [nth=29]:
+        - /url: https://www.linkedin.com/in/sanjay-gupta-45926918/
+        - figure:
+          - img "Sanjay GuptaÔÇÖs profile picture"
+      - link "Sanjay Gupta Experienced Technology Leader, HR Tech Evangelist, Enabling Business Transformation through IT" [ref=e132]:
+        - /url: https://www.linkedin.com/in/sanjay-gupta-45926918/
+        - paragraph: Sanjay Gupta
+        - paragraph: Experienced Technology Leader, HR Tech Evangelist, Enabling Business Transformation through IT
+      - paragraph: Connected on March 3, 2026
+      - link "Message" [ref=e133] [nth=29]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAOY_UUB7bG9YKGqfqMlp8w5hP27bhXkxRM&recipient=ACoAAAOY_UUB7bG9YKGqfqMlp8w5hP27bhXkxRM&interop=msgOverlay
+      - button "Show more actions" [ref=e134] [nth=29]
+      - link [ref=e135] [nth=30]:
+        - /url: https://www.linkedin.com/in/vk-mohan-a0361a9/
+        - figure:
+          - img "VK MohanÔÇÖs profile picture"
+      - link "VK Mohan Building Business l Building Materials" [ref=e136]:
+        - /url: https://www.linkedin.com/in/vk-mohan-a0361a9/
+        - paragraph: VK Mohan
+        - paragraph: Building Business l Building Materials
+      - paragraph: Connected on March 1, 2026
+      - link "Message" [ref=e137] [nth=30]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAGxciMBgKfiloe6XYkXdvEfM9OuWLc7XP8&recipient=ACoAAAGxciMBgKfiloe6XYkXdvEfM9OuWLc7XP8&interop=msgOverlay
+      - button "Show more actions" [ref=e138] [nth=30]
+      - link [ref=e139] [nth=31]:
+        - /url: https://www.linkedin.com/in/jan-wiktorowicz/
+        - figure:
+          - img "Jan WiktorowiczÔÇÖs profile picture"
+      - link "Jan Wiktorowicz Junior Project Manager" [ref=e140]:
+        - /url: https://www.linkedin.com/in/jan-wiktorowicz/
+        - paragraph: Jan Wiktorowicz
+        - paragraph: Junior Project Manager
+      - paragraph: Connected on February 28, 2026
+      - link "Message" [ref=e141] [nth=31]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAEslvPABkKUsXzjYZL-3BhyTwXMBimB0Ats&recipient=ACoAAEslvPABkKUsXzjYZL-3BhyTwXMBimB0Ats&interop=msgOverlay
+      - button "Show more actions" [ref=e142] [nth=31]
+      - link [ref=e143] [nth=32]:
+        - /url: https://www.linkedin.com/in/hitendra-pooniwala-4a610617/
+        - figure:
+          - img "Hitendra PooniwalaÔÇÖs profile picture"
+      - link "Hitendra Pooniwala CEO, President, Director" [ref=e144]:
+        - /url: https://www.linkedin.com/in/hitendra-pooniwala-4a610617/
+        - paragraph: Hitendra Pooniwala
+        - paragraph: CEO, President, Director
+      - paragraph: Connected on February 28, 2026
+      - link "Message" [ref=e145] [nth=32]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAANlpz4BqbFhj34VQ2wwNsN6caFGW6AnHp4&recipient=ACoAAANlpz4BqbFhj34VQ2wwNsN6caFGW6AnHp4&interop=msgOverlay
+      - button "Show more actions" [ref=e146] [nth=32]
+      - link [ref=e147] [nth=33]:
+        - /url: https://www.linkedin.com/in/tomer-levi-bscmba/
+        - figure:
+          - img "Tomer LeviÔÇÖs profile picture"
+      - link "Tomer Levi Group CIO@Afcon | Innovation | Digital, Cloud and Business Transformation |>> Proven Results" [ref=e148]:
+        - /url: https://www.linkedin.com/in/tomer-levi-bscmba/
+        - paragraph: Tomer Levi
+        - paragraph: Group CIO@Afcon | Innovation | Digital, Cloud and Business Transformation |>> Proven Results
+      - paragraph: Connected on February 27, 2026
+      - link "Message" [ref=e149] [nth=33]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAS6aqMBM3HhtjhIuINLV6CNKhGbqDF2gDQ&recipient=ACoAAAS6aqMBM3HhtjhIuINLV6CNKhGbqDF2gDQ&interop=msgOverlay
+      - button "Show more actions" [ref=e150] [nth=33]
+      - link [ref=e151] [nth=34]:
+        - /url: https://www.linkedin.com/in/marcos-cabezon-47a891295/
+        - figure:
+          - img "Marcos Cabezon is hiring"
+      - link "Marcos Cabezon CEO-Founder en Space Startup" [ref=e152]:
+        - /url: https://www.linkedin.com/in/marcos-cabezon-47a891295/
+        - paragraph: Marcos Cabezon
+        - paragraph: CEO-Founder en Space Startup
+      - paragraph: Connected on February 26, 2026
+      - link "Message" [ref=e153] [nth=34]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAEd_0l4BOrq3CNuomLC2_Hn9omkVfSnGe9Q&recipient=ACoAAEd_0l4BOrq3CNuomLC2_Hn9omkVfSnGe9Q&interop=msgOverlay
+      - button "Show more actions" [ref=e154] [nth=34]
+      - link [ref=e155] [nth=35]:
+        - /url: https://www.linkedin.com/in/rahul-agarwal-87488ab/
+        - figure:
+          - img "Rahul AgarwalÔÇÖs profile picture"
+      - link "Rahul Agarwal CFO @ Patel Engineering Ltd | Chartered Accountant, Finance, Strategy. Fund Raising, Legal, Insurance, Compliance and Taxation" [ref=e156]:
+        - /url: https://www.linkedin.com/in/rahul-agarwal-87488ab/
+        - paragraph: Rahul Agarwal
+        - paragraph: CFO @ Patel Engineering Ltd | Chartered Accountant, Finance, Strategy. Fund Raising, Legal, Insurance, Compliance and Taxation
+      - paragraph: Connected on February 25, 2026
+      - link "Message" [ref=e157] [nth=35]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAIWYFgBv3d-vyL_R04L381YVQM91f_OZeo&recipient=ACoAAAIWYFgBv3d-vyL_R04L381YVQM91f_OZeo&interop=msgOverlay
+      - button "Show more actions" [ref=e158] [nth=35]
+      - link [ref=e159] [nth=36]:
+        - /url: https://www.linkedin.com/in/dra-laura-garcia-cuenca-bb8384243/
+        - figure:
+          - img "Dra. Laura Garcia CuencaÔÇÖs profile picture"
+      - link "Dra. Laura Garcia Cuenca Directora Area Ingenier├¡a de Software, Operaciones y Tecnolog├¡as de la Informaci├│n | Doctora Acreditada en Ingenier├¡a de Control y Sistemas Inteligentes | IA | Machine Learning | Gesti├│n Acad├®mica y Educativa" [ref=e160]:
+        - /url: https://www.linkedin.com/in/dra-laura-garcia-cuenca-bb8384243/
+        - paragraph: Dra. Laura Garcia Cuenca
+        - paragraph: Directora Area Ingenier├¡a de Software, Operaciones y Tecnolog├¡as de la Informaci├│n | Doctora Acreditada en Ingenier├¡a de Control y Sistemas Inteligentes | IA | Machine Learning | Gesti├│n Acad├®mica y Educativa
+      - paragraph: Connected on February 25, 2026
+      - link "Message" [ref=e161] [nth=36]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADxjvbwBSiWhtuPB4DDozUgenR_CVjcNc1A&recipient=ACoAADxjvbwBSiWhtuPB4DDozUgenR_CVjcNc1A&interop=msgOverlay
+      - button "Show more actions" [ref=e162] [nth=36]
+      - link [ref=e163] [nth=37]:
+        - /url: https://www.linkedin.com/in/anand-rathi-62b1305a/
+        - figure:
+          - img "Anand RathiÔÇÖs profile picture"
+      - link "Anand Rathi CFO at G R Infraprojects Ltd." [ref=e164]:
+        - /url: https://www.linkedin.com/in/anand-rathi-62b1305a/
+        - paragraph: Anand Rathi
+        - paragraph: CFO at G R Infraprojects Ltd.
+      - paragraph: Connected on February 25, 2026
+      - link "Message" [ref=e165] [nth=37]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAx6IoMB_hh0bs62HtwLpZZsvXeWVhkgJg8&recipient=ACoAAAx6IoMB_hh0bs62HtwLpZZsvXeWVhkgJg8&interop=msgOverlay
+      - button "Show more actions" [ref=e166] [nth=37]
+      - link [ref=e167] [nth=38]:
+        - /url: https://www.linkedin.com/in/satish-pendse-5343886/
+        - figure:
+          - img "Satish PendseÔÇÖs profile picture"
+      - link "Satish Pendse Director at Highbar Technocrat Ltd" [ref=e168]:
+        - /url: https://www.linkedin.com/in/satish-pendse-5343886/
+        - paragraph: Satish Pendse
+        - paragraph: Director at Highbar Technocrat Ltd
+      - paragraph: Connected on February 25, 2026
+      - link "Message" [ref=e169] [nth=38]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAEfhPgBDGjNffEd6zgeYfASOR1jrjp28WY&recipient=ACoAAAEfhPgBDGjNffEd6zgeYfASOR1jrjp28WY&interop=msgOverlay
+      - button "Show more actions" [ref=e170] [nth=38]
+      - link [ref=e171] [nth=39]:
+        - /url: https://www.linkedin.com/in/ramesh-k-jha-a3435a6/
+        - figure:
+          - img "Ramesh K JhaÔÇÖs profile picture"
+      - link "Ramesh K Jha CFO || Fellow IIM || MDI || CMA" [ref=e172]:
+        - /url: https://www.linkedin.com/in/ramesh-k-jha-a3435a6/
+        - paragraph: Ramesh K Jha
+        - paragraph: CFO || Fellow IIM || MDI || CMA
+      - paragraph: Connected on February 25, 2026
+      - link "Message" [ref=e173] [nth=39]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAEeokgBvSZ2mNf8LR1XTi7l9_CdG1u3FwU&recipient=ACoAAAEeokgBvSZ2mNf8LR1XTi7l9_CdG1u3FwU&interop=msgOverlay
+      - button "Show more actions" [ref=e174] [nth=39]
+      - link [ref=e175] [nth=40]:
+        - /url: https://www.linkedin.com/in/dr-jayprakash-s-rao-jp-6b0471142/
+        - figure:
+          - img "Dr. JAYPRAKASH S. RAO (JP)ÔÇÖs profile picture"
+      - link "Dr. JAYPRAKASH S. RAO (JP) Group President IntÔÇÖl - DRAIPL, AEC/O Leadership Advisory Board - Nemetschek Group. Author of book --- ÔÇÿLight Beyond, LightÔÇÖ" [ref=e176]:
+        - /url: https://www.linkedin.com/in/dr-jayprakash-s-rao-jp-6b0471142/
+        - paragraph: Dr. JAYPRAKASH S. RAO (JP)
+        - paragraph: Group President IntÔÇÖl - DRAIPL, AEC/O Leadership Advisory Board - Nemetschek Group. Author of book --- ÔÇÿLight Beyond, LightÔÇÖ
+      - paragraph: Connected on February 24, 2026
+      - link "Message" [ref=e177] [nth=40]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAACKYkaQBCfLJOS8Bzo4iHqKYdbJT-ZBYsJc&recipient=ACoAACKYkaQBCfLJOS8Bzo4iHqKYdbJT-ZBYsJc&interop=msgOverlay
+      - button "Show more actions" [ref=e178] [nth=40]
+      - link [ref=e179] [nth=41]:
+        - /url: https://www.linkedin.com/in/nkp74/
+        - figure:
+          - img "Dr. Naresh Kumar PathakÔÇÖs profile picture"
+      - link "Dr. Naresh Kumar Pathak CIO | CISO | VPÔÇôIT | Head IT | CTO | Global Digital, Enterprise Application, Infrastructure & Cybersecurity Leader | Independent Director | Manufacturing, Infrastructure & GCCs | Corporate Wellness Coach" [ref=e180]:
+        - /url: https://www.linkedin.com/in/nkp74/
+        - paragraph: Dr. Naresh Kumar Pathak
+        - paragraph: CIO | CISO | VPÔÇôIT | Head IT | CTO | Global Digital, Enterprise Application, Infrastructure & Cybersecurity Leader | Independent Director | Manufacturing, Infrastructure & GCCs | Corporate Wellness Coach
+      - paragraph: Connected on February 24, 2026
+      - link "Message" [ref=e181] [nth=41]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAJBPdAB9cOPzknkz_PS3PznGr2hb-YoJcA&recipient=ACoAAAJBPdAB9cOPzknkz_PS3PznGr2hb-YoJcA&interop=msgOverlay
+      - button "Show more actions" [ref=e182] [nth=41]
+      - link [ref=e183] [nth=42]:
+        - /url: https://www.linkedin.com/in/albertosesena/
+        - figure:
+          - img "Alberto Sese├▒a S├ínchez is open to work"
+      - link "Alberto Sese├▒a S├ínchez Data Protection & IT Resiliency | IT Service Delivery Specialist | Agile IT Project Manager | IT Infrastructure Leader" [ref=e184]:
+        - /url: https://www.linkedin.com/in/albertosesena/
+        - paragraph: Alberto Sese├▒a S├ínchez
+        - paragraph: Data Protection & IT Resiliency | IT Service Delivery Specialist | Agile IT Project Manager | IT Infrastructure Leader
+      - paragraph: Connected on February 22, 2026
+      - link "Message" [ref=e185] [nth=42]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAK3FkoBwfbqTtqmNV4DzJ_hWt-I2nqe2yw&recipient=ACoAAAK3FkoBwfbqTtqmNV4DzJ_hWt-I2nqe2yw&interop=msgOverlay
+      - button "Show more actions" [ref=e186] [nth=42]
+      - link [ref=e187] [nth=43]:
+        - /url: https://www.linkedin.com/in/anna-dopazo-torn%C3%A9s-59a28719a/en/
+        - figure:
+          - img "Anna Dopazo Torn├®sÔÇÖ profile picture"
+      - link "Anna Dopazo Torn├®s Mechanical and Industrial Electronics and Automation Engineer" [ref=e188]:
+        - /url: https://www.linkedin.com/in/anna-dopazo-torn%C3%A9s-59a28719a/en/
+        - paragraph: Anna Dopazo Torn├®s
+        - paragraph: Mechanical and Industrial Electronics and Automation Engineer
+      - paragraph: Connected on February 21, 2026
+      - link "Message" [ref=e189] [nth=43]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAC6rsoYBruTo0UG3r7tOm2ViMJRrrXzsQ5Y&recipient=ACoAAC6rsoYBruTo0UG3r7tOm2ViMJRrrXzsQ5Y&interop=msgOverlay
+      - button "Show more actions" [ref=e190] [nth=43]
+      - link [ref=e191] [nth=44]:
+        - /url: https://www.linkedin.com/in/juanstebangomez/
+        - figure:
+          - img "Juan G├│mez is open to work"
+      - link "Juan G├│mez Service Delivery Lead | Technical Support Outsourcing | Web Hosting & B2B Operations" [ref=e192]:
+        - /url: https://www.linkedin.com/in/juanstebangomez/
+        - paragraph: Juan G├│mez
+        - paragraph: Service Delivery Lead | Technical Support Outsourcing | Web Hosting & B2B Operations
+      - paragraph: Connected on February 20, 2026
+      - link "Message" [ref=e193] [nth=44]:
+        - /url: https://www.linkedin.com/messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADgyidABorjK5hrZ2UkCOW1yyiWcopLcuxA&recipient=ACoAADgyidABorjK5hrZ2UkCOW1yyiWcopLcuxA&interop=msgOverlay
+      - button "Show more actions" [ref=e194] [nth=44]
+      - link [ref=e195] [nth=45]:
+        - /url: https://www.linkedin.com/in/jes%C3%BAs-gomez-32667817a/
+        - figure:
+          - img "Jes├║s GomezÔÇÖs profile picture"
+      - link "Jes├║s Gomez Subcontract Specialist focused on contract management and negotiation skills." [ref=e196]:
+        - /url: https://www.linkedin.com/in/jes%C3%BAs-gomez-32667817a/
+        - paragraph: Jes├║s Gomez
+        - paragraph: Subcontract Specialist focused on contract management and negotiation skills.
+      - paragraph: Connected on February 20, 2026
+      - link "Message" [ref=e197] [nth=45]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAACp1Fs4BwssPOqyRujORXyMTU7iHdnUQWWE&recipient=ACoAACp1Fs4BwssPOqyRujORXyMTU7iHdnUQWWE&interop=msgOverlay
+      - button "Show more actions" [ref=e198] [nth=45]
+      - link [ref=e199] [nth=46]:
+        - /url: https://www.linkedin.com/in/afrin-jeehan-29b949309/
+        - figure:
+          - img "Afrin JeehanÔÇÖs profile picture"
+      - link "Afrin Jeehan Business Analyst & BI Enthusiast | Final Year CS & BBM Undergraduate" [ref=e200]:
+        - /url: https://www.linkedin.com/in/afrin-jeehan-29b949309/
+        - paragraph: Afrin Jeehan
+        - paragraph: Business Analyst & BI Enthusiast | Final Year CS & BBM Undergraduate
+      - paragraph: Connected on February 20, 2026
+      - link "Message" [ref=e201] [nth=46]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAE6gvlcBcZAISwFwdCXVXmFCt0ETVlKYyCs&recipient=ACoAAE6gvlcBcZAISwFwdCXVXmFCt0ETVlKYyCs&interop=msgOverlay
+      - button "Show more actions" [ref=e202] [nth=46]
+      - link [ref=e203] [nth=47]:
+        - /url: https://www.linkedin.com/in/luis-gonzalez-mont/en/
+        - figure:
+          - img "Luis Gonz├ílez MontielÔÇÖs profile picture"
+      - link "Luis Gonz├ílez Montiel Director of Business Intelligence & Data Strategy | Enterprise Data Transformation | Data-Driven Growth" [ref=e204]:
+        - /url: https://www.linkedin.com/in/luis-gonzalez-mont/en/
+        - paragraph: Luis Gonz├ílez Montiel
+        - paragraph: Director of Business Intelligence & Data Strategy | Enterprise Data Transformation | Data-Driven Growth
+      - paragraph: Connected on February 20, 2026
+      - link "Message" [ref=e205] [nth=47]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAACPI17sBFJBIHoBgbsudfdexDofnTPIKrEc&recipient=ACoAACPI17sBFJBIHoBgbsudfdexDofnTPIKrEc&interop=msgOverlay
+      - button "Show more actions" [ref=e206] [nth=47]
+      - link [ref=e207] [nth=48]:
+        - /url: https://www.linkedin.com/in/siber%7Ezen/
+        - figure:
+          - img "Evgeniia TokarevaÔÇÖs profile picture"
+      - link "Evgeniia Tokareva Business Data Analyst | Operations & KPI Analytics | SQL ÔÇó Power BI ÔÇó BI Reporting | ex-Banking Operations Manager" [ref=e208]:
+        - /url: https://www.linkedin.com/in/siber%7Ezen/
+        - paragraph: Evgeniia Tokareva
+        - paragraph: Business Data Analyst | Operations & KPI Analytics | SQL ÔÇó Power BI ÔÇó BI Reporting | ex-Banking Operations Manager
+      - paragraph: Connected on February 20, 2026
+      - link "Message" [ref=e209] [nth=48]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAEJjb6sBeRCTYedq_2VwNaRgI5776iiqe-k&recipient=ACoAAEJjb6sBeRCTYedq_2VwNaRgI5776iiqe-k&interop=msgOverlay
+      - button "Show more actions" [ref=e210] [nth=48]
+      - link [ref=e211] [nth=49]:
+        - /url: https://www.linkedin.com/in/edgar-blanco-9a4604351/
+        - figure:
+          - img "Edgar Blanco is open to work"
+      - link "Edgar Blanco Project Management | Digital Projects | Business & Tecnhology | Agile & Data-Driven" [ref=e212]:
+        - /url: https://www.linkedin.com/in/edgar-blanco-9a4604351/
+        - paragraph: Edgar Blanco
+        - paragraph: Project Management | Digital Projects | Business & Tecnhology | Agile & Data-Driven
+      - paragraph: Connected on February 19, 2026
+      - link "Message" [ref=e213] [nth=49]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAFfVOIwBjPPnmrw4TTpmgqsHzs7uDiLBZnc&recipient=ACoAAFfVOIwBjPPnmrw4TTpmgqsHzs7uDiLBZnc&interop=msgOverlay
+      - button "Show more actions" [ref=e214] [nth=49]
+      - link [ref=e215] [nth=50]:
+        - /url: https://www.linkedin.com/in/sneha-nair-0710/
+        - figure:
+          - img "Sneha Nair is open to work"
+      - link "Sneha Nair Project Management | Digital & E-Commerce Projects | Agile | Global Project Delivery | MBA - IT Management" [ref=e216]:
+        - /url: https://www.linkedin.com/in/sneha-nair-0710/
+        - paragraph: Sneha Nair
+        - paragraph: Project Management | Digital & E-Commerce Projects | Agile | Global Project Delivery | MBA - IT Management
+      - paragraph: Connected on February 19, 2026
+      - link "Message" [ref=e217] [nth=50]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAACiY87UBkdke12EbSrGWzXJP7vyvekJPNIo&recipient=ACoAACiY87UBkdke12EbSrGWzXJP7vyvekJPNIo&interop=msgOverlay
+      - button "Show more actions" [ref=e218] [nth=50]
+      - link [ref=e219] [nth=51]:
+        - /url: https://www.linkedin.com/in/carlos-garc%C3%ADa-roche-55aa3246/
+        - figure:
+          - img "Carlos Garc├¡a RocheÔÇÖs profile picture"
+      - link "Carlos Garc├¡a Roche Consultor de Procesos & Responsable BPO Servicios de Financiaci├│n" [ref=e220]:
+        - /url: https://www.linkedin.com/in/carlos-garc%C3%ADa-roche-55aa3246/
+        - paragraph: Carlos Garc├¡a Roche
+        - paragraph: Consultor de Procesos & Responsable BPO Servicios de Financiaci├│n
+      - paragraph: Connected on February 18, 2026
+      - link "Message" [ref=e221] [nth=51]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAnDW5YB9uRHvrdy-IwINCwDHHMKEQ4fifg&recipient=ACoAAAnDW5YB9uRHvrdy-IwINCwDHHMKEQ4fifg&interop=msgOverlay
+      - button "Show more actions" [ref=e222] [nth=51]
+      - link [ref=e223] [nth=52]:
+        - /url: https://www.linkedin.com/in/mattreuer/
+        - figure:
+          - img "Matt Reuer, P.E.ÔÇÖs profile picture"
+      - link "Matt Reuer, P.E. Senior Design Manager @ Sundt Construction | Professional Engineer" [ref=e224]:
+        - /url: https://www.linkedin.com/in/mattreuer/
+        - paragraph: Matt Reuer, P.E.
+        - paragraph: Senior Design Manager @ Sundt Construction | Professional Engineer
+      - paragraph: Connected on February 18, 2026
+      - link "Message" [ref=e225] [nth=52]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAD6UYsB082sNHGPQQQ-Y-I7pBD2HO-ft8Y&recipient=ACoAAAD6UYsB082sNHGPQQQ-Y-I7pBD2HO-ft8Y&interop=msgOverlay
+      - button "Show more actions" [ref=e226] [nth=52]
+      - link [ref=e227] [nth=53]:
+        - /url: https://www.linkedin.com/in/marcelino-lominchar/
+        - figure:
+          - img "Marcelino LomincharÔÇÖs profile picture"
+      - link "Marcelino Lominchar Director de Programas de Open Enrollment. ├ürea Acad├®mica. IE Business School (Instituto de Empresa). IE University." [ref=e228]:
+        - /url: https://www.linkedin.com/in/marcelino-lominchar/
+        - paragraph: Marcelino Lominchar
+        - paragraph: Director de Programas de Open Enrollment. ├ürea Acad├®mica. IE Business School (Instituto de Empresa). IE University.
+      - paragraph: Connected on February 18, 2026
+      - link "Message" [ref=e229] [nth=53]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAALI63gBEUAdYNnh-ffumEq8zml5KGDcVXY&recipient=ACoAAALI63gBEUAdYNnh-ffumEq8zml5KGDcVXY&interop=msgOverlay
+      - button "Show more actions" [ref=e230] [nth=53]
+      - link [ref=e231] [nth=54]:
+        - /url: https://www.linkedin.com/in/marco-antonio-reyna-reyes-pmp%C2%AE-31121029/
+        - figure:
+          - img "Marco Antonio Reyna Reyes - (PMP┬«)ÔÇÖs profile picture"
+      - link "Marco Antonio Reyna Reyes - (PMP┬«) PMP┬« con 25+ a├▒os liderando proyectos y portafolios en miner├¡a e infraestructura. Experto en planificaci├│n, costos y riesgos. Mi visi├│n estrat├®gica maximiza inversiones y reduce riesgos en entornos complejo" [ref=e232]:
+        - /url: https://www.linkedin.com/in/marco-antonio-reyna-reyes-pmp%C2%AE-31121029/
+        - paragraph: Marco Antonio Reyna Reyes - (PMP┬«)
+        - paragraph: PMP┬« con 25+ a├▒os liderando proyectos y portafolios en miner├¡a e infraestructura. Experto en planificaci├│n, costos y riesgos. Mi visi├│n estrat├®gica maximiza inversiones y reduce riesgos en entornos complejo
+      - paragraph: Connected on February 18, 2026
+      - link "Message" [ref=e233] [nth=54]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAXner0Bg-AptBnBVUSjSRyDxUYHQyymbpE&recipient=ACoAAAXner0Bg-AptBnBVUSjSRyDxUYHQyymbpE&interop=msgOverlay
+      - button "Show more actions" [ref=e234] [nth=54]
+      - link [ref=e235] [nth=55]:
+        - /url: https://www.linkedin.com/in/raul-d%C3%ADaz/en/
+        - figure:
+          - img "Jos├® Diaz Miranda is open to work"
+      - link "Jos├® Diaz Miranda Project Control Manager" [ref=e236]:
+        - /url: https://www.linkedin.com/in/raul-d%C3%ADaz/en/
+        - paragraph: Jos├® Diaz Miranda
+        - paragraph: Project Control Manager
+      - paragraph: Connected on February 18, 2026
+      - link "Message" [ref=e237] [nth=55]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAABjfsSsBYid590LNGmURTOE-Fws_40QMXaQ&recipient=ACoAABjfsSsBYid590LNGmURTOE-Fws_40QMXaQ&interop=msgOverlay
+      - button "Show more actions" [ref=e238] [nth=55]
+      - link [ref=e239] [nth=56]:
+        - /url: https://www.linkedin.com/in/michael-teh-04a51042/
+        - figure:
+          - img "Michael TehÔÇÖs profile picture"
+      - link "Michael Teh Commercial Director | Business Development | Project Manager" [ref=e240]:
+        - /url: https://www.linkedin.com/in/michael-teh-04a51042/
+        - paragraph: Michael Teh
+        - paragraph: Commercial Director | Business Development | Project Manager
+      - paragraph: Connected on February 18, 2026
+      - link "Message" [ref=e241] [nth=56]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAj5bToBX-TsASuJGhZmc_7d5bV7GFZrZUs&recipient=ACoAAAj5bToBX-TsASuJGhZmc_7d5bV7GFZrZUs&interop=msgOverlay
+      - button "Show more actions" [ref=e242] [nth=56]
+      - link [ref=e243] [nth=57]:
+        - /url: https://www.linkedin.com/in/tylerjstickler/
+        - figure:
+          - img "Tyler J. Stickler, PMPÔÇÖs profile picture"
+      - link "Tyler J. Stickler, PMP Project & Program Leader | Doctoral Student | Operations & Process Improvement | Leadership & Strategy | Storytelling for Impact" [ref=e244]:
+        - /url: https://www.linkedin.com/in/tylerjstickler/
+        - paragraph: Tyler J. Stickler, PMP
+        - paragraph: Project & Program Leader | Doctoral Student | Operations & Process Improvement | Leadership & Strategy | Storytelling for Impact
+      - paragraph: Connected on February 16, 2026
+      - link "Message" [ref=e245] [nth=57]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAC-X1w4B7cGVQjxcrBAdvYzvbqJev7FUSFg&recipient=ACoAAC-X1w4B7cGVQjxcrBAdvYzvbqJev7FUSFg&interop=msgOverlay
+      - button "Show more actions" [ref=e246] [nth=57]
+      - link [ref=e247] [nth=58]:
+        - /url: https://www.linkedin.com/in/lis-marie-delgado-919914190/
+        - figure:
+          - img "Lis Marie DelgadoÔÇÖs profile picture"
+      - link "Lis Marie Delgado Ingeniera Civil" [ref=e248]:
+        - /url: https://www.linkedin.com/in/lis-marie-delgado-919914190/
+        - paragraph: Lis Marie Delgado
+        - paragraph: Ingeniera Civil
+      - paragraph: Connected on February 14, 2026
+      - link "Message" [ref=e249] [nth=58]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAACz8XSUBQc9JmQlZlJvXQ7oXShCtoBx4kRc&recipient=ACoAACz8XSUBQc9JmQlZlJvXQ7oXShCtoBx4kRc&interop=msgOverlay
+      - button "Show more actions" [ref=e250] [nth=58]
+      - link [ref=e251] [nth=59]:
+        - /url: https://www.linkedin.com/in/martin-loureiro-barrientos-37353967/
+        - figure:
+          - img "Martin Loureiro-BarrientosÔÇÖ profile picture"
+      - link "Martin Loureiro-Barrientos ÔÇó Principal Consultant Digital Engineering || BEng Construction Management, Arch. Tech. & Engineering || BA Int. Arch. || VDC, BIM, CAD, GIS, CAM || AI, Automation & Data Driven Solutions Enthusiast in the Industry 4.0 ÔÇó" [ref=e252]:
+        - /url: https://www.linkedin.com/in/martin-loureiro-barrientos-37353967/
+        - paragraph: Martin Loureiro-Barrientos
+        - paragraph: ÔÇó Principal Consultant Digital Engineering || BEng Construction Management, Arch. Tech. & Engineering || BA Int. Arch. || VDC, BIM, CAD, GIS, CAM || AI, Automation & Data Driven Solutions Enthusiast in the Industry 4.0 ÔÇó
+      - paragraph: Connected on February 14, 2026
+      - link "Message" [ref=e253] [nth=59]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAA4jnccBnDn9FAoG-KOqxCxoStCiFaCFy2E&recipient=ACoAAA4jnccBnDn9FAoG-KOqxCxoStCiFaCFy2E&interop=msgOverlay
+      - button "Show more actions" [ref=e254] [nth=59]
+      - link [ref=e255] [nth=60]:
+        - /url: https://www.linkedin.com/in/julioidrogo/en/
+        - figure:
+          - img "Julio Cesar Idrogo RojasÔÇÖ profile picture"
+      - link "Julio Cesar Idrogo Rojas IT Project Manager | Critical Infrastructure, Cloud, and 24/7 Operations | Technology Transformation and Delivery | 10+ Years Leading Multicultural IT Teams" [ref=e256]:
+        - /url: https://www.linkedin.com/in/julioidrogo/en/
+        - paragraph: Julio Cesar Idrogo Rojas
+        - paragraph: IT Project Manager | Critical Infrastructure, Cloud, and 24/7 Operations | Technology Transformation and Delivery | 10+ Years Leading Multicultural IT Teams
+      - paragraph: Connected on February 13, 2026
+      - link "Message" [ref=e257] [nth=60]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAQy8xkBZJZgfEokqIJiWmP5FKZzJu-3Rg8&recipient=ACoAAAQy8xkBZJZgfEokqIJiWmP5FKZzJu-3Rg8&interop=msgOverlay
+      - button "Show more actions" [ref=e258] [nth=60]
+      - link [ref=e259] [nth=61]:
+        - /url: https://www.linkedin.com/in/chandan-burnwal-4027109/
+        - figure:
+          - img "CHANDAN BURNWALÔÇÖs profile picture"
+      - link "CHANDAN BURNWAL Director,Technology Consulting" [ref=e260]:
+        - /url: https://www.linkedin.com/in/chandan-burnwal-4027109/
+        - paragraph: CHANDAN BURNWAL
+        - paragraph: Director,Technology Consulting
+      - paragraph: Connected on February 13, 2026
+      - link "Message" [ref=e261] [nth=61]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAG090IB692xL3q_ZUGgn4gjhXJugeM4AVg&recipient=ACoAAAG090IB692xL3q_ZUGgn4gjhXJugeM4AVg&interop=msgOverlay
+      - button "Show more actions" [ref=e262] [nth=61]
+      - link [ref=e263] [nth=62]:
+        - /url: https://www.linkedin.com/in/victor-tan-29269029/
+        - figure:
+          - img "Victor TanÔÇÖs profile picture"
+      - link "Victor Tan Senior Estimator at Subsea 7 Singapore" [ref=e264]:
+        - /url: https://www.linkedin.com/in/victor-tan-29269029/
+        - paragraph: Victor Tan
+        - paragraph: Senior Estimator at Subsea 7 Singapore
+      - paragraph: Connected on February 13, 2026
+      - link "Message" [ref=e265] [nth=62]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAX5Mo4BIfv7Rz7Hz_kD9Kg7PhmhvP4oB0U&recipient=ACoAAAX5Mo4BIfv7Rz7Hz_kD9Kg7PhmhvP4oB0U&interop=msgOverlay
+      - button "Show more actions" [ref=e266] [nth=62]
+      - link [ref=e267] [nth=63]:
+        - /url: https://www.linkedin.com/in/nkumar-2286/
+        - figure:
+          - img "Niranjan KumarÔÇÖs profile picture"
+      - link "Niranjan Kumar Digital Transformation & Business Process Simplification || AGM - Techno Electric || Next100 CIO 2023 Winner || ERP || Dashboards" [ref=e268]:
+        - /url: https://www.linkedin.com/in/nkumar-2286/
+        - paragraph: Niranjan Kumar
+        - paragraph: Digital Transformation & Business Process Simplification || AGM - Techno Electric || Next100 CIO 2023 Winner || ERP || Dashboards
+      - paragraph: Connected on February 10, 2026
+      - link "Message" [ref=e269] [nth=63]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAeFjQgBCDMpEqGxNP-jrBvaPKvfts6w6qE&recipient=ACoAAAeFjQgBCDMpEqGxNP-jrBvaPKvfts6w6qE&interop=msgOverlay
+      - button "Show more actions" [ref=e270] [nth=63]
+      - link [ref=e271] [nth=64]:
+        - /url: https://www.linkedin.com/in/alvaroalgara/
+        - figure:
+          - img "Alvaro AlgaraÔÇÖs profile picture"
+      - link "Alvaro Algara Founding Partner | Automation | RPA | AI Agents | Digital Transformation" [ref=e272]:
+        - /url: https://www.linkedin.com/in/alvaroalgara/
+        - paragraph: Alvaro Algara
+        - paragraph: Founding Partner | Automation | RPA | AI Agents | Digital Transformation
+      - paragraph: Connected on February 9, 2026
+      - link "Message" [ref=e273] [nth=64]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAhx0zkBebVtyndeRcuhi8_K_Up_7s-Bdwg&recipient=ACoAAAhx0zkBebVtyndeRcuhi8_K_Up_7s-Bdwg&interop=msgOverlay
+      - button "Show more actions" [ref=e274] [nth=64]
+      - link [ref=e275] [nth=65]:
+        - /url: https://www.linkedin.com/in/sofiagrimaux/
+        - figure:
+          - img "Sofia GrimauxÔÇÖs profile picture"
+      - link "Sofia Grimaux Project Manager | Mediterranean Landscape & Garden Projects | Sustainable Design in Mallorca" [ref=e276]:
+        - /url: https://www.linkedin.com/in/sofiagrimaux/
+        - paragraph: Sofia Grimaux
+        - paragraph: Project Manager | Mediterranean Landscape & Garden Projects | Sustainable Design in Mallorca
+      - paragraph: Connected on February 8, 2026
+      - link "Message" [ref=e277] [nth=65]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAACqpR9kBc8S6weox9gKzP4DMKE6yn-Ku5CI&recipient=ACoAACqpR9kBc8S6weox9gKzP4DMKE6yn-Ku5CI&interop=msgOverlay
+      - button "Show more actions" [ref=e278] [nth=65]
+      - link [ref=e279] [nth=66]:
+        - /url: https://www.linkedin.com/in/javier-moreno-olavarria-542a53108/
+        - figure:
+          - img "Javier Moreno OlavarriaÔÇÖs profile picture"
+      - link "Javier Moreno Olavarria Encargado de Expansi├│n y desarrollo en HD COVALCO Mallorca" [ref=e280]:
+        - /url: https://www.linkedin.com/in/javier-moreno-olavarria-542a53108/
+        - paragraph: Javier Moreno Olavarria
+        - paragraph: Encargado de Expansi├│n y desarrollo en HD COVALCO Mallorca
+      - paragraph: Connected on February 8, 2026
+      - link "Message" [ref=e281] [nth=66]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAABs1JEIBZ4oDHrSrmQIcCezLsNumLTKdrBU&recipient=ACoAABs1JEIBZ4oDHrSrmQIcCezLsNumLTKdrBU&interop=msgOverlay
+      - button "Show more actions" [ref=e282] [nth=66]
+      - link [ref=e283] [nth=67]:
+        - /url: https://www.linkedin.com/in/ana-biezma-5186848/
+        - figure:
+          - img "Ana BiezmaÔÇÖs profile picture"
+      - link "Ana Biezma Delivery & Quality Optimization Senior Manager" [ref=e284]:
+        - /url: https://www.linkedin.com/in/ana-biezma-5186848/
+        - paragraph: Ana Biezma
+        - paragraph: Delivery & Quality Optimization Senior Manager
+      - paragraph: Connected on February 7, 2026
+      - link "Message" [ref=e285] [nth=67]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAGF7eQBG-Hm2RBS23QyXU2TntGVJ-aiIDw&recipient=ACoAAAGF7eQBG-Hm2RBS23QyXU2TntGVJ-aiIDw&interop=msgOverlay
+      - button "Show more actions" [ref=e286] [nth=67]
+      - link [ref=e287] [nth=68]:
+        - /url: https://www.linkedin.com/in/aina-birba-v%C3%A1zquez-2a1004b3/
+        - figure:
+          - img "Aina Birba V├ízquezÔÇÖs profile picture"
+      - link "Aina Birba V├ízquez Pedagoga, Gesti├│n de Formaci├│n" [ref=e288]:
+        - /url: https://www.linkedin.com/in/aina-birba-v%C3%A1zquez-2a1004b3/
+        - paragraph: Aina Birba V├ízquez
+        - paragraph: Pedagoga, Gesti├│n de Formaci├│n
+      - paragraph: Connected on February 7, 2026
+      - link "Message" [ref=e289] [nth=68]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAABgHDJkBL_hSucJfr0B2No52TOv7ltU7NSM&recipient=ACoAABgHDJkBL_hSucJfr0B2No52TOv7ltU7NSM&interop=msgOverlay
+      - button "Show more actions" [ref=e290] [nth=68]
+      - link [ref=e291] [nth=69]:
+        - /url: https://www.linkedin.com/in/hildaariasmora/
+        - figure:
+          - img "Hilda Arias Mora is open to work"
+      - link "Hilda Arias Mora Tourism Graduate from Universitat de les Illes Balears" [ref=e292]:
+        - /url: https://www.linkedin.com/in/hildaariasmora/
+        - paragraph: Hilda Arias Mora
+        - paragraph: Tourism Graduate from Universitat de les Illes Balears
+      - paragraph: Connected on February 7, 2026
+      - link "Message" [ref=e293] [nth=69]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADXGRxEBU29vEUySU0rJlqFfxqYqd5oThhY&recipient=ACoAADXGRxEBU29vEUySU0rJlqFfxqYqd5oThhY&interop=msgOverlay
+      - button "Show more actions" [ref=e294] [nth=69]
+      - link [ref=e295] [nth=70]:
+        - /url: https://www.linkedin.com/in/antonella-fontanella-14926958/
+        - figure:
+          - img "Antonella FontanellaÔÇÖs profile picture"
+      - link "Antonella Fontanella Business Development Manager en HBX Group | Proceso de venta" [ref=e296]:
+        - /url: https://www.linkedin.com/in/antonella-fontanella-14926958/
+        - paragraph: Antonella Fontanella
+        - paragraph: Business Development Manager en HBX Group | Proceso de venta
+      - paragraph: Connected on February 7, 2026
+      - link "Message" [ref=e297] [nth=70]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAwj-4kBkZqCMP6ej3AvvcKN1N73SMcZ8wA&recipient=ACoAAAwj-4kBkZqCMP6ej3AvvcKN1N73SMcZ8wA&interop=msgOverlay
+      - button "Show more actions" [ref=e298] [nth=70]
+      - link [ref=e299] [nth=71]:
+        - /url: https://www.linkedin.com/in/andresmocco/en/
+        - figure:
+          - img "Andres MoccoÔÇÖs profile picture"
+      - link "Andres Mocco Software Developer" [ref=e300]:
+        - /url: https://www.linkedin.com/in/andresmocco/en/
+        - paragraph: Andres Mocco
+        - paragraph: Software Developer
+      - paragraph: Connected on February 7, 2026
+      - link "Message" [ref=e301] [nth=71]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAABlWDCgBLO17c8r0EbEyymg9isddbkV2mF4&recipient=ACoAABlWDCgBLO17c8r0EbEyymg9isddbkV2mF4&interop=msgOverlay
+      - button "Show more actions" [ref=e302] [nth=71]
+      - link [ref=e303] [nth=72]:
+        - /url: https://www.linkedin.com/in/jxliang/
+        - figure:
+          - img "Jacky LiangÔÇÖs profile picture"
+      - link "Jacky Liang Managing Director at Techwise Offshore Group" [ref=e304]:
+        - /url: https://www.linkedin.com/in/jxliang/
+        - paragraph: Jacky Liang
+        - paragraph: Managing Director at Techwise Offshore Group
+      - paragraph: Connected on February 7, 2026
+      - link "Message" [ref=e305] [nth=72]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAwGYW0Bh1ZO3rtfBYfHghMJyGUadc58QzE&recipient=ACoAAAwGYW0Bh1ZO3rtfBYfHghMJyGUadc58QzE&interop=msgOverlay
+      - button "Show more actions" [ref=e306] [nth=72]
+      - link [ref=e307] [nth=73]:
+        - /url: https://www.linkedin.com/in/alfonso-n%C3%BA%C3%B1ez-s%C3%A1nchez-a66684167/
+        - figure:
+          - img "Alfonso N├║├▒ez S├ínchezÔÇÖs profile picture"
+      - link "Alfonso N├║├▒ez S├ínchez Jefe de Proyectos Sistemas" [ref=e308]:
+        - /url: https://www.linkedin.com/in/alfonso-n%C3%BA%C3%B1ez-s%C3%A1nchez-a66684167/
+        - paragraph: Alfonso N├║├▒ez S├ínchez
+        - paragraph: Jefe de Proyectos Sistemas
+      - paragraph: Connected on February 7, 2026
+      - link "Message" [ref=e309] [nth=73]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAACfJ4O4BpE0utyi4e6zrDEDzH_6-Tt9tDxQ&recipient=ACoAACfJ4O4BpE0utyi4e6zrDEDzH_6-Tt9tDxQ&interop=msgOverlay
+      - button "Show more actions" [ref=e310] [nth=73]
+      - link [ref=e311] [nth=74]:
+        - /url: https://www.linkedin.com/in/%C3%A1lvaro-toledano-mart%C3%ADn-b7b355157/
+        - figure:
+          - img "├ülvaro Toledano Mart├¡nÔÇÖs profile picture"
+      - link "├ülvaro Toledano Mart├¡n Fue a Universidad Polit├®cnica de Madrid" [ref=e312]:
+        - /url: https://www.linkedin.com/in/%C3%A1lvaro-toledano-mart%C3%ADn-b7b355157/
+        - paragraph: ├ülvaro Toledano Mart├¡n
+        - paragraph: Fue a Universidad Polit├®cnica de Madrid
+      - paragraph: Connected on February 7, 2026
+      - link "Message" [ref=e313] [nth=74]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAACWa0U8BnHNc6V5hk0lfXCPNcDZ3XfkuukA&recipient=ACoAACWa0U8BnHNc6V5hk0lfXCPNcDZ3XfkuukA&interop=msgOverlay
+      - button "Show more actions" [ref=e314] [nth=74]
+      - link [ref=e315] [nth=75]:
+        - /url: https://www.linkedin.com/in/georgina-stella-207876129/
+        - figure:
+          - img "Georgina StellaÔÇÖs profile picture"
+      - link "Georgina Stella Project Manager" [ref=e316]:
+        - /url: https://www.linkedin.com/in/georgina-stella-207876129/
+        - paragraph: Georgina Stella
+        - paragraph: Project Manager
+      - paragraph: Connected on February 7, 2026
+      - link "Message" [ref=e317] [nth=75]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAB-hUKcBjtNX1LyXlCGOZILofGbuNVAMOE4&recipient=ACoAAB-hUKcBjtNX1LyXlCGOZILofGbuNVAMOE4&interop=msgOverlay
+      - button "Show more actions" [ref=e318] [nth=75]
+      - link [ref=e319] [nth=76]:
+        - /url: https://www.linkedin.com/in/vijesh-thota-81623bb/
+        - figure:
+          - img "Vijesh ThotaÔÇÖs profile picture"
+      - link "Vijesh Thota Executive Director & CFO at Reliance Infrastructure Limited" [ref=e320]:
+        - /url: https://www.linkedin.com/in/vijesh-thota-81623bb/
+        - paragraph: Vijesh Thota
+        - paragraph: Executive Director & CFO at Reliance Infrastructure Limited
+      - paragraph: Connected on February 6, 2026
+      - link "Message" [ref=e321] [nth=76]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAH-CdIBfStIkCZ2KKl3LCBACq6stpKBZmo&recipient=ACoAAAH-CdIBfStIkCZ2KKl3LCBACq6stpKBZmo&interop=msgOverlay
+      - button "Show more actions" [ref=e322] [nth=76]
+      - link [ref=e323] [nth=77]:
+        - /url: https://www.linkedin.com/in/chen-heng/
+        - figure:
+          - img "Chen HengÔÇÖs profile picture"
+      - link "Chen Heng Offshore T&I | EPCI Management | Asset Management | MEng, MBA, PMP" [ref=e324]:
+        - /url: https://www.linkedin.com/in/chen-heng/
+        - paragraph: Chen Heng
+        - paragraph: Offshore T&I | EPCI Management | Asset Management | MEng, MBA, PMP
+      - paragraph: Connected on February 6, 2026
+      - link "Message" [ref=e325] [nth=77]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAASPI4UB9Xf0AhCQAJlyhlmFBydT-hG19xM&recipient=ACoAAASPI4UB9Xf0AhCQAJlyhlmFBydT-hG19xM&interop=msgOverlay
+      - button "Show more actions" [ref=e326] [nth=77]
+      - link [ref=e327] [nth=78]:
+        - /url: https://www.linkedin.com/in/anna-duchi-calder%C3%B3n/
+        - figure:
+          - img "Anna Duchi Calder├│nÔÇÖs profile picture"
+      - link "Anna Duchi Calder├│n MasterÔÇÖs Degree in Digital Marketing and E-commerce" [ref=e328]:
+        - /url: https://www.linkedin.com/in/anna-duchi-calder%C3%B3n/
+        - paragraph: Anna Duchi Calder├│n
+        - paragraph: MasterÔÇÖs Degree in Digital Marketing and E-commerce
+      - paragraph: Connected on February 6, 2026
+      - link "Message" [ref=e329] [nth=78]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADUPcsUB1p8vjT77f72Fi8rPTc_-656Vjro&recipient=ACoAADUPcsUB1p8vjT77f72Fi8rPTc_-656Vjro&interop=msgOverlay
+      - button "Show more actions" [ref=e330] [nth=78]
+      - link [ref=e331] [nth=79]:
+        - /url: https://www.linkedin.com/in/pedroespitia/
+        - figure:
+          - img "Pedro Enrique Espitia ZambranoÔÇÖs profile picture"
+      - link "Pedro Enrique Espitia Zambrano Ôÿà PhD en Tecnolog├¡a y Gesti├│n del Conocimiento | Docente Investigador Catedr├ítico y Dise├▒ador | Editor de Publicaciones Cient├¡ficas | Consultor I.T. e I+D+i Gesti├│n del Cambio | Gestor de proyectos | Design Thinker |" [ref=e332]:
+        - /url: https://www.linkedin.com/in/pedroespitia/
+        - paragraph: Pedro Enrique Espitia Zambrano
+        - paragraph: Ôÿà PhD en Tecnolog├¡a y Gesti├│n del Conocimiento | Docente Investigador Catedr├ítico y Dise├▒ador | Editor de Publicaciones Cient├¡ficas | Consultor I.T. e I+D+i Gesti├│n del Cambio | Gestor de proyectos | Design Thinker |
+      - paragraph: Connected on February 5, 2026
+      - link "Message" [ref=e333] [nth=79]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAIQxFsBMuF96ejOMekLN0qQ2ndO-y1xM0s&recipient=ACoAAAIQxFsBMuF96ejOMekLN0qQ2ndO-y1xM0s&interop=msgOverlay
+      - button "Show more actions" [ref=e334] [nth=79]
+      - link [ref=e335] [nth=80]:
+        - /url: https://www.linkedin.com/in/szymonpawlowski/
+        - figure:
+          - img "Szymon Paw┼éowskiÔÇÖs profile picture"
+      - 'link "Szymon Paw┼éowski Co-Author of PRINCE2 Project Management (v7) and PRINCE2 Agile (v2), Consultant, Mentor & Trainer: PRINCE2, PRINCE2 Agile, MoR, MSP, MoP, P3O, PMI, AgilePM, Scrum, TenStep"':
+        - /url: https://www.linkedin.com/in/szymonpawlowski/
+        - paragraph: Szymon Paw┼éowski
+        - paragraph: "Co-Author of PRINCE2 Project Management (v7) and PRINCE2 Agile (v2), Consultant, Mentor & Trainer: PRINCE2, PRINCE2 Agile, MoR, MSP, MoP, P3O, PMI, AgilePM, Scrum, TenStep"
+      - paragraph: Connected on February 5, 2026
+      - link "Message" [ref=e336] [nth=80]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAHFoB8Byyv5aMgacCOOyVxk6Jvme74f2ss&recipient=ACoAAAHFoB8Byyv5aMgacCOOyVxk6Jvme74f2ss&interop=msgOverlay
+      - button "Show more actions" [ref=e337] [nth=80]
+      - link [ref=e338] [nth=81]:
+        - /url: https://www.linkedin.com/in/davidmcdonagh76/
+        - figure:
+          - img "David McDonaghÔÇÖs profile picture"
+      - link "David McDonagh Project Director | Executive Programme Delivery & Infrastructure Leadership | KSA & UK" [ref=e339]:
+        - /url: https://www.linkedin.com/in/davidmcdonagh76/
+        - paragraph: David McDonagh
+        - paragraph: Project Director | Executive Programme Delivery & Infrastructure Leadership | KSA & UK
+      - paragraph: Connected on February 5, 2026
+      - link "Message" [ref=e340] [nth=81]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAABNoyiABVE5uOxzORlCsWsjNgrOj-itPaVI&recipient=ACoAABNoyiABVE5uOxzORlCsWsjNgrOj-itPaVI&interop=msgOverlay
+      - button "Show more actions" [ref=e341] [nth=81]
+      - link [ref=e342] [nth=82]:
+        - /url: https://www.linkedin.com/in/pedro-poveda-ramos/
+        - figure:
+          - img "Pedro Poveda RamosÔÇÖ profile picture"
+      - link "Pedro Poveda Ramos ÔÜÖ´©Å Simplifico los procesos a las Pymes a mejorar sus procesos productivos ­ƒôîConsultor├¡a ­ƒôîAsesoramiento ­ƒæé Si necesitas ayuda te escucho" [ref=e343]:
+        - /url: https://www.linkedin.com/in/pedro-poveda-ramos/
+        - paragraph: Pedro Poveda Ramos
+        - paragraph: ÔÜÖ´©Å Simplifico los procesos a las Pymes a mejorar sus procesos productivos ­ƒôîConsultor├¡a ­ƒôîAsesoramiento ­ƒæé Si necesitas ayuda te escucho
+      - paragraph: Connected on February 5, 2026
+      - link "Message" [ref=e344] [nth=82]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAA24UTABupC3ryna95PTRRGeufUy9aNTiwc&recipient=ACoAAA24UTABupC3ryna95PTRRGeufUy9aNTiwc&interop=msgOverlay
+      - button "Show more actions" [ref=e345] [nth=82]
+      - link [ref=e346] [nth=83]:
+        - /url: https://www.linkedin.com/in/rich-hiles/
+        - figure:
+          - img "Dr. Rich Hiles, DBA, PMPÔÇÖs profile picture"
+      - link "Dr. Rich Hiles, DBA, PMP Adjunct Faculty | Corporate Trainer | Project/Program Manager | Learning & Development Specialist" [ref=e347]:
+        - /url: https://www.linkedin.com/in/rich-hiles/
+        - paragraph: Dr. Rich Hiles, DBA, PMP
+        - paragraph: Adjunct Faculty | Corporate Trainer | Project/Program Manager | Learning & Development Specialist
+      - paragraph: Connected on February 4, 2026
+      - link "Message" [ref=e348] [nth=83]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAADiafkBHw32PwMtj5KwI3x07Mg0JVPRuBI&recipient=ACoAAADiafkBHw32PwMtj5KwI3x07Mg0JVPRuBI&interop=msgOverlay
+      - button "Show more actions" [ref=e349] [nth=83]
+      - link [ref=e350] [nth=84]:
+        - /url: https://www.linkedin.com/in/carsten-tautz/
+        - figure:
+          - img "Carsten TautzÔÇÖs profile picture"
+      - link "Carsten Tautz Strategy Execution | Project Management Office Advisor | Member of the PMI PMO Global Awards Judging Committee" [ref=e351]:
+        - /url: https://www.linkedin.com/in/carsten-tautz/
+        - paragraph: Carsten Tautz
+        - paragraph: Strategy Execution | Project Management Office Advisor | Member of the PMI PMO Global Awards Judging Committee
+      - paragraph: Connected on February 4, 2026
+      - link "Message" [ref=e352] [nth=84]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAABqxSABvfBrxW75RiODqomgD1ZRUkUeJvk&recipient=ACoAAABqxSABvfBrxW75RiODqomgD1ZRUkUeJvk&interop=msgOverlay
+      - button "Show more actions" [ref=e353] [nth=84]
+      - link [ref=e354] [nth=85]:
+        - /url: https://www.linkedin.com/in/eyad-alhassan-emba-b02035161/
+        - figure:
+          - img "Eyad Alhassan, EMBAÔÇÖs profile picture"
+      - link "Eyad Alhassan, EMBA Section Head of Planning , Operation Excellence |manufacturing | Strategy | Facility Management CFM | CEM | CMRP | CAMA" [ref=e355]:
+        - /url: https://www.linkedin.com/in/eyad-alhassan-emba-b02035161/
+        - paragraph: Eyad Alhassan, EMBA
+        - paragraph: Section Head of Planning , Operation Excellence |manufacturing | Strategy | Facility Management CFM | CEM | CMRP | CAMA
+      - paragraph: Connected on February 4, 2026
+      - link "Message" [ref=e356] [nth=85]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAACagKvIBUQie0eLMExWtw-se-c2FoXOeW4k&recipient=ACoAACagKvIBUQie0eLMExWtw-se-c2FoXOeW4k&interop=msgOverlay
+      - button "Show more actions" [ref=e357] [nth=85]
+      - link [ref=e358] [nth=86]:
+        - /url: https://www.linkedin.com/in/tufailsa/
+        - figure:
+          - img "Syed Tufail AhmedÔÇÖs profile picture"
+      - link "Syed Tufail Ahmed Author ÔÇö Human in the Loop | AI Transformation & Governance | Enterprise AI Execution & Decision Systems | Public Sector & Sovereign-Scale Platforms" [ref=e359]:
+        - /url: https://www.linkedin.com/in/tufailsa/
+        - paragraph: Syed Tufail Ahmed
+        - paragraph: Author ÔÇö Human in the Loop | AI Transformation & Governance | Enterprise AI Execution & Decision Systems | Public Sector & Sovereign-Scale Platforms
+      - paragraph: Connected on February 4, 2026
+      - link "Message" [ref=e360] [nth=86]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAKLcgIBcPi1_ApZPe1ynhhZHT5f-_U2U74&recipient=ACoAAAKLcgIBcPi1_ApZPe1ynhhZHT5f-_U2U74&interop=msgOverlay
+      - button "Show more actions" [ref=e361] [nth=86]
+      - link [ref=e362] [nth=87]:
+        - /url: https://www.linkedin.com/in/vickdini/
+        - figure:
+          - img "Vick DiniÔÇÖs profile picture"
+      - link "Vick Dini PfMP & PMP & LSSBB | PMO & Strategy | Portfolio Management & IT Governance | PhD Researcher in Resilient Systems" [ref=e363]:
+        - /url: https://www.linkedin.com/in/vickdini/
+        - paragraph: Vick Dini
+        - paragraph: PfMP & PMP & LSSBB | PMO & Strategy | Portfolio Management & IT Governance | PhD Researcher in Resilient Systems
+      - paragraph: Connected on February 3, 2026
+      - link "Message" [ref=e364] [nth=87]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAaSktQBrP46AmdOf430FYb0nim0I-O2Coc&recipient=ACoAAAaSktQBrP46AmdOf430FYb0nim0I-O2Coc&interop=msgOverlay
+      - button "Show more actions" [ref=e365] [nth=87]
+      - link [ref=e366] [nth=88]:
+        - /url: https://www.linkedin.com/in/adrian-miguel/
+        - figure:
+          - img "Adrian Miguel Tolan RaucaÔÇÖs profile picture"
+      - link "Adrian Miguel Tolan Rauca Mechanical Engineer | Project Management (PMBOK, Agile, Risk) | Strategy & Data Analytics | Engineering-Driven Projects" [ref=e367]:
+        - /url: https://www.linkedin.com/in/adrian-miguel/
+        - paragraph: Adrian Miguel Tolan Rauca
+        - paragraph: Mechanical Engineer | Project Management (PMBOK, Agile, Risk) | Strategy & Data Analytics | Engineering-Driven Projects
+      - paragraph: Connected on February 3, 2026
+      - link "Message" [ref=e368] [nth=88]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAEci4asBoOQWOEszsLOHygFCNdFqsssE7VQ&recipient=ACoAAEci4asBoOQWOEszsLOHygFCNdFqsssE7VQ&interop=msgOverlay
+      - button "Show more actions" [ref=e369] [nth=88]
+      - link [ref=e370] [nth=89]:
+        - /url: https://www.linkedin.com/in/anandapradhan/
+        - figure:
+          - img "Ananda Pradhan, PMP┬«ÔÇÖs profile picture"
+      - link "Ananda Pradhan, PMP┬« Manager - Plant Engineering Projects | Driving Project Excellence for Critical Manufacturing Infrastructure | 14+ Years of Maximizing Project Success Delivering Value-Driven Outcomes that Elevate Our ­ƒîÄ" [ref=e371]:
+        - /url: https://www.linkedin.com/in/anandapradhan/
+        - paragraph: Ananda Pradhan, PMP┬«
+        - paragraph: Manager - Plant Engineering Projects | Driving Project Excellence for Critical Manufacturing Infrastructure | 14+ Years of Maximizing Project Success Delivering Value-Driven Outcomes that Elevate Our ­ƒîÄ
+      - paragraph: Connected on February 2, 2026
+      - link "Message" [ref=e372] [nth=89]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAo3a40BKTweJGnPT-qa9CcEswtMrKiA-70&recipient=ACoAAAo3a40BKTweJGnPT-qa9CcEswtMrKiA-70&interop=msgOverlay
+      - button "Show more actions" [ref=e373] [nth=89]
+      - link [ref=e374] [nth=90]:
+        - /url: https://www.linkedin.com/in/md-foisal-ali-470700153/
+        - figure:
+          - img "Md Foisal AliÔÇÖs profile picture"
+      - link "Md Foisal Ali Sr. Business Analyst | IBA | PMPC | ERP Specialist | SQL, Data Visualization & Power BI | Driving Digital Transformation | RMG" [ref=e375]:
+        - /url: https://www.linkedin.com/in/md-foisal-ali-470700153/
+        - paragraph: Md Foisal Ali
+        - paragraph: Sr. Business Analyst | IBA | PMPC | ERP Specialist | SQL, Data Visualization & Power BI | Driving Digital Transformation | RMG
+      - paragraph: Connected on February 2, 2026
+      - link "Message" [ref=e376] [nth=90]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAACTyBpQBH0eUTCWl_7cutpIdUJX4_eGeVmg&recipient=ACoAACTyBpQBH0eUTCWl_7cutpIdUJX4_eGeVmg&interop=msgOverlay
+      - button "Show more actions" [ref=e377] [nth=90]
+      - link [ref=e378] [nth=91]:
+        - /url: https://www.linkedin.com/in/ashish-khushu-b844101/
+        - figure:
+          - img "Ashish KhushuÔÇÖs profile picture"
+      - link "Ashish Khushu Chief Technology Officer L&T Technology Services Limited" [ref=e379]:
+        - /url: https://www.linkedin.com/in/ashish-khushu-b844101/
+        - paragraph: Ashish Khushu
+        - paragraph: Chief Technology Officer L&T Technology Services Limited
+      - paragraph: Connected on February 1, 2026
+      - link "Message" [ref=e380] [nth=91]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAA9F5QBX54margFgdcIAHVaRWlY2t2EQGY&recipient=ACoAAAA9F5QBX54margFgdcIAHVaRWlY2t2EQGY&interop=msgOverlay
+      - button "Show more actions" [ref=e381] [nth=91]
+      - link [ref=e382] [nth=92]:
+        - /url: https://www.linkedin.com/in/engelbert-d-silva-0a438022/
+        - figure:
+          - img "Engelbert D'silvaÔÇÖs profile picture"
+      - link "Engelbert D'silva Operations Director at Sheffield Green, Poland." [ref=e383]:
+        - /url: https://www.linkedin.com/in/engelbert-d-silva-0a438022/
+        - paragraph: Engelbert D'silva
+        - paragraph: Operations Director at Sheffield Green, Poland.
+      - paragraph: Connected on February 1, 2026
+      - link "Message" [ref=e384] [nth=92]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAASujHwBg_HO05zlylzcQ3RSKhSRe2s25ao&recipient=ACoAAASujHwBg_HO05zlylzcQ3RSKhSRe2s25ao&interop=msgOverlay
+      - button "Show more actions" [ref=e385] [nth=92]
+      - link [ref=e386] [nth=93]:
+        - /url: https://www.linkedin.com/in/ahmad-moradifard/
+        - figure:
+          - img "Ahmad MoradifardÔÇÖs profile picture"
+      - link "Ahmad Moradifard Product Manager" [ref=e387]:
+        - /url: https://www.linkedin.com/in/ahmad-moradifard/
+        - paragraph: Ahmad Moradifard
+        - paragraph: Product Manager
+      - paragraph: Connected on February 1, 2026
+      - link "Message" [ref=e388] [nth=93]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAABLGJEEB-i6ixL3g8d3KmtB_v7XSAqplXF4&recipient=ACoAABLGJEEB-i6ixL3g8d3KmtB_v7XSAqplXF4&interop=msgOverlay
+      - button "Show more actions" [ref=e389] [nth=93]
+      - link [ref=e390] [nth=94]:
+        - /url: https://www.linkedin.com/in/yashesh-parekh-investorrelation/
+        - figure:
+          - img "Yashesh ParekhÔÇÖs profile picture"
+      - link "Yashesh Parekh DGM - Investor Relations & Corporate Finance" [ref=e391]:
+        - /url: https://www.linkedin.com/in/yashesh-parekh-investorrelation/
+        - paragraph: Yashesh Parekh
+        - paragraph: DGM - Investor Relations & Corporate Finance
+      - paragraph: Connected on January 30, 2026
+      - link "Message" [ref=e392] [nth=94]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAZCiUgB7nWC6ZV4tm5ct7S4cE22udYGtPY&recipient=ACoAAAZCiUgB7nWC6ZV4tm5ct7S4cE22udYGtPY&interop=msgOverlay
+      - button "Show more actions" [ref=e393] [nth=94]
+      - link [ref=e394] [nth=95]:
+        - /url: https://www.linkedin.com/in/patricia-espinozah/
+        - figure:
+          - img "PATRICIA ESPINOZA HERN├üNDEZÔÇÖs profile picture"
+      - link "PATRICIA ESPINOZA HERN├üNDEZ Project Manager | Ingeniera Qu├¡mica | Especialista Senior en SSOMA (HSE) | ISO 45001, 9001, 14001 | Design Thinking & Agile | MBA Candidate/ Liderazgo en Equipos multidisciplinarios" [ref=e395]:
+        - /url: https://www.linkedin.com/in/patricia-espinozah/
+        - paragraph: PATRICIA ESPINOZA HERN├üNDEZ
+        - paragraph: Project Manager | Ingeniera Qu├¡mica | Especialista Senior en SSOMA (HSE) | ISO 45001, 9001, 14001 | Design Thinking & Agile | MBA Candidate/ Liderazgo en Equipos multidisciplinarios
+      - paragraph: Connected on January 30, 2026
+      - link "Message" [ref=e396] [nth=95]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAACg-doUBmiqp2PnxzJAkCro_6PZjb95rwss&recipient=ACoAACg-doUBmiqp2PnxzJAkCro_6PZjb95rwss&interop=msgOverlay
+      - button "Show more actions" [ref=e397] [nth=95]
+      - link [ref=e398] [nth=96]:
+        - /url: https://www.linkedin.com/in/haissonguzman/
+        - figure:
+          - img "Haisson Javier Guzm├ín GaleanoÔÇÖs profile picture"
+      - link "Haisson Javier Guzm├ín Galeano Transformaci├│n Digital | Agile Coach | Project Manager | IA | Procesos Digitales | Product Manager | Product Owner | Gesti├│n del cambio | Banca y Fintech | MBA" [ref=e399]:
+        - /url: https://www.linkedin.com/in/haissonguzman/
+        - paragraph: Haisson Javier Guzm├ín Galeano
+        - paragraph: Transformaci├│n Digital | Agile Coach | Project Manager | IA | Procesos Digitales | Product Manager | Product Owner | Gesti├│n del cambio | Banca y Fintech | MBA
+      - paragraph: Connected on January 30, 2026
+      - link "Message" [ref=e400] [nth=96]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAACb-spcB291aByo6A1w7V_fSLctXObKnlTg&recipient=ACoAACb-spcB291aByo6A1w7V_fSLctXObKnlTg&interop=msgOverlay
+      - button "Show more actions" [ref=e401] [nth=96]
+      - link [ref=e402] [nth=97]:
+        - /url: https://www.linkedin.com/in/tomas-arenas-yepes/
+        - figure:
+          - img "Tom├ís Arenas YepesÔÇÖ profile picture"
+      - link "Tom├ís Arenas Yepes Ingeniero Mec├ínico | Project Manager | Jefe de Producci├│n de Instalaciones | IA & Automatizaci├│n Industrial | Gesti├│n de Activos" [ref=e403]:
+        - /url: https://www.linkedin.com/in/tomas-arenas-yepes/
+        - paragraph: Tom├ís Arenas Yepes
+        - paragraph: Ingeniero Mec├ínico | Project Manager | Jefe de Producci├│n de Instalaciones | IA & Automatizaci├│n Industrial | Gesti├│n de Activos
+      - paragraph: Connected on January 29, 2026
+      - link "Message" [ref=e404] [nth=97]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADT6-7cBFHCVl-IYosTdz3cnO5L4ka8dLtI&recipient=ACoAADT6-7cBFHCVl-IYosTdz3cnO5L4ka8dLtI&interop=msgOverlay
+      - button "Show more actions" [ref=e405] [nth=97]
+      - link [ref=e406] [nth=98]:
+        - /url: https://www.linkedin.com/in/sanjeev-sangwan-b1494491/
+        - figure:
+          - img "Sanjeev Sangwan is open to work"
+      - link "Sanjeev Sangwan Associate Vice President - IT" [ref=e407]:
+        - /url: https://www.linkedin.com/in/sanjeev-sangwan-b1494491/
+        - paragraph: Sanjeev Sangwan
+        - paragraph: Associate Vice President - IT
+      - paragraph: Connected on January 29, 2026
+      - link "Message" [ref=e408] [nth=98]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAABOJ4UABZi7VoHMhcbLQ3B-Z3xUuCKoBRIQ&recipient=ACoAABOJ4UABZi7VoHMhcbLQ3B-Z3xUuCKoBRIQ&interop=msgOverlay
+      - button "Show more actions" [ref=e409] [nth=98]
+      - link [ref=e410] [nth=99]:
+        - /url: https://www.linkedin.com/in/maheshircon/
+        - figure:
+          - img "MAHESH KUMARÔÇÖs profile picture"
+      - 'link "MAHESH KUMAR Chief General Manager @Ircon International Ltd. | Civil Engineering, Specialised in Bridge/Track/Structural Engineering #CONSTEKNOSforum"':
+        - /url: https://www.linkedin.com/in/maheshircon/
+        - paragraph: MAHESH KUMAR
+        - paragraph: "Chief General Manager @Ircon International Ltd. | Civil Engineering, Specialised in Bridge/Track/Structural Engineering #CONSTEKNOSforum"
+      - paragraph: Connected on January 29, 2026
+      - link "Message" [ref=e411] [nth=99]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAC0gGmoBuALNNowzgIIaNsW1OhDtfj0B3e0&recipient=ACoAAC0gGmoBuALNNowzgIIaNsW1OhDtfj0B3e0&interop=msgOverlay
+      - button "Show more actions" [ref=e412] [nth=99]
+      - link [ref=e413] [nth=100]:
+        - /url: https://www.linkedin.com/in/diego-quiros-%F0%9F%87%A8%F0%9F%87%B7-6678449a/
+        - figure:
+          - img "Diego Quiros ­ƒç¿­ƒçÀÔÇÖs profile picture"
+      - link "Diego Quiros ­ƒç¿­ƒçÀ Director & Country Head | PMP┬«, Six Sigma Black Belt & Scrum Master | Scaling BPO & Shared Services in LATAM | Operational Excellence | Leadership Development | Trusted Partner for Global Clients" [ref=e414]:
+        - /url: https://www.linkedin.com/in/diego-quiros-%F0%9F%87%A8%F0%9F%87%B7-6678449a/
+        - paragraph: Diego Quiros ­ƒç¿­ƒçÀ
+        - paragraph: Director & Country Head | PMP┬«, Six Sigma Black Belt & Scrum Master | Scaling BPO & Shared Services in LATAM | Operational Excellence | Leadership Development | Trusted Partner for Global Clients
+      - paragraph: Connected on January 28, 2026
+      - link "Message" [ref=e415] [nth=100]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAABUgIq8B6WZsRx-F5QYs2CynFpRjWOB3jV4&recipient=ACoAABUgIq8B6WZsRx-F5QYs2CynFpRjWOB3jV4&interop=msgOverlay
+      - button "Show more actions" [ref=e416] [nth=100]
+      - link [ref=e417] [nth=101]:
+        - /url: https://www.linkedin.com/in/agrawalsudeep/
+        - figure:
+          - img "Sudeep AgrawalÔÇÖs profile picture"
+      - link "Sudeep Agrawal CIO in Reliance Group India" [ref=e418]:
+        - /url: https://www.linkedin.com/in/agrawalsudeep/
+        - paragraph: Sudeep Agrawal
+        - paragraph: CIO in Reliance Group India
+      - paragraph: Connected on January 28, 2026
+      - link "Message" [ref=e419] [nth=101]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAUPwAEBoPIdOl818abMF7zgdJjpSBAkQ-E&recipient=ACoAAAUPwAEBoPIdOl818abMF7zgdJjpSBAkQ-E&interop=msgOverlay
+      - button "Show more actions" [ref=e420] [nth=101]
+      - link [ref=e421] [nth=102]:
+        - /url: https://www.linkedin.com/in/johnkennedyleadershipimagineering/
+        - figure:
+          - img "john kennedyÔÇÖs profile picture"
+      - link "john kennedy Executive Program Delivery | Program & Operations Executive | Delivering Complex Programs from Concept ÔåÆ Production" [ref=e422]:
+        - /url: https://www.linkedin.com/in/johnkennedyleadershipimagineering/
+        - paragraph: john kennedy
+        - paragraph: Executive Program Delivery | Program & Operations Executive | Delivering Complex Programs from Concept ÔåÆ Production
+      - paragraph: Connected on January 27, 2026
+      - link "Message" [ref=e423] [nth=102]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAIyhzABMezTDHHB3cG5EFlO0F8oO-B9xMM&recipient=ACoAAAIyhzABMezTDHHB3cG5EFlO0F8oO-B9xMM&interop=msgOverlay
+      - button "Show more actions" [ref=e424] [nth=102]
+      - link [ref=e425] [nth=103]:
+        - /url: https://www.linkedin.com/in/adamlui/
+        - figure:
+          - img "Adam LuiÔÇÖs profile picture"
+      - link "Adam Lui Founder/CEO, KudoAI" [ref=e426]:
+        - /url: https://www.linkedin.com/in/adamlui/
+        - paragraph: Adam Lui
+        - paragraph: Founder/CEO, KudoAI
+      - paragraph: Connected on January 27, 2026
+      - link "Message" [ref=e427] [nth=103]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAABKjtMsB5xIMPHAi2KvtEmhTONfzQ3wvrjA&recipient=ACoAABKjtMsB5xIMPHAi2KvtEmhTONfzQ3wvrjA&interop=msgOverlay
+      - button "Show more actions" [ref=e428] [nth=103]
+      - link [ref=e429] [nth=104]:
+        - /url: https://www.linkedin.com/in/alaadalghan/
+        - figure:
+          - img "Alaa DalghanÔÇÖs profile picture"
+      - link "Alaa Dalghan AI Expert. Thought Leader. Keynote Speaker. C-Suite Advisor." [ref=e430]:
+        - /url: https://www.linkedin.com/in/alaadalghan/
+        - paragraph: Alaa Dalghan
+        - paragraph: AI Expert. Thought Leader. Keynote Speaker. C-Suite Advisor.
+      - paragraph: Connected on January 27, 2026
+      - link "Message" [ref=e431] [nth=104]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAD1yVEBD-Fg66tvm2XACRG27_UAlMg1emA&recipient=ACoAAAD1yVEBD-Fg66tvm2XACRG27_UAlMg1emA&interop=msgOverlay
+      - button "Show more actions" [ref=e432] [nth=104]
+      - link [ref=e433] [nth=105]:
+        - /url: https://www.linkedin.com/in/vaijayanti-sankpal-238b123b/
+        - figure:
+          - img "Vaijayanti SankpalÔÇÖs profile picture"
+      - link "Vaijayanti Sankpal Head of Program Management for CVSD at Yazaki India | Electric Vehicles | R&D | EDS l NPD | Vehicle Electrical, Electronics and Software | E-Mobility | Automotive | Passenger & Commercial Vehicles" [ref=e434]:
+        - /url: https://www.linkedin.com/in/vaijayanti-sankpal-238b123b/
+        - paragraph: Vaijayanti Sankpal
+        - paragraph: Head of Program Management for CVSD at Yazaki India | Electric Vehicles | R&D | EDS l NPD | Vehicle Electrical, Electronics and Software | E-Mobility | Automotive | Passenger & Commercial Vehicles
+      - paragraph: Connected on January 27, 2026
+      - link "Message" [ref=e435] [nth=105]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAiHk8wBAckQml7vZyQvYzDhIg-aJ79FQOE&recipient=ACoAAAiHk8wBAckQml7vZyQvYzDhIg-aJ79FQOE&interop=msgOverlay
+      - button "Show more actions" [ref=e436] [nth=105]
+      - link [ref=e437] [nth=106]:
+        - /url: https://www.linkedin.com/in/ankit-saraiya-1006825/
+        - figure:
+          - img "Ankit SaraiyaÔÇÖs profile picture"
+      - link "Ankit Saraiya Director & Chief Executive Officer - Techno Electric & Engineering Co Ltd // Director - Techno Digital Infra Pvt Ltd" [ref=e438]:
+        - /url: https://www.linkedin.com/in/ankit-saraiya-1006825/
+        - paragraph: Ankit Saraiya
+        - paragraph: Director & Chief Executive Officer - Techno Electric & Engineering Co Ltd // Director - Techno Digital Infra Pvt Ltd
+      - paragraph: Connected on January 27, 2026
+      - link "Message" [ref=e439] [nth=106]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAD9LhABD08QVSfcwCjPlpUlJEw8wopbhAI&recipient=ACoAAAD9LhABD08QVSfcwCjPlpUlJEw8wopbhAI&interop=msgOverlay
+      - button "Show more actions" [ref=e440] [nth=106]
+      - link [ref=e441] [nth=107]:
+        - /url: https://www.linkedin.com/in/rajneesh-shrotriya-735a2319/
+        - figure:
+          - img "RAJNEESH SHROTRIYAÔÇÖs profile picture"
+      - link "RAJNEESH SHROTRIYA Chief Technology Officer at Sterling & Wilson Renewable Energy Limited" [ref=e442]:
+        - /url: https://www.linkedin.com/in/rajneesh-shrotriya-735a2319/
+        - paragraph: RAJNEESH SHROTRIYA
+        - paragraph: Chief Technology Officer at Sterling & Wilson Renewable Energy Limited
+      - paragraph: Connected on January 27, 2026
+      - link "Message" [ref=e443] [nth=107]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAPjglkByHtr0U8FsMDzM7TNgFYAguNrhgo&recipient=ACoAAAPjglkByHtr0U8FsMDzM7TNgFYAguNrhgo&interop=msgOverlay
+      - button "Show more actions" [ref=e444] [nth=107]
+      - link [ref=e445] [nth=108]:
+        - /url: https://www.linkedin.com/in/ahmad-shaf-b510a8212/
+        - figure:
+          - img "Ahmad ShafÔÇÖs profile picture"
+      - link "Ahmad Shaf AI Research Specialist | Designing Healthcare AI Solutions | Creating the Next Generation of Intelligent Systems | ML Consultant | Lecturer at CUI | Entrepreneur | Data Scientist | Motivational Speaker" [ref=e446]:
+        - /url: https://www.linkedin.com/in/ahmad-shaf-b510a8212/
+        - paragraph: Ahmad Shaf
+        - paragraph: AI Research Specialist | Designing Healthcare AI Solutions | Creating the Next Generation of Intelligent Systems | ML Consultant | Lecturer at CUI | Entrepreneur | Data Scientist | Motivational Speaker
+      - paragraph: Connected on January 26, 2026
+      - link "Message" [ref=e447] [nth=108]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADXDRm0BAOLoMI9-sbsKUk9hjrdH1FYdmAk&recipient=ACoAADXDRm0BAOLoMI9-sbsKUk9hjrdH1FYdmAk&interop=msgOverlay
+      - button "Show more actions" [ref=e448] [nth=108]
+      - link [ref=e449] [nth=109]:
+        - /url: https://www.linkedin.com/in/alejandro-las-heras-vazquez-ab5131/
+        - figure:
+          - img "Alejandro Las Heras VazquezÔÇÖs profile picture"
+      - link "Alejandro Las Heras Vazquez Consejero Delegado de la Agencia de Ciberseguridad de la Comunidad de Madrid" [ref=e450]:
+        - /url: https://www.linkedin.com/in/alejandro-las-heras-vazquez-ab5131/
+        - paragraph: Alejandro Las Heras Vazquez
+        - paragraph: Consejero Delegado de la Agencia de Ciberseguridad de la Comunidad de Madrid
+      - paragraph: Connected on January 25, 2026
+      - link "Message" [ref=e451] [nth=109]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAAEy-kBZeed3aH6FcZozqw1xbSrTbxMahw&recipient=ACoAAAAEy-kBZeed3aH6FcZozqw1xbSrTbxMahw&interop=msgOverlay
+      - button "Show more actions" [ref=e452] [nth=109]
+      - link [ref=e453] [nth=110]:
+        - /url: https://www.linkedin.com/in/amarjeet1313/
+        - figure:
+          - img "Amarjeet Singh AhluwaliaÔÇÖs profile picture"
+      - link "Amarjeet Singh Ahluwalia Construction Company at Ahluwalia Contracts India Ltd" [ref=e454]:
+        - /url: https://www.linkedin.com/in/amarjeet1313/
+        - paragraph: Amarjeet Singh Ahluwalia
+        - paragraph: Construction Company at Ahluwalia Contracts India Ltd
+      - paragraph: Connected on January 23, 2026
+      - link "Message" [ref=e455] [nth=110]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAKeBKkB0cbtT1BHLMUfjkuXT6mbhNPU9wI&recipient=ACoAAAKeBKkB0cbtT1BHLMUfjkuXT6mbhNPU9wI&interop=msgOverlay
+      - button "Show more actions" [ref=e456] [nth=110]
+      - link [ref=e457] [nth=111]:
+        - /url: https://www.linkedin.com/in/anurag-garg-04404767/
+        - figure:
+          - img "Anurag GargÔÇÖs profile picture"
+      - link "Anurag Garg CIO, Digital Strategy & Transformation, Mahindra Automotive, TechM,Capgemini, IIM Lucknow, SPJIMR" [ref=e458]:
+        - /url: https://www.linkedin.com/in/anurag-garg-04404767/
+        - paragraph: Anurag Garg
+        - paragraph: CIO, Digital Strategy & Transformation, Mahindra Automotive, TechM,Capgemini, IIM Lucknow, SPJIMR
+      - paragraph: Connected on January 23, 2026
+      - link "Message" [ref=e459] [nth=111]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAA4Q43QB09KXRP8LtC3h8AISy9CfPW8osnQ&recipient=ACoAAA4Q43QB09KXRP8LtC3h8AISy9CfPW8osnQ&interop=msgOverlay
+      - button "Show more actions" [ref=e460] [nth=111]
+      - link [ref=e461] [nth=112]:
+        - /url: https://www.linkedin.com/in/eva-f-ferrari/
+        - figure:
+          - img "Eva FerrariÔÇÖs profile picture"
+      - link "Eva Ferrari Global Finance & Strategy Leader | Driving Enterprise Transformation, Performance & Value Creation | Oil & Gas & Chemicals" [ref=e462]:
+        - /url: https://www.linkedin.com/in/eva-f-ferrari/
+        - paragraph: Eva Ferrari
+        - paragraph: Global Finance & Strategy Leader | Driving Enterprise Transformation, Performance & Value Creation | Oil & Gas & Chemicals
+      - paragraph: Connected on January 23, 2026
+      - link "Message" [ref=e463] [nth=112]:
+        - /url: https://www.linkedin.com/messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAFydjZYBLh_PQ7MqiX92S6uuR3SaduCF3fA&recipient=ACoAAFydjZYBLh_PQ7MqiX92S6uuR3SaduCF3fA&interop=msgOverlay
+      - button "Show more actions" [ref=e464] [nth=112]
+      - link [ref=e465] [nth=113]:
+        - /url: https://www.linkedin.com/in/ajit-pratap-singh-722461219/
+        - figure:
+          - img "Ajit Pratap SinghÔÇÖs profile picture"
+      - link "Ajit Pratap Singh Chief Financial Officer (CFO) of Sterling and Wilson Renewable Energy Ltd, Finance and Management professional possessing global experience having worked with large corporate conglomerates" [ref=e466]:
+        - /url: https://www.linkedin.com/in/ajit-pratap-singh-722461219/
+        - paragraph: Ajit Pratap Singh
+        - paragraph: Chief Financial Officer (CFO) of Sterling and Wilson Renewable Energy Ltd, Finance and Management professional possessing global experience having worked with large corporate conglomerates
+      - paragraph: Connected on January 22, 2026
+      - link "Message" [ref=e467] [nth=113]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADcP8MoBHcm9zmN4it9fdtAu0cToDnHQKHo&recipient=ACoAADcP8MoBHcm9zmN4it9fdtAu0cToDnHQKHo&interop=msgOverlay
+      - button "Show more actions" [ref=e468] [nth=113]
+      - link [ref=e469] [nth=114]:
+        - /url: https://www.linkedin.com/in/abhishek-chaudhary-nicdc/
+        - figure:
+          - img "Abhishek ChaudharyÔÇÖs profile picture"
+      - link "Abhishek Chaudhary CEO Welspun Enterprises | PM GatiShakti | ULIP | LDB | Industrial Corridors | Smart Cities | Infrastructure | Strategy | Logistics | Corporate Affairs | Legal | Project Financing | Board Member | PPP | IVLP fellow" [ref=e470]:
+        - /url: https://www.linkedin.com/in/abhishek-chaudhary-nicdc/
+        - paragraph: Abhishek Chaudhary
+        - paragraph: CEO Welspun Enterprises | PM GatiShakti | ULIP | LDB | Industrial Corridors | Smart Cities | Infrastructure | Strategy | Logistics | Corporate Affairs | Legal | Project Financing | Board Member | PPP | IVLP fellow
+      - paragraph: Connected on January 22, 2026
+      - link "Message" [ref=e471] [nth=114]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAABZyxzoBbrTl9vaHzfAhqT5jeMjzjbu0mJg&recipient=ACoAABZyxzoBbrTl9vaHzfAhqT5jeMjzjbu0mJg&interop=msgOverlay
+      - button "Show more actions" [ref=e472] [nth=114]
+      - link [ref=e473] [nth=115]:
+        - /url: https://www.linkedin.com/in/satyanarayana-kasturi-994a3b4/
+        - figure:
+          - img "Satyanarayana Kasturi is hiring"
+      - link "Satyanarayana Kasturi Chief Information Officer @ Dilip Buildcon Ltd. | IT Leadership, Project Management" [ref=e474]:
+        - /url: https://www.linkedin.com/in/satyanarayana-kasturi-994a3b4/
+        - paragraph: Satyanarayana Kasturi
+        - paragraph: Chief Information Officer @ Dilip Buildcon Ltd. | IT Leadership, Project Management
+      - paragraph: Connected on January 22, 2026
+      - link "Message" [ref=e475] [nth=115]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAADdesABMhu3y7kXjM4nR_6_1EfR63hHBbY&recipient=ACoAAADdesABMhu3y7kXjM4nR_6_1EfR63hHBbY&interop=msgOverlay
+      - button "Show more actions" [ref=e476] [nth=115]
+      - link [ref=e477] [nth=116]:
+        - /url: https://www.linkedin.com/in/patricia-gutierrez-lima/en/
+        - figure:
+          - img "Patricia Guti├®rrez LimaÔÇÖs profile picture"
+      - link "Patricia Guti├®rrez Lima Scrum Master & Project Manager | Leading Agile teams and digital transformation with a human focus" [ref=e478]:
+        - /url: https://www.linkedin.com/in/patricia-gutierrez-lima/en/
+        - paragraph: Patricia Guti├®rrez Lima
+        - paragraph: Scrum Master & Project Manager | Leading Agile teams and digital transformation with a human focus
+      - paragraph: Connected on January 22, 2026
+      - link "Message" [ref=e479] [nth=116]:
+        - /url: https://www.linkedin.com/messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAC7ErQABr7wK8o3f7IygnmsHi4BRHcCtplg&recipient=ACoAAC7ErQABr7wK8o3f7IygnmsHi4BRHcCtplg&interop=msgOverlay
+      - button "Show more actions" [ref=e480] [nth=116]
+      - link [ref=e481] [nth=117]:
+        - /url: https://www.linkedin.com/in/adrianodambra/
+        - figure:
+          - img "Adriano D'AmbraÔÇÖs profile picture"
+      - link "Adriano D'Ambra Head of Business Process Consuling & Intelligent Automation @decide4ai // Academic Director of the MasterÔÇÖs in Intelligent Business Process Automation @unir" [ref=e482]:
+        - /url: https://www.linkedin.com/in/adrianodambra/
+        - paragraph: Adriano D'Ambra
+        - paragraph: Head of Business Process Consuling & Intelligent Automation @decide4ai // Academic Director of the MasterÔÇÖs in Intelligent Business Process Automation @unir
+      - paragraph: Connected on January 21, 2026
+      - link "Message" [ref=e483] [nth=117]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAVhQP8BgEtG_CQHMZsjRUZgtHnwjXvztDc&recipient=ACoAAAVhQP8BgEtG_CQHMZsjRUZgtHnwjXvztDc&interop=msgOverlay
+      - button "Show more actions" [ref=e484] [nth=117]
+      - link [ref=e485] [nth=118]:
+        - /url: https://www.linkedin.com/in/usarora/
+        - figure:
+          - img "UmaShankar AroraÔÇÖs profile picture"
+      - link "UmaShankar Arora Chief Growth Officer @ Zordial | Digital Transformation & Salesforce Strategy | Keynote Speaker | Empowering the Next Gen via Trailblazers In Campus" [ref=e486]:
+        - /url: https://www.linkedin.com/in/usarora/
+        - paragraph: UmaShankar Arora
+        - paragraph: Chief Growth Officer @ Zordial | Digital Transformation & Salesforce Strategy | Keynote Speaker | Empowering the Next Gen via Trailblazers In Campus
+      - paragraph: Connected on January 19, 2026
+      - link "Message" [ref=e487] [nth=118]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAAsgWMBMptr7Gx1fT5M25rQLBVde4uRNwU&recipient=ACoAAAAsgWMBMptr7Gx1fT5M25rQLBVde4uRNwU&interop=msgOverlay
+      - button "Show more actions" [ref=e488] [nth=118]
+      - link [ref=e489] [nth=119]:
+        - /url: https://www.linkedin.com/in/yaninabenites/
+        - figure:
+          - img "Yanina BenitesÔÇÖ profile picture"
+      - link "Yanina Benites Process Improvement & PMO | Strategic Projects | Operational Efficiency | Business Transformation | Power BI & Data-Driven Decision Making" [ref=e490]:
+        - /url: https://www.linkedin.com/in/yaninabenites/
+        - paragraph: Yanina Benites
+        - paragraph: Process Improvement & PMO | Strategic Projects | Operational Efficiency | Business Transformation | Power BI & Data-Driven Decision Making
+      - paragraph: Connected on January 18, 2026
+      - link "Message" [ref=e491] [nth=119]:
+        - /url: https://www.linkedin.com/messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAABfNRVEBjFnWbd9Z1NANhoB5Rjanb81o-tc&recipient=ACoAABfNRVEBjFnWbd9Z1NANhoB5Rjanb81o-tc&interop=msgOverlay
+      - button "Show more actions" [ref=e492] [nth=119]
+      - link [ref=e493] [nth=120]:
+        - /url: https://www.linkedin.com/in/euridesrojas/en/
+        - figure:
+          - img "EURIDES JOSE ROJAS CACERESÔÇÖ profile picture"
+      - link "EURIDES JOSE ROJAS CACERES Ingeniero de Petr├│leo | Jefe de Planificaci├│n y Control de Proyecto | Construcci├│n, Producci├│n y Mantenimiento | Senior Planning Engineer | EPC/EPCM | Confiabilidad | Integraci├│n Digital ├ügil BIM AWP | Oil & Gas & Mining" [ref=e494]:
+        - /url: https://www.linkedin.com/in/euridesrojas/en/
+        - paragraph: EURIDES JOSE ROJAS CACERES
+        - paragraph: Ingeniero de Petr├│leo | Jefe de Planificaci├│n y Control de Proyecto | Construcci├│n, Producci├│n y Mantenimiento | Senior Planning Engineer | EPC/EPCM | Confiabilidad | Integraci├│n Digital ├ügil BIM AWP | Oil & Gas & Mining
+      - paragraph: Connected on January 16, 2026
+      - link "Message" [ref=e495] [nth=120]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAACgsi5YBEI-zjKLTUvMBEAB6yjEErW4TDvA&recipient=ACoAACgsi5YBEI-zjKLTUvMBEAB6yjEErW4TDvA&interop=msgOverlay
+      - button "Show more actions" [ref=e496] [nth=120]
+      - link [ref=e497] [nth=121]:
+        - /url: https://www.linkedin.com/in/edylthon-nels-bonilla-loyola-4232b214b/
+        - figure:
+          - img "Edylthon Nels Bonilla LoyolaÔÇÖs profile picture"
+      - link "Edylthon Nels Bonilla Loyola Civil Engineer | AI-Powered Planning & Scheduling | Digital Construction Transformation" [ref=e498]:
+        - /url: https://www.linkedin.com/in/edylthon-nels-bonilla-loyola-4232b214b/
+        - paragraph: Edylthon Nels Bonilla Loyola
+        - paragraph: Civil Engineer | AI-Powered Planning & Scheduling | Digital Construction Transformation
+      - paragraph: Connected on January 15, 2026
+      - link "Message" [ref=e499] [nth=121]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAACQsUtsBWNaf3wCzRzCdu0RoPMNUB0rYJPI&recipient=ACoAACQsUtsBWNaf3wCzRzCdu0RoPMNUB0rYJPI&interop=msgOverlay
+      - button "Show more actions" [ref=e500] [nth=121]
+      - link [ref=e501] [nth=122]:
+        - /url: https://www.linkedin.com/in/raphaelbejarano/
+        - figure:
+          - img "Raphael Bejarano, PMP┬«ÔÇÖs profile picture"
+      - link "Raphael Bejarano, PMP┬« Jefe de Operaciones y Proyectos Mineros | Ingeniero de Minas Senior | PMP┬«| Gesti├│n Estrat├®gica de Operaciones y Proyectos Mineros | Dise├▒o, Ingenier├¡a y Construcci├│n de T├║neles e Infraestructura Subterr├ínea" [ref=e502]:
+        - /url: https://www.linkedin.com/in/raphaelbejarano/
+        - paragraph: Raphael Bejarano, PMP┬«
+        - paragraph: Jefe de Operaciones y Proyectos Mineros | Ingeniero de Minas Senior | PMP┬«| Gesti├│n Estrat├®gica de Operaciones y Proyectos Mineros | Dise├▒o, Ingenier├¡a y Construcci├│n de T├║neles e Infraestructura Subterr├ínea
+      - paragraph: Connected on January 15, 2026
+      - link "Message" [ref=e503] [nth=122]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAkGxosB4IifWFRGSq9e4rHBY5UYgrV2_Eo&recipient=ACoAAAkGxosB4IifWFRGSq9e4rHBY5UYgrV2_Eo&interop=msgOverlay
+      - button "Show more actions" [ref=e504] [nth=122]
+      - link [ref=e505] [nth=123]:
+        - /url: https://www.linkedin.com/in/joseluiscruzm/en/
+        - figure:
+          - img "Jos├® CruzÔÇÖs profile picture"
+      - link "Jos├® Cruz Project Eng/ CIP/ LCM" [ref=e506]:
+        - /url: https://www.linkedin.com/in/joseluiscruzm/en/
+        - paragraph: Jos├® Cruz
+        - paragraph: Project Eng/ CIP/ LCM
+      - paragraph: Connected on January 14, 2026
+      - link "Message" [ref=e507] [nth=123]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAYot3oB1G2GODFS9MlM7-v9V3qAvjeQkVU&recipient=ACoAAAYot3oB1G2GODFS9MlM7-v9V3qAvjeQkVU&interop=msgOverlay
+      - button "Show more actions" [ref=e508] [nth=123]
+      - link [ref=e509] [nth=124]:
+        - /url: https://www.linkedin.com/in/carolayn-huamani-narvaez-a79983168/
+        - figure:
+          - img "Carolayn Huamani NarvaezÔÇÖs profile picture"
+      - link "Carolayn Huamani Narvaez Ingeniera Civil || PMP┬« ll CAPM┬« ll Planeamiento ll Gesti├│n de Proyectos ll Producci├│n" [ref=e510]:
+        - /url: https://www.linkedin.com/in/carolayn-huamani-narvaez-a79983168/
+        - paragraph: Carolayn Huamani Narvaez
+        - paragraph: Ingeniera Civil || PMP┬« ll CAPM┬« ll Planeamiento ll Gesti├│n de Proyectos ll Producci├│n
+      - paragraph: Connected on January 14, 2026
+      - link "Message" [ref=e511] [nth=124]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAACgCzj0BoFBWlo3vCwIK88W1cXx0r_TyM10&recipient=ACoAACgCzj0BoFBWlo3vCwIK88W1cXx0r_TyM10&interop=msgOverlay
+      - button "Show more actions" [ref=e512] [nth=124]
+      - link [ref=e513] [nth=125]:
+        - /url: https://www.linkedin.com/in/gabriel-alan-rosaperez-2444baa3/
+        - figure:
+          - img "Gabriel Alan RosaperezÔÇÖs profile picture"
+      - link "Gabriel Alan Rosaperez Gestor de Proyectos en Miner├¡a y Construcci├│n | Jefe de Log├¡stica | Jefe de Almacenes | Analista de Almacenes | Coordinador de Liquidaciones" [ref=e514]:
+        - /url: https://www.linkedin.com/in/gabriel-alan-rosaperez-2444baa3/
+        - paragraph: Gabriel Alan Rosaperez
+        - paragraph: Gestor de Proyectos en Miner├¡a y Construcci├│n | Jefe de Log├¡stica | Jefe de Almacenes | Analista de Almacenes | Coordinador de Liquidaciones
+      - paragraph: Connected on January 14, 2026
+      - link "Message" [ref=e515] [nth=125]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAABX3H9QBsE8Ia_4JpQdw2Q3rV0t0-0SH-yY&recipient=ACoAABX3H9QBsE8Ia_4JpQdw2Q3rV0t0-0SH-yY&interop=msgOverlay
+      - button "Show more actions" [ref=e516] [nth=125]
+      - link [ref=e517] [nth=126]:
+        - /url: https://www.linkedin.com/in/jose-antonio-tellez-merida/
+        - figure:
+          - img "Jos├® Antonio T├®llez M├®ridaÔÇÖs profile picture"
+      - link "Jos├® Antonio T├®llez M├®rida Head of Engineering | Building Scalable Tech Teams & Architecture | Cloud Strategy & Engineering Excellence" [ref=e518]:
+        - /url: https://www.linkedin.com/in/jose-antonio-tellez-merida/
+        - paragraph: Jos├® Antonio T├®llez M├®rida
+        - paragraph: Head of Engineering | Building Scalable Tech Teams & Architecture | Cloud Strategy & Engineering Excellence
+      - paragraph: Connected on January 14, 2026
+      - link "Message" [ref=e519] [nth=126]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADpdOH4BfNSPSgEvYZD-mjkCINzQM_OMQhg&recipient=ACoAADpdOH4BfNSPSgEvYZD-mjkCINzQM_OMQhg&interop=msgOverlay
+      - button "Show more actions" [ref=e520] [nth=126]
+      - link [ref=e521] [nth=127]:
+        - /url: https://www.linkedin.com/in/getachewestayew/
+        - figure:
+          - img "Getachew Estayew TibebuÔÇÖs profile picture"
+      - link "Getachew Estayew Tibebu Business Solutions Professional | Certified in FMVA┬«, CMSA┬«, CBCA┬«, FTIP┬«, BIDA┬«, FCMD, ESG, TXF┬«, DAF┬«, VA, AICE, Aspire Leader, AI-Integrated Leadership Program, MS-Office Specialist┬« | Data Science | Persuasive Writer" [ref=e522]:
+        - /url: https://www.linkedin.com/in/getachewestayew/
+        - paragraph: Getachew Estayew Tibebu
+        - paragraph: Business Solutions Professional | Certified in FMVA┬«, CMSA┬«, CBCA┬«, FTIP┬«, BIDA┬«, FCMD, ESG, TXF┬«, DAF┬«, VA, AICE, Aspire Leader, AI-Integrated Leadership Program, MS-Office Specialist┬« | Data Science | Persuasive Writer
+      - paragraph: Connected on January 13, 2026
+      - link "Message" [ref=e523] [nth=127]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADZQRwsBxEWJA9mdmmIDKN5qKXuBfGRxDlc&recipient=ACoAADZQRwsBxEWJA9mdmmIDKN5qKXuBfGRxDlc&interop=msgOverlay
+      - button "Show more actions" [ref=e524] [nth=127]
+      - link [ref=e525] [nth=128]:
+        - /url: https://www.linkedin.com/in/pdparmar/
+        - figure:
+          - img "Pushpak ParmarÔÇÖs profile picture"
+      - link "Pushpak Parmar Building Winning Teams | Accelerating Pipeline & Partnerships at Innvonix" [ref=e526]:
+        - /url: https://www.linkedin.com/in/pdparmar/
+        - paragraph: Pushpak Parmar
+        - paragraph: Building Winning Teams | Accelerating Pipeline & Partnerships at Innvonix
+      - paragraph: Connected on January 13, 2026
+      - link "Message" [ref=e527] [nth=128]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAABRjHckBqJ7c3paTbtgsGw3dfKsX0WlYgbA&recipient=ACoAABRjHckBqJ7c3paTbtgsGw3dfKsX0WlYgbA&interop=msgOverlay
+      - button "Show more actions" [ref=e528] [nth=128]
+      - link [ref=e529] [nth=129]:
+        - /url: https://www.linkedin.com/in/rajeshjha09/
+        - figure:
+          - img "Rajesh Jha Looking for immediate Join is open to work"
+      - link "Rajesh Jha Looking for immediate Join Senior iOS & Mobile Apps Developer | 13+ yrs Experience | Swift, SwiftUI, Flutter, Android | Adobe Analytics & SDK Integration Specialist | Core ML | AI" [ref=e530]:
+        - /url: https://www.linkedin.com/in/rajeshjha09/
+        - paragraph: Rajesh Jha Looking for immediate Join
+        - paragraph: Senior iOS & Mobile Apps Developer | 13+ yrs Experience | Swift, SwiftUI, Flutter, Android | Adobe Analytics & SDK Integration Specialist | Core ML | AI
+      - paragraph: Connected on January 1, 2026
+      - link "Message" [ref=e531] [nth=129]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAODif0BkbFk8Kn8hASpoEXRUyhnRyqKO-k&recipient=ACoAAAODif0BkbFk8Kn8hASpoEXRUyhnRyqKO-k&interop=msgOverlay
+      - button "Show more actions" [ref=e532] [nth=129]
+      - link [ref=e533] [nth=130]:
+        - /url: https://www.linkedin.com/in/victormanuelvillardiaz/
+        - figure:
+          - img "Victor Manuel Villar DiazÔÇÖs profile picture"
+      - link "Victor Manuel Villar Diaz Past PMI GAC Board of Directors Leading UPC MasterÔÇÖs Degree Project Management as Expert Director" [ref=e534]:
+        - /url: https://www.linkedin.com/in/victormanuelvillardiaz/
+        - paragraph: Victor Manuel Villar Diaz
+        - paragraph: Past PMI GAC Board of Directors Leading UPC MasterÔÇÖs Degree Project Management as Expert Director
+      - paragraph: Connected on December 29, 2025
+      - link "Message" [ref=e535] [nth=130]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAHBerABUpxnCA0_8bpu0Gj9Kyh5rgAdM_4&recipient=ACoAAAHBerABUpxnCA0_8bpu0Gj9Kyh5rgAdM_4&interop=msgOverlay
+      - button "Show more actions" [ref=e536] [nth=130]
+      - link [ref=e537] [nth=131]:
+        - /url: https://www.linkedin.com/in/babitaevanskumar/
+        - figure:
+          - img "Babita Evans Kumar MBAÔÇÖs profile picture"
+      - link "Babita Evans Kumar MBA Top LinkedIn Voice | Healthcare & Regulated Sectors | Palantir AI Transformation Lead & Deployment Strategist | SAP S/4HANA, ERP | Program Director | Agile Coach, RTE | M&A, OCM" [ref=e538]:
+        - /url: https://www.linkedin.com/in/babitaevanskumar/
+        - paragraph: Babita Evans Kumar MBA
+        - paragraph: Top LinkedIn Voice | Healthcare & Regulated Sectors | Palantir AI Transformation Lead & Deployment Strategist | SAP S/4HANA, ERP | Program Director | Agile Coach, RTE | M&A, OCM
+      - paragraph: Connected on December 29, 2025
+      - link "Message" [ref=e539] [nth=131]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAGzgNABNwCHr8ULTYn_NdL0rArNqV1tkXs&recipient=ACoAAAGzgNABNwCHr8ULTYn_NdL0rArNqV1tkXs&interop=msgOverlay
+      - button "Show more actions" [ref=e540] [nth=131]
+      - link [ref=e541] [nth=132]:
+        - /url: https://www.linkedin.com/in/adriana-serrano-avelar/en/
+        - figure:
+          - img "Adriana Serrano AvelarÔÇÖs profile picture"
+      - link "Adriana Serrano Avelar Strategy & Operations Leader | Customer Experience | Business Development | Scaling Operations | B2B/B2G Growth" [ref=e542]:
+        - /url: https://www.linkedin.com/in/adriana-serrano-avelar/en/
+        - paragraph: Adriana Serrano Avelar
+        - paragraph: Strategy & Operations Leader | Customer Experience | Business Development | Scaling Operations | B2B/B2G Growth
+      - paragraph: Connected on December 22, 2025
+      - link "Message" [ref=e543] [nth=132]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAp1wPABayBuRinLBCGlm5MGZCDBooyeH7Q&recipient=ACoAAAp1wPABayBuRinLBCGlm5MGZCDBooyeH7Q&interop=msgOverlay
+      - button "Show more actions" [ref=e544] [nth=132]
+      - link [ref=e545] [nth=133]:
+        - /url: https://www.linkedin.com/in/shirley-le%C3%B3n-cubas-34025329a/
+        - figure:
+          - img "Shirley Le├│n CubasÔÇÖ profile picture"
+      - link "Shirley Le├│n Cubas Abogada especialista en contrataci├│n p├║blica, gesti├│n p├║blica, gesti├│n de proyectos." [ref=e546]:
+        - /url: https://www.linkedin.com/in/shirley-le%C3%B3n-cubas-34025329a/
+        - paragraph: Shirley Le├│n Cubas
+        - paragraph: Abogada especialista en contrataci├│n p├║blica, gesti├│n p├║blica, gesti├│n de proyectos.
+      - paragraph: Connected on December 22, 2025
+      - link "Message" [ref=e547] [nth=133]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAEhLoyAB11el3dRB1-wCnr6BFTivPIYZB94&recipient=ACoAAEhLoyAB11el3dRB1-wCnr6BFTivPIYZB94&interop=msgOverlay
+      - button "Show more actions" [ref=e548] [nth=133]
+      - link [ref=e549] [nth=134]:
+        - /url: https://www.linkedin.com/in/jorge-lopez-blanco/
+        - figure:
+          - img "Jorge L├│pez BlancoÔÇÖs profile picture"
+      - link "Jorge L├│pez Blanco Proxy Product Owner y People Manager en VIEWNEXT | CAPM ┬« | PRINCE 2 Practitioner ┬« |Scrum Manager | ITIL 4 MASTER | SAFE | Citrix CCA-V" [ref=e550]:
+        - /url: https://www.linkedin.com/in/jorge-lopez-blanco/
+        - paragraph: Jorge L├│pez Blanco
+        - paragraph: Proxy Product Owner y People Manager en VIEWNEXT | CAPM ┬« | PRINCE 2 Practitioner ┬« |Scrum Manager | ITIL 4 MASTER | SAFE | Citrix CCA-V
+      - paragraph: Connected on December 21, 2025
+      - link "Message" [ref=e551] [nth=134]:
+        - /url: https://www.linkedin.com/messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAZChu4BIENBOtfZTVglTC-v733SE1IyIUc&recipient=ACoAAAZChu4BIENBOtfZTVglTC-v733SE1IyIUc&interop=msgOverlay
+      - button "Show more actions" [ref=e552] [nth=134]
+      - link [ref=e553] [nth=135]:
+        - /url: https://www.linkedin.com/in/dave-harry-process-whisperer/
+        - figure:
+          - img "Dave HarryÔÇÖs profile picture"
+      - link "Dave Harry The Process Whisperer┬« \" [ref=e554]Listening to the Voice of your Business Processes\" Ôû¬ Lean Six Sigma Instructor Ôû¬ Toyota Kata Coach Ôû¬ Kindle Author Ôû¬ Lean Expert Ôû¬ Design Thinker Ôû¬ Scrum Master Ôû¬ Business Analyst":
+        - /url: https://www.linkedin.com/in/dave-harry-process-whisperer/
+        - paragraph: Dave Harry
+        - paragraph: The Process Whisperer┬« "Listening to the Voice of your Business Processes" Ôû¬ Lean Six Sigma Instructor Ôû¬ Toyota Kata Coach Ôû¬ Kindle Author Ôû¬ Lean Expert Ôû¬ Design Thinker Ôû¬ Scrum Master Ôû¬ Business Analyst
+      - paragraph: Connected on December 18, 2025
+      - link "Message" [ref=e555] [nth=135]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAABsPXUBda4hqoR5Bmspqwqs2qf4oDDMRTs&recipient=ACoAAABsPXUBda4hqoR5Bmspqwqs2qf4oDDMRTs&interop=msgOverlay
+      - button "Show more actions" [ref=e556] [nth=135]
+      - link [ref=e557] [nth=136]:
+        - /url: https://www.linkedin.com/in/junior-llatas-b-34a4612b1/
+        - figure:
+          - img "Junior Llatas B.ÔÇÖs profile picture"
+      - link "Junior Llatas B. Ingeniero Civil || Msc. Gerencia de Obras y Construcci├│n || Gesti├│n de Proyectos || Coordinador de Proyectos || Desarrollador Inmobiliario || Residente & Supervisor de Obras." [ref=e558]:
+        - /url: https://www.linkedin.com/in/junior-llatas-b-34a4612b1/
+        - paragraph: Junior Llatas B.
+        - paragraph: Ingeniero Civil || Msc. Gerencia de Obras y Construcci├│n || Gesti├│n de Proyectos || Coordinador de Proyectos || Desarrollador Inmobiliario || Residente & Supervisor de Obras.
+      - paragraph: Connected on December 18, 2025
+      - link "Message" [ref=e559] [nth=136]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAEr-7qoBkh2eYCOyQtiPFcIhp318-C9rk4c&recipient=ACoAAEr-7qoBkh2eYCOyQtiPFcIhp318-C9rk4c&interop=msgOverlay
+      - button "Show more actions" [ref=e560] [nth=136]
+      - link [ref=e561] [nth=137]:
+        - /url: https://www.linkedin.com/in/abderrahmane-mouhaddab-pmp%C2%AE-bbb7a5167/
+        - figure:
+          - img "Abderrahmane MOUHADDAB, PMP┬«ÔÇÖs profile picture"
+      - link "Abderrahmane MOUHADDAB, PMP┬« Maintenance & Project Engineer | Renewables & GH2 passionate || ENSAM Mekn├¿s" [ref=e562]:
+        - /url: https://www.linkedin.com/in/abderrahmane-mouhaddab-pmp%C2%AE-bbb7a5167/
+        - paragraph: Abderrahmane MOUHADDAB, PMP┬«
+        - paragraph: Maintenance & Project Engineer | Renewables & GH2 passionate || ENSAM Mekn├¿s
+      - paragraph: Connected on December 16, 2025
+      - link "Message" [ref=e563] [nth=137]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAACfOVn8BZit9enfUQVemQ3vbKX5dL9vn-lw&recipient=ACoAACfOVn8BZit9enfUQVemQ3vbKX5dL9vn-lw&interop=msgOverlay
+      - button "Show more actions" [ref=e564] [nth=137]
+      - link [ref=e565] [nth=138]:
+        - /url: https://www.linkedin.com/in/ermjain/
+        - figure:
+          - img "Manish Jain, PMP┬«, ITIL┬«ÔÇÖs profile picture"
+      - link "Manish Jain, PMP┬«, ITIL┬« IT Head | IT Business Partner | SAP | Infrastructure | Cybersecurity | IT Strategy l Digital Transformation | 18+ Years Experience" [ref=e566]:
+        - /url: https://www.linkedin.com/in/ermjain/
+        - paragraph: Manish Jain, PMP┬«, ITIL┬«
+        - paragraph: IT Head | IT Business Partner | SAP | Infrastructure | Cybersecurity | IT Strategy l Digital Transformation | 18+ Years Experience
+      - paragraph: Connected on December 15, 2025
+      - link "Message" [ref=e567] [nth=138]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAt1f7IBBMaaO0kR9YZ3G6HCD0epG-3wRF4&recipient=ACoAAAt1f7IBBMaaO0kR9YZ3G6HCD0epG-3wRF4&interop=msgOverlay
+      - button "Show more actions" [ref=e568] [nth=138]
+      - link [ref=e569] [nth=139]:
+        - /url: https://www.linkedin.com/in/sherif-hashem-p-eng-46b6b1201/
+        - figure:
+          - img "Sherif Hashem, P.Eng.ÔÇÖs profile picture"
+      - link "Sherif Hashem, P.Eng. Director, Capital Infrastructure Programs | Design-Build Advisory | CP3P | Author" [ref=e570]:
+        - /url: https://www.linkedin.com/in/sherif-hashem-p-eng-46b6b1201/
+        - paragraph: Sherif Hashem, P.Eng.
+        - paragraph: Director, Capital Infrastructure Programs | Design-Build Advisory | CP3P | Author
+      - paragraph: Connected on December 12, 2025
+      - link "Message" [ref=e571] [nth=139]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADOJ3FMBJjHU0NQbC8ta1QNURzVL2_FaObs&recipient=ACoAADOJ3FMBJjHU0NQbC8ta1QNURzVL2_FaObs&interop=msgOverlay
+      - button "Show more actions" [ref=e572] [nth=139]
+      - link [ref=e573] [nth=140]:
+        - /url: https://www.linkedin.com/in/dorrinprophet/
+        - figure:
+          - img "Dorrin ProphetÔÇÖs profile picture"
+      - link "Dorrin Prophet Principal Consultant | Enterprise AI Execution & Control Plane | Partnering with CIOs/CFOs to turn unstructured data into production-safe, MCP-ready platforms." [ref=e574]:
+        - /url: https://www.linkedin.com/in/dorrinprophet/
+        - paragraph: Dorrin Prophet
+        - paragraph: Principal Consultant | Enterprise AI Execution & Control Plane | Partnering with CIOs/CFOs to turn unstructured data into production-safe, MCP-ready platforms.
+      - paragraph: Connected on December 12, 2025
+      - link "Message" [ref=e575] [nth=140]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAA94rlsBlo3rOp06PfO8qLmTSWJE8kSkw7o&recipient=ACoAAA94rlsBlo3rOp06PfO8qLmTSWJE8kSkw7o&interop=msgOverlay
+      - button "Show more actions" [ref=e576] [nth=140]
+      - link [ref=e577] [nth=141]:
+        - /url: https://www.linkedin.com/in/madhur-s/
+        - figure:
+          - img "Madhur Sharma is open to work"
+      - link "Madhur Sharma AI Platform Product Lead | Solutions Architect | Strategic Orchestrator | 0-to-1 Scale | Agentic AI & LLMOps" [ref=e578]:
+        - /url: https://www.linkedin.com/in/madhur-s/
+        - paragraph: Madhur Sharma
+        - paragraph: AI Platform Product Lead | Solutions Architect | Strategic Orchestrator | 0-to-1 Scale | Agentic AI & LLMOps
+      - paragraph: Connected on December 12, 2025
+      - link "Message" [ref=e579] [nth=141]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAA0vawIBWyUsqQTWbYtmHgNNViA8ZZGbfyw&recipient=ACoAAA0vawIBWyUsqQTWbYtmHgNNViA8ZZGbfyw&interop=msgOverlay
+      - button "Show more actions" [ref=e580] [nth=141]
+      - link [ref=e581] [nth=142]:
+        - /url: https://www.linkedin.com/in/sofiia-karpyk-99106a286/
+        - figure:
+          - img "Sofiia KarpykÔÇÖs profile picture"
+      - link "Sofiia Karpyk Helping Pharma & Biotech Leaders Make Better Portfolio Decisions | Decision Analysis & Portfolio Management Masterclass | Basel 2026" [ref=e582]:
+        - /url: https://www.linkedin.com/in/sofiia-karpyk-99106a286/
+        - paragraph: Sofiia Karpyk
+        - paragraph: Helping Pharma & Biotech Leaders Make Better Portfolio Decisions | Decision Analysis & Portfolio Management Masterclass | Basel 2026
+      - paragraph: Connected on December 12, 2025
+      - link "Message" [ref=e583] [nth=142]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAEVrjv0BkjOmGonZH3cbPaqCt6wXg_5cbWg&recipient=ACoAAEVrjv0BkjOmGonZH3cbPaqCt6wXg_5cbWg&interop=msgOverlay
+      - button "Show more actions" [ref=e584] [nth=142]
+      - link [ref=e585] [nth=143]:
+        - /url: https://www.linkedin.com/in/sabrina-mohammedi-89bbb699/
+        - figure:
+          - img "Sabrina MohammediÔÇÖs profile picture"
+      - link "Sabrina Mohammedi SAP S/4HANA consultant - Manager at PwC | SAP Certified Application Consultant -Business Process Integration with SAP S/4HANA | PMO | SAP YPP Alumni" [ref=e586]:
+        - /url: https://www.linkedin.com/in/sabrina-mohammedi-89bbb699/
+        - paragraph: Sabrina Mohammedi
+        - paragraph: SAP S/4HANA consultant - Manager at PwC | SAP Certified Application Consultant -Business Process Integration with SAP S/4HANA | PMO | SAP YPP Alumni
+      - paragraph: Connected on December 12, 2025
+      - link "Message" [ref=e587] [nth=143]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAABUAPHcBUnbYjqvosHnCYXdIy-GLFmnCFnE&recipient=ACoAABUAPHcBUnbYjqvosHnCYXdIy-GLFmnCFnE&interop=msgOverlay
+      - button "Show more actions" [ref=e588] [nth=143]
+      - link [ref=e589] [nth=144]:
+        - /url: https://www.linkedin.com/in/jiaqi-wang-pm/
+        - figure:
+          - img "Jiaqi WangÔÇÖs profile picture"
+      - link "Jiaqi Wang Project Manager PMP┬«| English, Spanish, Chinese" [ref=e590]:
+        - /url: https://www.linkedin.com/in/jiaqi-wang-pm/
+        - paragraph: Jiaqi Wang
+        - paragraph: Project Manager PMP┬«| English, Spanish, Chinese
+      - paragraph: Connected on December 12, 2025
+      - link "Message" [ref=e591] [nth=144]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAABFOchkBxEIkgNSAv716h2bI4rGDO1di0O4&recipient=ACoAABFOchkBxEIkgNSAv716h2bI4rGDO1di0O4&interop=msgOverlay
+      - button "Show more actions" [ref=e592] [nth=144]
+      - link [ref=e593] [nth=145]:
+        - /url: https://www.linkedin.com/in/lina-bencherif-053715bb/en/
+        - figure:
+          - img "Lina BencherifÔÇÖs profile picture"
+      - link "Lina Bencherif Project Manager/Transversal Expertise/MBA EOI Business School/FR/EN/ES/AR/International Experience/IFP Training Certifications/Leading Complex Projects in Demanding Environments" [ref=e594]:
+        - /url: https://www.linkedin.com/in/lina-bencherif-053715bb/en/
+        - paragraph: Lina Bencherif
+        - paragraph: Project Manager/Transversal Expertise/MBA EOI Business School/FR/EN/ES/AR/International Experience/IFP Training Certifications/Leading Complex Projects in Demanding Environments
+      - paragraph: Connected on December 12, 2025
+      - link "Message" [ref=e595] [nth=145]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAABmOdv8BCw8vrl2BK0iecQt7L-K1aX3RJSY&recipient=ACoAABmOdv8BCw8vrl2BK0iecQt7L-K1aX3RJSY&interop=msgOverlay
+      - button "Show more actions" [ref=e596] [nth=145]
+      - link [ref=e597] [nth=146]:
+        - /url: https://www.linkedin.com/in/miguel-ariel-barrenechea-canedo-3a8519107/
+        - figure:
+          - img "Miguel Ariel Barrenechea CanedoÔÇÖs profile picture"
+      - link "Miguel Ariel Barrenechea Canedo Ingeniero Industrial | Lean Specialist Trainer | Optimizaci├│n de Procesos | Transformaci├│n Operativa | Project managment" [ref=e598]:
+        - /url: https://www.linkedin.com/in/miguel-ariel-barrenechea-canedo-3a8519107/
+        - paragraph: Miguel Ariel Barrenechea Canedo
+        - paragraph: Ingeniero Industrial | Lean Specialist Trainer | Optimizaci├│n de Procesos | Transformaci├│n Operativa | Project managment
+      - paragraph: Connected on December 12, 2025
+      - link "Message" [ref=e599] [nth=146]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAABrze_ABRnBkbXiaJwwxPRMX-hLrv-yQSOU&recipient=ACoAABrze_ABRnBkbXiaJwwxPRMX-hLrv-yQSOU&interop=msgOverlay
+      - button "Show more actions" [ref=e600] [nth=146]
+      - link [ref=e601] [nth=147]:
+        - /url: https://www.linkedin.com/in/danielalcantarapmp/
+        - figure:
+          - img "Daniel AlcantaraÔÇÖs profile picture"
+      - link "Daniel Alcantara Analista T├®cnico de Administra├º├úo e Monitoramento de Projetos no PNUD Brasil | Project Management Professional PMP┬« | Agile Certified Practitioner PMI-ACP┬« | PMO Certified Professional PMI-PMOCP┬«" [ref=e602]:
+        - /url: https://www.linkedin.com/in/danielalcantarapmp/
+        - paragraph: Daniel Alcantara
+        - paragraph: Analista T├®cnico de Administra├º├úo e Monitoramento de Projetos no PNUD Brasil | Project Management Professional PMP┬« | Agile Certified Practitioner PMI-ACP┬« | PMO Certified Professional PMI-PMOCP┬«
+      - paragraph: Connected on December 12, 2025
+      - link "Message" [ref=e603] [nth=147]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAACqKwHABS9RpUAO0PoZDaSZ3J2cftn0EsWA&recipient=ACoAACqKwHABS9RpUAO0PoZDaSZ3J2cftn0EsWA&interop=msgOverlay
+      - button "Show more actions" [ref=e604] [nth=147]
+      - link [ref=e605] [nth=148]:
+        - /url: https://www.linkedin.com/in/s-nader-ghiyaszadeh-n-pmp%C2%AE-24363444/
+        - figure:
+          - img "S.Nader Ghiyaszadeh.N, PMP┬«ÔÇÖs profile picture"
+      - link "S.Nader Ghiyaszadeh.N, PMP┬« Senior Project Cost control & Budgeting at MAPNA-MD2" [ref=e606]:
+        - /url: https://www.linkedin.com/in/s-nader-ghiyaszadeh-n-pmp%C2%AE-24363444/
+        - paragraph: S.Nader Ghiyaszadeh.N, PMP┬«
+        - paragraph: Senior Project Cost control & Budgeting at MAPNA-MD2
+      - paragraph: Connected on December 9, 2025
+      - link "Message" [ref=e607] [nth=148]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAlZF1MBIbcfFPrHQPKw21jSFfMZBx3ioY0&recipient=ACoAAAlZF1MBIbcfFPrHQPKw21jSFfMZBx3ioY0&interop=msgOverlay
+      - button "Show more actions" [ref=e608] [nth=148]
+      - link [ref=e609] [nth=149]:
+        - /url: https://www.linkedin.com/in/aldo-villafuerte-cosme-bb4688223/
+        - figure:
+          - img "Aldo Villafuerte CosmeÔÇÖs profile picture"
+      - link "Aldo Villafuerte Cosme Digital Supply Chain & Logistics @Airbus | Industrial Engineer - Industrial Organization | Double Degree UPC ÔÇô UEM | Supply Chain Management | Project Management | Continuous Improvement" [ref=e610]:
+        - /url: https://www.linkedin.com/in/aldo-villafuerte-cosme-bb4688223/
+        - paragraph: Aldo Villafuerte Cosme
+        - paragraph: Digital Supply Chain & Logistics @Airbus | Industrial Engineer - Industrial Organization | Double Degree UPC ÔÇô UEM | Supply Chain Management | Project Management | Continuous Improvement
+      - paragraph: Connected on December 9, 2025
+      - link "Message" [ref=e611] [nth=149]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADgpvLgBIM2-VOiizyXpngHnjBOc6zdhNq0&recipient=ACoAADgpvLgBIM2-VOiizyXpngHnjBOc6zdhNq0&interop=msgOverlay
+      - button "Show more actions" [ref=e612] [nth=149]
+      - link [ref=e613] [nth=150]:
+        - /url: https://www.linkedin.com/in/ahmad-obaida/
+        - figure:
+          - img "Ahmad ObaidaÔÇÖs profile picture"
+      - link "Ahmad Obaida PMO Director | IPO Readiness & Corporate Transformation | 5 PMOs Built from Inception | SAR 150M+ Portfolios | PMP┬« ┬À PMO-IP┬« ┬À PMI-PMOCP┬« ┬À PMO-CP┬«" [ref=e614]:
+        - /url: https://www.linkedin.com/in/ahmad-obaida/
+        - paragraph: Ahmad Obaida
+        - paragraph: PMO Director | IPO Readiness & Corporate Transformation | 5 PMOs Built from Inception | SAR 150M+ Portfolios | PMP┬« ┬À PMO-IP┬« ┬À PMI-PMOCP┬« ┬À PMO-CP┬«
+      - paragraph: Connected on December 7, 2025
+      - link "Message" [ref=e615] [nth=150]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAA8_TVwBGrsQsG3Me9tqDqGYWn86wNHbVuk&recipient=ACoAAA8_TVwBGrsQsG3Me9tqDqGYWn86wNHbVuk&interop=msgOverlay
+      - button "Show more actions" [ref=e616] [nth=150]
+      - link [ref=e617] [nth=151]:
+        - /url: https://www.linkedin.com/in/eddasanchez/en/
+        - figure:
+          - img "Edda Sandra S├ínchez ValenciaÔÇÖs profile picture"
+      - link "Edda Sandra S├ínchez Valencia Program & Portfolio Manager | Turning Strategy into Action | PMP, ITIL v4, Scrum Master, Product Owner | Leading Large-Scale multitechnology and innovation Projects" [ref=e618]:
+        - /url: https://www.linkedin.com/in/eddasanchez/en/
+        - paragraph: Edda Sandra S├ínchez Valencia
+        - paragraph: Program & Portfolio Manager | Turning Strategy into Action | PMP, ITIL v4, Scrum Master, Product Owner | Leading Large-Scale multitechnology and innovation Projects
+      - paragraph: Connected on December 6, 2025
+      - link "Message" [ref=e619] [nth=151]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAA_a5kMBGG2uWERiF8LKujHEoakd8la-TZ4&recipient=ACoAAA_a5kMBGG2uWERiF8LKujHEoakd8la-TZ4&interop=msgOverlay
+      - button "Show more actions" [ref=e620] [nth=151]
+      - link [ref=e621] [nth=152]:
+        - /url: https://www.linkedin.com/in/ivan-arturo-valle-henriquez-4b4827165/en/
+        - figure:
+          - img "Ivan ValleÔÇÖs profile picture"
+      - link "Ivan Valle Project Management Officer PMO | PMP┬« | Disciplined Agile DASSM┬« | Digital Identity, Security & Government Projects | LATAM & Caribbean" [ref=e622]:
+        - /url: https://www.linkedin.com/in/ivan-arturo-valle-henriquez-4b4827165/en/
+        - paragraph: Ivan Valle
+        - paragraph: Project Management Officer PMO | PMP┬« | Disciplined Agile DASSM┬« | Digital Identity, Security & Government Projects | LATAM & Caribbean
+      - paragraph: Connected on December 6, 2025
+      - link "Message" [ref=e623] [nth=152]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAACd0hAgBpz5-eaKvm2Q_H7a7Cmbfhqd8w4Y&recipient=ACoAACd0hAgBpz5-eaKvm2Q_H7a7Cmbfhqd8w4Y&interop=msgOverlay
+      - button "Show more actions" [ref=e624] [nth=152]
+      - link [ref=e625] [nth=153]:
+        - /url: https://www.linkedin.com/in/architshahiimk/
+        - figure:
+          - img "Archit ShahÔÇÖs profile picture"
+      - link "Archit Shah Pidilite Ventures | IIM Kozhikode | NIT Durgapur" [ref=e626]:
+        - /url: https://www.linkedin.com/in/architshahiimk/
+        - paragraph: Archit Shah
+        - paragraph: Pidilite Ventures | IIM Kozhikode | NIT Durgapur
+      - paragraph: Connected on December 5, 2025
+      - link "Message" [ref=e627] [nth=153]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAACehikIBW5gwQAb6vOBLJV8-pOETVp11CA0&recipient=ACoAACehikIBW5gwQAb6vOBLJV8-pOETVp11CA0&interop=msgOverlay
+      - button "Show more actions" [ref=e628] [nth=153]
+      - link [ref=e629] [nth=154]:
+        - /url: https://www.linkedin.com/in/mateusz-jankowski-a0a4151a6/
+        - figure:
+          - img "Mateusz JankowskiÔÇÖs profile picture"
+      - link "Mateusz Jankowski IT Project & Process Management | IT/OT ┬À ITIL ┬À Governance ┬À M&A/EA | In-House PM & Toolkit Coaching (Atlassian, MS365, ITSM)" [ref=e630]:
+        - /url: https://www.linkedin.com/in/mateusz-jankowski-a0a4151a6/
+        - paragraph: Mateusz Jankowski
+        - paragraph: IT Project & Process Management | IT/OT ┬À ITIL ┬À Governance ┬À M&A/EA | In-House PM & Toolkit Coaching (Atlassian, MS365, ITSM)
+      - paragraph: Connected on December 2, 2025
+      - link "Message" [ref=e631] [nth=154]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADAdiGoBQGKL0nvZr9mJcgeAj09ODCPK6QQ&recipient=ACoAADAdiGoBQGKL0nvZr9mJcgeAj09ODCPK6QQ&interop=msgOverlay
+      - button "Show more actions" [ref=e632] [nth=154]
+      - link [ref=e633] [nth=155]:
+        - /url: https://www.linkedin.com/in/it-s-ilze-12374820/
+        - figure:
+          - img "It's IlzeÔÇÖs profile picture"
+      - link "It's Ilze People Change, Transformation, Culture - The Workforce of the Future is here...." [ref=e634]:
+        - /url: https://www.linkedin.com/in/it-s-ilze-12374820/
+        - paragraph: It's Ilze
+        - paragraph: People Change, Transformation, Culture - The Workforce of the Future is here....
+      - paragraph: Connected on December 2, 2025
+      - link "Message" [ref=e635] [nth=155]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAARhjqsBZNz5e_h1pNkHg0slbRcwRA8q_TM&recipient=ACoAAARhjqsBZNz5e_h1pNkHg0slbRcwRA8q_TM&interop=msgOverlay
+      - button "Show more actions" [ref=e636] [nth=155]
+      - link [ref=e637] [nth=156]:
+        - /url: https://www.linkedin.com/in/hirenkumar-gopalka/
+        - figure:
+          - img "Hirenkumar GopalkaÔÇÖs profile picture"
+      - link "Hirenkumar Gopalka Sr System Network Administrator @ Integrity Healthcare Solutions | Managing IT Infrastructure" [ref=e638]:
+        - /url: https://www.linkedin.com/in/hirenkumar-gopalka/
+        - paragraph: Hirenkumar Gopalka
+        - paragraph: Sr System Network Administrator @ Integrity Healthcare Solutions | Managing IT Infrastructure
+      - paragraph: Connected on November 29, 2025
+      - link "Message" [ref=e639] [nth=156]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAALyYroBugwePUrVyk0Kn9k0jPdYHZ9rqsE&recipient=ACoAAALyYroBugwePUrVyk0Kn9k0jPdYHZ9rqsE&interop=msgOverlay
+      - button "Show more actions" [ref=e640] [nth=156]
+      - link [ref=e641] [nth=157]:
+        - /url: https://www.linkedin.com/in/sergionakata/
+        - figure:
+          - img "Sergio Rios NakataÔÇÖs profile picture"
+      - link "Sergio Rios Nakata IT Project Manager | PMP┬« | IT Delivery | Digital Transformation | PMI Volunteer | AI Enthusiast ­ƒñû" [ref=e642]:
+        - /url: https://www.linkedin.com/in/sergionakata/
+        - paragraph: Sergio Rios Nakata
+        - paragraph: IT Project Manager | PMP┬« | IT Delivery | Digital Transformation | PMI Volunteer | AI Enthusiast ­ƒñû
+      - paragraph: Connected on November 28, 2025
+      - link "Message" [ref=e643] [nth=157]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAADaYcUBh9bTjS3rcDu2C27zyGsByV776T8&recipient=ACoAAADaYcUBh9bTjS3rcDu2C27zyGsByV776T8&interop=msgOverlay
+      - button "Show more actions" [ref=e644] [nth=157]
+      - link [ref=e645] [nth=158]:
+        - /url: https://www.linkedin.com/in/joelrabasco/
+        - figure:
+          - img "Joel RabascoÔÇÖs profile picture"
+      - link "Joel Rabasco Head of Technology & Information Security | Technical CISO | Enterprise IT/OT Security Architecture | Cyber Defense | Technical Manager at Indra" [ref=e646]:
+        - /url: https://www.linkedin.com/in/joelrabasco/
+        - paragraph: Joel Rabasco
+        - paragraph: Head of Technology & Information Security | Technical CISO | Enterprise IT/OT Security Architecture | Cyber Defense | Technical Manager at Indra
+      - paragraph: Connected on November 28, 2025
+      - link "Message" [ref=e647] [nth=158]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAEmry80BtZFXps4Ulr-24aKQ7f8_faZZUMg&recipient=ACoAAEmry80BtZFXps4Ulr-24aKQ7f8_faZZUMg&interop=msgOverlay
+      - button "Show more actions" [ref=e648] [nth=158]
+      - link [ref=e649] [nth=159]:
+        - /url: https://www.linkedin.com/in/josebam13/
+        - figure:
+          - img "Joseba ManzanaresÔÇÖ profile picture"
+      - link "Joseba Manzanares ICT & Electronic Security Systems Engineer ­ƒæ¿­ƒÅ╗ÔÇì­ƒÆ╗ | Project Management (PMP) MasterÔÇÖs Student ­ƒÄô | Electronics ­ƒöï" [ref=e650]:
+        - /url: https://www.linkedin.com/in/josebam13/
+        - paragraph: Joseba Manzanares
+        - paragraph: ICT & Electronic Security Systems Engineer ­ƒæ¿­ƒÅ╗ÔÇì­ƒÆ╗ | Project Management (PMP) MasterÔÇÖs Student ­ƒÄô | Electronics ­ƒöï
+      - paragraph: Connected on November 28, 2025
+      - link "Message" [ref=e651] [nth=159]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAEcsX-kBubrAjn1ZBoGMh0LygjxuXXSw80U&recipient=ACoAAEcsX-kBubrAjn1ZBoGMh0LygjxuXXSw80U&interop=msgOverlay
+      - button "Show more actions" [ref=e652] [nth=159]
+      - link [ref=e653] [nth=160]:
+        - /url: https://www.linkedin.com/in/asylbekova/
+        - figure:
+          - img "Anara AsylbekovaÔÇÖs profile picture"
+      - link "Anara Asylbekova PfMP | Portfolio & Programs Management | Little PM author & founder | The Impact Nexus Podcast co-host | Creative Facilitator | Wicked Problem Solving | LEGO┬« SERIOUS PLAY┬« | PMO | PMP" [ref=e654]:
+        - /url: https://www.linkedin.com/in/asylbekova/
+        - paragraph: Anara Asylbekova
+        - paragraph: PfMP | Portfolio & Programs Management | Little PM author & founder | The Impact Nexus Podcast co-host | Creative Facilitator | Wicked Problem Solving | LEGO┬« SERIOUS PLAY┬« | PMO | PMP
+      - paragraph: Connected on November 28, 2025
+      - link "Message" [ref=e655] [nth=160]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAPYWCQBQ7xHe3ssf15zUvGJZXnxVfvgAbw&recipient=ACoAAAPYWCQBQ7xHe3ssf15zUvGJZXnxVfvgAbw&interop=msgOverlay
+      - button "Show more actions" [ref=e656] [nth=160]
+      - link [ref=e657] [nth=161]:
+        - /url: https://www.linkedin.com/in/sarahinojosam/
+        - figure:
+          - img "Sarahi HinojosaÔÇÖs profile picture"
+      - link "Sarahi Hinojosa Ingeniero Industrial/ Scrum Master" [ref=e658]:
+        - /url: https://www.linkedin.com/in/sarahinojosam/
+        - paragraph: Sarahi Hinojosa
+        - paragraph: Ingeniero Industrial/ Scrum Master
+      - paragraph: Connected on November 28, 2025
+      - link "Message" [ref=e659] [nth=161]:
+        - /url: https://www.linkedin.com/messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADSFUz8B7498m0emeU5rrkDbYA4KiiKiOz4&recipient=ACoAADSFUz8B7498m0emeU5rrkDbYA4KiiKiOz4&interop=msgOverlay
+      - button "Show more actions" [ref=e660] [nth=161]
+      - link [ref=e661] [nth=162]:
+        - /url: https://www.linkedin.com/in/mahir-mehta-98b2b9294/
+        - figure:
+          - img "Mahir MehtaÔÇÖs profile picture"
+      - link "Mahir Mehta MBA in Finance & Marketing | Experienced in Business Analysis, Market Research & Strategic Growth | Ex-ITC Limited" [ref=e662]:
+        - /url: https://www.linkedin.com/in/mahir-mehta-98b2b9294/
+        - paragraph: Mahir Mehta
+        - paragraph: MBA in Finance & Marketing | Experienced in Business Analysis, Market Research & Strategic Growth | Ex-ITC Limited
+      - paragraph: Connected on November 27, 2025
+      - link "Message" [ref=e663] [nth=162]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAEc8VTsBY_OiPmQaSRH3vzb4V-obmjd_tuU&recipient=ACoAAEc8VTsBY_OiPmQaSRH3vzb4V-obmjd_tuU&interop=msgOverlay
+      - button "Show more actions" [ref=e664] [nth=162]
+      - link [ref=e665] [nth=163]:
+        - /url: https://www.linkedin.com/in/richakrpassi/
+        - figure:
+          - img "Richa PassiÔÇÖs profile picture"
+      - link "Richa Passi Project Manager | Expert in Cloud Infrastructure Services | Driving Reliability and Performance Excellence" [ref=e666]:
+        - /url: https://www.linkedin.com/in/richakrpassi/
+        - paragraph: Richa Passi
+        - paragraph: Project Manager | Expert in Cloud Infrastructure Services | Driving Reliability and Performance Excellence
+      - paragraph: Connected on November 27, 2025
+      - link "Message" [ref=e667] [nth=163]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAC6eXLEBnXpj2GLB6tQy5etiiHQGEWvkQpQ&recipient=ACoAAC6eXLEBnXpj2GLB6tQy5etiiHQGEWvkQpQ&interop=msgOverlay
+      - button "Show more actions" [ref=e668] [nth=163]
+      - link [ref=e669] [nth=164]:
+        - /url: https://www.linkedin.com/in/joseph-gelman-76b4982/
+        - figure:
+          - img "Joseph GelmanÔÇÖs profile picture"
+      - link "Joseph Gelman Chief Value Officer @ Samy | Outliers Podcast" [ref=e670]:
+        - /url: https://www.linkedin.com/in/joseph-gelman-76b4982/
+        - paragraph: Joseph Gelman
+        - paragraph: Chief Value Officer @ Samy | Outliers Podcast
+      - paragraph: Connected on November 26, 2025
+      - link "Message" [ref=e671] [nth=164]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAABtY0MBLVxPIwRAmjsJaQ73nB5MNMtZL-U&recipient=ACoAAABtY0MBLVxPIwRAmjsJaQ73nB5MNMtZL-U&interop=msgOverlay
+      - button "Show more actions" [ref=e672] [nth=164]
+      - link [ref=e673] [nth=165]:
+        - /url: https://www.linkedin.com/in/syedabdulbasit/
+        - figure:
+          - img "Syed Abdul BasitÔÇÖs profile picture"
+      - link "Syed Abdul Basit Driving Digital Transformation with AI, SaaS & Emerging Tech | Program Manager & Agile Coach | Spearhead innovative projects for Telecom, Health, Digital Twin, Travel, & Aviation sectors | Design Thinking Practitioner ­ƒÜÇ" [ref=e674]:
+        - /url: https://www.linkedin.com/in/syedabdulbasit/
+        - paragraph: Syed Abdul Basit
+        - paragraph: Driving Digital Transformation with AI, SaaS & Emerging Tech | Program Manager & Agile Coach | Spearhead innovative projects for Telecom, Health, Digital Twin, Travel, & Aviation sectors | Design Thinking Practitioner ­ƒÜÇ
+      - paragraph: Connected on November 25, 2025
+      - link "Message" [ref=e675] [nth=165]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAKLQLkBGF7dmXjyZZesLAW9IwhGvbTGDSI&recipient=ACoAAAKLQLkBGF7dmXjyZZesLAW9IwhGvbTGDSI&interop=msgOverlay
+      - button "Show more actions" [ref=e676] [nth=165]
+      - link [ref=e677] [nth=166]:
+        - /url: https://www.linkedin.com/in/jose-luis-puruguay-rodriguez-732a8b2a/
+        - figure:
+          - img "JOSE LUIS PURUGUAY RODRIGUEZ is open to work"
+      - link "JOSE LUIS PURUGUAY RODRIGUEZ ESPECIALISTA DE TECNOLOG├ìA PRODUCCI├ôN - en CMAC PIURA S.A.C" [ref=e678]:
+        - /url: https://www.linkedin.com/in/jose-luis-puruguay-rodriguez-732a8b2a/
+        - paragraph: JOSE LUIS PURUGUAY RODRIGUEZ
+        - paragraph: ESPECIALISTA DE TECNOLOG├ìA PRODUCCI├ôN - en CMAC PIURA S.A.C
+      - paragraph: Connected on November 25, 2025
+      - link "Message" [ref=e679] [nth=166]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAY17lYBF3XKt4s_BZayeMksW8jsidvPSHg&recipient=ACoAAAY17lYBF3XKt4s_BZayeMksW8jsidvPSHg&interop=msgOverlay
+      - button "Show more actions" [ref=e680] [nth=166]
+      - link [ref=e681] [nth=167]:
+        - /url: https://www.linkedin.com/in/evaestherarismende/
+        - figure:
+          - img "Eva Esther ArismendeÔÇÖs profile picture"
+      - link "Eva Esther Arismende Asesor educativo" [ref=e682]:
+        - /url: https://www.linkedin.com/in/evaestherarismende/
+        - paragraph: Eva Esther Arismende
+        - paragraph: Asesor educativo
+      - paragraph: Connected on November 25, 2025
+      - link "Message" [ref=e683] [nth=167]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAACUMeRABwkJjthVsmne8VLBkUKczkd5TQUI&recipient=ACoAACUMeRABwkJjthVsmne8VLBkUKczkd5TQUI&interop=msgOverlay
+      - button "Show more actions" [ref=e684] [nth=167]
+      - link [ref=e685] [nth=168]:
+        - /url: https://www.linkedin.com/in/fabrizio-pappalardo-pmp-35a446127/
+        - figure:
+          - img "Fabrizio Pappalardo, PMPÔÇÖs profile picture"
+      - link "Fabrizio Pappalardo, PMP Project Engineer | Healthcare | Technical Service" [ref=e686]:
+        - /url: https://www.linkedin.com/in/fabrizio-pappalardo-pmp-35a446127/
+        - paragraph: Fabrizio Pappalardo, PMP
+        - paragraph: Project Engineer | Healthcare | Technical Service
+      - paragraph: Connected on November 24, 2025
+      - link "Message" [ref=e687] [nth=168]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAB82DnYB3752ONKFfqT6f4dFcYH8FaIgjmI&recipient=ACoAAB82DnYB3752ONKFfqT6f4dFcYH8FaIgjmI&interop=msgOverlay
+      - button "Show more actions" [ref=e688] [nth=168]
+      - link [ref=e689] [nth=169]:
+        - /url: https://www.linkedin.com/in/juan-ram%C3%B3n-romero-del-valle-8299bb18/
+        - figure:
+          - img "Juan Ram├│n Romero del ValleÔÇÖs profile picture"
+      - link "Juan Ram├│n Romero del Valle Director I ventas I Desarrollo de negocio I Gestion de equipos I Healthcare" [ref=e690]:
+        - /url: https://www.linkedin.com/in/juan-ram%C3%B3n-romero-del-valle-8299bb18/
+        - paragraph: Juan Ram├│n Romero del Valle
+        - paragraph: Director I ventas I Desarrollo de negocio I Gestion de equipos I Healthcare
+      - paragraph: Connected on November 24, 2025
+      - link "Message" [ref=e691] [nth=169]:
+        - /url: https://www.linkedin.com/messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAO1NeEBwuXOI8Iw2JHe03XUOgfT-8JEt9w&recipient=ACoAAAO1NeEBwuXOI8Iw2JHe03XUOgfT-8JEt9w&interop=msgOverlay
+      - button "Show more actions" [ref=e692] [nth=169]
+      - link [ref=e693] [nth=170]:
+        - /url: https://www.linkedin.com/in/jay-maganadiya/
+        - figure:
+          - img "Jay Maganadiya is open to work"
+      - link "Jay Maganadiya IITRAM ' 26 || Former Vice - President of Student senate SAC - IITRAM || Former intern @Hindalco industries limited - web development || Team member Alumni relations IITRAM" [ref=e694]:
+        - /url: https://www.linkedin.com/in/jay-maganadiya/
+        - paragraph: Jay Maganadiya
+        - paragraph: IITRAM ' 26 || Former Vice - President of Student senate SAC - IITRAM || Former intern @Hindalco industries limited - web development || Team member Alumni relations IITRAM
+      - paragraph: Connected on November 24, 2025
+      - link "Message" [ref=e695] [nth=170]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAD97kUIBJ-TnY4hQCOthqb511tRuAmB9OrM&recipient=ACoAAD97kUIBJ-TnY4hQCOthqb511tRuAmB9OrM&interop=msgOverlay
+      - button "Show more actions" [ref=e696] [nth=170]
+      - link [ref=e697] [nth=171]:
+        - /url: https://www.linkedin.com/in/mariana-perilla-s/en/
+        - figure:
+          - img "Mariana Perilla SanclementeÔÇÖs profile picture"
+      - link "Mariana Perilla Sanclemente Project Manager | Industrial Engineering | Logistics | Supply chain | Data analyst | Process automatization" [ref=e698]:
+        - /url: https://www.linkedin.com/in/mariana-perilla-s/en/
+        - paragraph: Mariana Perilla Sanclemente
+        - paragraph: Project Manager | Industrial Engineering | Logistics | Supply chain | Data analyst | Process automatization
+      - paragraph: Connected on November 22, 2025
+      - link "Message" [ref=e699] [nth=171]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADu5zUUB9cBvX_s9IPPYKGq47iaedJ4J23o&recipient=ACoAADu5zUUB9cBvX_s9IPPYKGq47iaedJ4J23o&interop=msgOverlay
+      - button "Show more actions" [ref=e700] [nth=171]
+      - link [ref=e701] [nth=172]:
+        - /url: https://www.linkedin.com/in/eddabiyani-sma%C3%AFl-786b3a180/
+        - figure:
+          - img "EDDABIYANI Sma├»l is open to work"
+      - link "EDDABIYANI Sma├»l Mechanical Maintenance Supervisor at JESA S.A | Asset Management" [ref=e702]:
+        - /url: https://www.linkedin.com/in/eddabiyani-sma%C3%AFl-786b3a180/
+        - paragraph: EDDABIYANI Sma├»l
+        - paragraph: Mechanical Maintenance Supervisor at JESA S.A | Asset Management
+      - paragraph: Connected on November 21, 2025
+      - link "Message" [ref=e703] [nth=172]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAACrh_tYBfIXZU9lFAQ1uxnz0w5Hu4g2uZow&recipient=ACoAACrh_tYBfIXZU9lFAQ1uxnz0w5Hu4g2uZow&interop=msgOverlay
+      - button "Show more actions" [ref=e704] [nth=172]
+      - link [ref=e705] [nth=173]:
+        - /url: https://www.linkedin.com/in/shauryasshah/
+        - figure:
+          - img "Shaurya Shah, PMP┬«ÔÇÖs profile picture"
+      - link "Shaurya Shah, PMP┬« Learner and Sustainer...!" [ref=e706]:
+        - /url: https://www.linkedin.com/in/shauryasshah/
+        - paragraph: Shaurya Shah, PMP┬«
+        - paragraph: Learner and Sustainer...!
+      - paragraph: Connected on November 21, 2025
+      - link "Message" [ref=e707] [nth=173]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAABrB6XABr9Vsr4BdPB6MWZVylcn5GUMhBxs&recipient=ACoAABrB6XABr9Vsr4BdPB6MWZVylcn5GUMhBxs&interop=msgOverlay
+      - button "Show more actions" [ref=e708] [nth=173]
+      - link [ref=e709] [nth=174]:
+        - /url: https://www.linkedin.com/in/dmytro-hraf/
+        - figure:
+          - img "Dmytro HrafÔÇÖs profile picture"
+      - link "Dmytro Hraf Head of Client Growth @ Hygge Software | Your partner in software development & scaling remote dev teams." [ref=e710]:
+        - /url: https://www.linkedin.com/in/dmytro-hraf/
+        - paragraph: Dmytro Hraf
+        - paragraph: Head of Client Growth @ Hygge Software | Your partner in software development & scaling remote dev teams.
+      - paragraph: Connected on November 21, 2025
+      - link "Message" [ref=e711] [nth=174]:
+        - /url: https://www.linkedin.com/messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADOZoBUBNH16b08eq9w0quHgYPggL339Bn0&recipient=ACoAADOZoBUBNH16b08eq9w0quHgYPggL339Bn0&interop=msgOverlay
+      - button "Show more actions" [ref=e712] [nth=174]
+      - link [ref=e713] [nth=175]:
+        - /url: https://www.linkedin.com/in/karol-s-balvin1130/
+        - figure:
+          - img "Karol Balv├¡n S├ínchezÔÇÖs profile picture"
+      - link "Karol Balv├¡n S├ínchez Project Management | IT Strategy | Digital Transformation | TOGAF V10 arquitectura empresarial - Especializaci├│n en Gerencia de Proyectos | Process Improvement | International experience" [ref=e714]:
+        - /url: https://www.linkedin.com/in/karol-s-balvin1130/
+        - paragraph: Karol Balv├¡n S├ínchez
+        - paragraph: Project Management | IT Strategy | Digital Transformation | TOGAF V10 arquitectura empresarial - Especializaci├│n en Gerencia de Proyectos | Process Improvement | International experience
+      - paragraph: Connected on November 21, 2025
+      - link "Message" [ref=e715] [nth=175]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAACWVOh4Bl1Y7bh0FVYrgG0gSv0L9TNcgsIQ&recipient=ACoAACWVOh4Bl1Y7bh0FVYrgG0gSv0L9TNcgsIQ&interop=msgOverlay
+      - button "Show more actions" [ref=e716] [nth=175]
+      - link [ref=e717] [nth=176]:
+        - /url: https://www.linkedin.com/in/camilo8a/
+        - figure:
+          - img "Ernesto Camilo Ochoa PrimeraÔÇÖs profile picture"
+      - link "Ernesto Camilo Ochoa Primera Analista Funcional Senior en Alvantia | Aplicaciones Backoffice de Factoring y Confirming" [ref=e718]:
+        - /url: https://www.linkedin.com/in/camilo8a/
+        - paragraph: Ernesto Camilo Ochoa Primera
+        - paragraph: Analista Funcional Senior en Alvantia | Aplicaciones Backoffice de Factoring y Confirming
+      - paragraph: Connected on November 20, 2025
+      - link "Message" [ref=e719] [nth=176]:
+        - /url: https://www.linkedin.com/messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAApc_O0B3yNBke4uEShXbIQUUyd8iJfyGyM&recipient=ACoAAApc_O0B3yNBke4uEShXbIQUUyd8iJfyGyM&interop=msgOverlay
+      - button "Show more actions" [ref=e720] [nth=176]
+      - link [ref=e721] [nth=177]:
+        - /url: https://www.linkedin.com/in/emilio-mora-serani-978b15339/
+        - figure:
+          - img "Emilio Mora SeraniÔÇÖs profile picture"
+      - link "Emilio Mora Serani Arquitecto | Mag├¡ster en Project Management | Cofundador de IMArquitectos" [ref=e722]:
+        - /url: https://www.linkedin.com/in/emilio-mora-serani-978b15339/
+        - paragraph: Emilio Mora Serani
+        - paragraph: Arquitecto | Mag├¡ster en Project Management | Cofundador de IMArquitectos
+      - paragraph: Connected on November 19, 2025
+      - link "Message" [ref=e723] [nth=177]:
+        - /url: https://www.linkedin.com/messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAFUPjCwBufchN36ebKx6zx9t3elL99PKWgY&recipient=ACoAAFUPjCwBufchN36ebKx6zx9t3elL99PKWgY&interop=msgOverlay
+      - button "Show more actions" [ref=e724] [nth=177]
+      - link [ref=e725] [nth=178]:
+        - /url: https://www.linkedin.com/in/lisbeth-coloma/
+        - figure:
+          - img "Lisbeth ColomaÔÇÖs profile picture"
+      - link "Lisbeth Coloma Ingeniera en Sistemas industriales y organizaci├│n industrial | Project management | Optimizaci├│n de procesos" [ref=e726]:
+        - /url: https://www.linkedin.com/in/lisbeth-coloma/
+        - paragraph: Lisbeth Coloma
+        - paragraph: Ingeniera en Sistemas industriales y organizaci├│n industrial | Project management | Optimizaci├│n de procesos
+      - paragraph: Connected on November 19, 2025
+      - link "Message" [ref=e727] [nth=178]:
+        - /url: https://www.linkedin.com/messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAA_M4C0BaMh4swuw8-mV8rlO6AwwZkNPRt8&recipient=ACoAAA_M4C0BaMh4swuw8-mV8rlO6AwwZkNPRt8&interop=msgOverlay
+      - button "Show more actions" [ref=e728] [nth=178]
+      - link [ref=e729] [nth=179]:
+        - /url: https://www.linkedin.com/in/ahmad-nabi/
+        - figure:
+          - img "Nabi AhmadiÔÇÖs profile picture"
+      - link "Nabi Ahmadi Director of Carrier and IP Services @ Afghan Telecom | PMP┬«" [ref=e730]:
+        - /url: https://www.linkedin.com/in/ahmad-nabi/
+        - paragraph: Nabi Ahmadi
+        - paragraph: Director of Carrier and IP Services @ Afghan Telecom | PMP┬«
+      - paragraph: Connected on November 19, 2025
+      - link "Message" [ref=e731] [nth=179]:
+        - /url: https://www.linkedin.com/messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAACfH8bYBjUEiwj3iasSb-P6TEyLRTIp6wg0&recipient=ACoAACfH8bYBjUEiwj3iasSb-P6TEyLRTIp6wg0&interop=msgOverlay
+      - button "Show more actions" [ref=e732] [nth=179]
+      - link [ref=e733] [nth=180]:
+        - /url: https://www.linkedin.com/in/gonzalo-sanz-tejado-230004273/
+        - figure:
+          - img "Gonzalo Sanz TejadoÔÇÖs profile picture"
+      - link "Gonzalo Sanz Tejado Consultor procesos de negocio | BPM" [ref=e734]:
+        - /url: https://www.linkedin.com/in/gonzalo-sanz-tejado-230004273/
+        - paragraph: Gonzalo Sanz Tejado
+        - paragraph: Consultor procesos de negocio | BPM
+      - paragraph: Connected on November 19, 2025
+      - link "Message" [ref=e735] [nth=180]:
+        - /url: https://www.linkedin.com/messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAEK-DEQBFn-UWeeIb8ZfqNequIkJIIq-5RU&recipient=ACoAAEK-DEQBFn-UWeeIb8ZfqNequIkJIIq-5RU&interop=msgOverlay
+      - button "Show more actions" [ref=e736] [nth=180]
+      - link [ref=e737] [nth=181]:
+        - /url: https://www.linkedin.com/in/shazia-m-779754249/
+        - figure:
+          - img "Shazia M.ÔÇÖs profile picture"
+      - link "Shazia M. Project Management Practitioner | MS in Project Management | Experience in Education & Development Sector | Passionate About Social Impact | Committed to Continuous Growth" [ref=e738]:
+        - /url: https://www.linkedin.com/in/shazia-m-779754249/
+        - paragraph: Shazia M.
+        - paragraph: Project Management Practitioner | MS in Project Management | Experience in Education & Development Sector | Passionate About Social Impact | Committed to Continuous Growth
+      - paragraph: Connected on November 19, 2025
+      - link "Message" [ref=e739] [nth=181]:
+        - /url: https://www.linkedin.com/messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAD2DWE0BccIZDv9KEcrO9Ismh6DdIDTmPOM&recipient=ACoAAD2DWE0BccIZDv9KEcrO9Ismh6DdIDTmPOM&interop=msgOverlay
+      - button "Show more actions" [ref=e740] [nth=181]
+      - link [ref=e741] [nth=182]:
+        - /url: https://www.linkedin.com/in/olesia-kozhemiak/
+        - figure:
+          - img "Olesia KozhemiakÔÇÖs profile picture"
+      - link "Olesia Kozhemiak IT Project Manager | Business Analyst | PMP Certified | IT & Management Expert with 10+ Years of Leadership in Agile/Waterfall Environments" [ref=e742]:
+        - /url: https://www.linkedin.com/in/olesia-kozhemiak/
+        - paragraph: Olesia Kozhemiak
+        - paragraph: IT Project Manager | Business Analyst | PMP Certified | IT & Management Expert with 10+ Years of Leadership in Agile/Waterfall Environments
+      - paragraph: Connected on November 19, 2025
+      - link "Message" [ref=e743] [nth=182]:
+        - /url: https://www.linkedin.com/messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAACFUFS8B_aTgwOdKZEktLULaWz7elK0H1s4&recipient=ACoAACFUFS8B_aTgwOdKZEktLULaWz7elK0H1s4&interop=msgOverlay
+      - button "Show more actions" [ref=e744] [nth=182]
+      - link [ref=e745] [nth=183]:
+        - /url: https://www.linkedin.com/in/sanjjayy-s-soni-268b7437/
+        - figure:
+          - img "Sanjjayy S SoniÔÇÖs profile picture"
+      - link "Sanjjayy S Soni Senior Director | Real Estate & Project Management Leader | Driving Business Growth, Strategy & Sustainable Development |Ex.CBRE | Ex.Reliance Retail" [ref=e746]:
+        - /url: https://www.linkedin.com/in/sanjjayy-s-soni-268b7437/
+        - paragraph: Sanjjayy S Soni
+        - paragraph: Senior Director | Real Estate & Project Management Leader | Driving Business Growth, Strategy & Sustainable Development |Ex.CBRE | Ex.Reliance Retail
+      - paragraph: Connected on November 19, 2025
+      - link "Message" [ref=e747] [nth=183]:
+        - /url: https://www.linkedin.com/messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAfTR3AB5XwY65kKtAAWb1vQKSAzq52sJKg&recipient=ACoAAAfTR3AB5XwY65kKtAAWb1vQKSAzq52sJKg&interop=msgOverlay
+      - button "Show more actions" [ref=e748] [nth=183]
+      - link [ref=e749] [nth=184]:
+        - /url: https://www.linkedin.com/in/omnathpp/
+        - figure:
+          - img "Omnath PremnathÔÇÖs profile picture"
+      - link "Omnath Premnath Helping teams build owned, branded communities for growth & monetization | Community Builder & Founder at Wylo" [ref=e750]:
+        - /url: https://www.linkedin.com/in/omnathpp/
+        - paragraph: Omnath Premnath
+        - paragraph: Helping teams build owned, branded communities for growth & monetization | Community Builder & Founder at Wylo
+      - paragraph: Connected on November 18, 2025
+      - link "Message" [ref=e751] [nth=184]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAABd_KRYBe7Hu8FkSKkSTrIVW-QsGHwG8XnE&recipient=ACoAABd_KRYBe7Hu8FkSKkSTrIVW-QsGHwG8XnE&interop=msgOverlay
+      - button "Show more actions" [ref=e752] [nth=184]
+      - link [ref=e753] [nth=185]:
+        - /url: https://www.linkedin.com/in/ensartopcu/
+        - figure:
+          - img "Ensar TopcuÔÇÖs profile picture"
+      - link "Ensar Topcu 16K+ | Project Manager | IPMA C Level" [ref=e754]:
+        - /url: https://www.linkedin.com/in/ensartopcu/
+        - paragraph: Ensar Topcu
+        - paragraph: 16K+ | Project Manager | IPMA C Level
+      - paragraph: Connected on November 18, 2025
+      - link "Message" [ref=e755] [nth=185]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAANFVR8B9SfJl8HGKLciBNl4LAvB9YYaooM&recipient=ACoAAANFVR8B9SfJl8HGKLciBNl4LAvB9YYaooM&interop=msgOverlay
+      - button "Show more actions" [ref=e756] [nth=185]
+      - link [ref=e757] [nth=186]:
+        - /url: https://www.linkedin.com/in/michael-nicholson-mba-59a094118/
+        - figure:
+          - img "Michael NicholsonÔÇÖs profile picture"
+      - link "Michael Nicholson PPM/PMO Principal Consultant bei The Project Group | MBA, PMP" [ref=e758]:
+        - /url: https://www.linkedin.com/in/michael-nicholson-mba-59a094118/
+        - paragraph: Michael Nicholson
+        - paragraph: PPM/PMO Principal Consultant bei The Project Group | MBA, PMP
+      - paragraph: Connected on November 18, 2025
+      - link "Message" [ref=e759] [nth=186]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAB0zN0YBKErbtQwuMJr1-niCiyq67WYQkBM&recipient=ACoAAB0zN0YBKErbtQwuMJr1-niCiyq67WYQkBM&interop=msgOverlay
+      - button "Show more actions" [ref=e760] [nth=186]
+      - link [ref=e761] [nth=187]:
+        - /url: https://www.linkedin.com/in/alexia-moustakas-81388015b/
+        - figure:
+          - img "Alexia MoustakasÔÇÖ profile picture"
+      - link "Alexia Moustakas Advancing Operational Excellence through Strategic Project Management | Intern at Amaris Consulting | M.S. PM Candidate" [ref=e762]:
+        - /url: https://www.linkedin.com/in/alexia-moustakas-81388015b/
+        - paragraph: Alexia Moustakas
+        - paragraph: Advancing Operational Excellence through Strategic Project Management | Intern at Amaris Consulting | M.S. PM Candidate
+      - paragraph: Connected on November 18, 2025
+      - link "Message" [ref=e763] [nth=187]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAACZk3I8BEC60X3enmELT9Tcq2sCS9QY5XaI&recipient=ACoAACZk3I8BEC60X3enmELT9Tcq2sCS9QY5XaI&interop=msgOverlay
+      - button "Show more actions" [ref=e764] [nth=187]
+      - link [ref=e765] [nth=188]:
+        - /url: https://www.linkedin.com/in/joseluiscarrascosacolmenero/
+        - figure:
+          - img "Jose Luis Carrascosa ColmeneroÔÇÖs profile picture"
+      - link "Jose Luis Carrascosa Colmenero Founder & CEO | Entrepreneur | Innovation & Technology | Metaverse Explorer | Generative AI-Fan" [ref=e766]:
+        - /url: https://www.linkedin.com/in/joseluiscarrascosacolmenero/
+        - paragraph: Jose Luis Carrascosa Colmenero
+        - paragraph: Founder & CEO | Entrepreneur | Innovation & Technology | Metaverse Explorer | Generative AI-Fan
+      - paragraph: Connected on November 17, 2025
+      - link "Message" [ref=e767] [nth=188]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAA2Kdr0B9SvGfXYgmYnmuFTV6GjUQNCDflU&recipient=ACoAAA2Kdr0B9SvGfXYgmYnmuFTV6GjUQNCDflU&interop=msgOverlay
+      - button "Show more actions" [ref=e768] [nth=188]
+      - link [ref=e769] [nth=189]:
+        - /url: https://www.linkedin.com/in/muhammad-azeem-pmi-sp%C2%AE-82334597/
+        - figure:
+          - img "Muhammad Azeem, PMI-SP┬«ÔÇÖs profile picture"
+      - link "Muhammad Azeem, PMI-SP┬« Oil &Gas | Maintenance Planning engineer | Scheduling |Planner |Project control| MEP | Piping | Structure | Power Plants" [ref=e770]:
+        - /url: https://www.linkedin.com/in/muhammad-azeem-pmi-sp%C2%AE-82334597/
+        - paragraph: Muhammad Azeem, PMI-SP┬«
+        - paragraph: Oil &Gas | Maintenance Planning engineer | Scheduling |Planner |Project control| MEP | Piping | Structure | Power Plants
+      - paragraph: Connected on November 17, 2025
+      - link "Message" [ref=e771] [nth=189]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAABSEflsB_ts5ea9TAzi0sGIVlwnY4X9WnDE&recipient=ACoAABSEflsB_ts5ea9TAzi0sGIVlwnY4X9WnDE&interop=msgOverlay
+      - button "Show more actions" [ref=e772] [nth=189]
+      - link [ref=e773] [nth=190]:
+        - /url: https://www.linkedin.com/in/ricardomontoni/en/
+        - figure:
+          - img "Ricardo MontoniÔÇÖs profile picture"
+      - link "Ricardo Montoni Project Manager | PMP┬«, PRINCE2┬«, MBA | Deerns LATAM" [ref=e774]:
+        - /url: https://www.linkedin.com/in/ricardomontoni/en/
+        - paragraph: Ricardo Montoni
+        - paragraph: Project Manager | PMP┬«, PRINCE2┬«, MBA | Deerns LATAM
+      - paragraph: Connected on November 17, 2025
+      - link "Message" [ref=e775] [nth=190]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAABar7SkBKpIUVdS67tbWJB0bOokQu_FEdcE&recipient=ACoAABar7SkBKpIUVdS67tbWJB0bOokQu_FEdcE&interop=msgOverlay
+      - button "Show more actions" [ref=e776] [nth=190]
+      - link [ref=e777] [nth=191]:
+        - /url: https://www.linkedin.com/in/yogita-s-411994180/
+        - figure:
+          - img "Yogita SaklechaÔÇÖs profile picture"
+      - link "Yogita Saklecha Certified IIBA-CBDA|CSM||CSPO|Prince2 Practitioner|ITIL Intermediate (SS/SD/ST/SO/CSI)|Lean Foundation|MBA (Total Quality Management)" [ref=e778]:
+        - /url: https://www.linkedin.com/in/yogita-s-411994180/
+        - paragraph: Yogita Saklecha
+        - paragraph: Certified IIBA-CBDA|CSM||CSPO|Prince2 Practitioner|ITIL Intermediate (SS/SD/ST/SO/CSI)|Lean Foundation|MBA (Total Quality Management)
+      - paragraph: Connected on November 16, 2025
+      - link "Message" [ref=e779] [nth=191]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAACrcIk0B0h-Dfkqa-W4oE1PpVn7lkWfjQCo&recipient=ACoAACrcIk0B0h-Dfkqa-W4oE1PpVn7lkWfjQCo&interop=msgOverlay
+      - button "Show more actions" [ref=e780] [nth=191]
+      - link [ref=e781] [nth=192]:
+        - /url: https://www.linkedin.com/in/nisheetsaxena/
+        - figure:
+          - img "Nisheet SaxenaÔÇÖs profile picture"
+      - link "Nisheet Saxena Strategic Program Manager | AI/GenAI Governance | Digital Transformation | Cybersecurity | USD 450M+ Portfolios | Ex-Shell, Ooredoo | Open to Remote & GCC Roles | PMP┬« | ISO 27001" [ref=e782]:
+        - /url: https://www.linkedin.com/in/nisheetsaxena/
+        - paragraph: Nisheet Saxena
+        - paragraph: Strategic Program Manager | AI/GenAI Governance | Digital Transformation | Cybersecurity | USD 450M+ Portfolios | Ex-Shell, Ooredoo | Open to Remote & GCC Roles | PMP┬« | ISO 27001
+      - paragraph: Connected on November 16, 2025
+      - link "Message" [ref=e783] [nth=192]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAKLYEwBhgSaegytR1h0pQa361BBGHcZrpI&recipient=ACoAAAKLYEwBhgSaegytR1h0pQa361BBGHcZrpI&interop=msgOverlay
+      - button "Show more actions" [ref=e784] [nth=192]
+      - link [ref=e785] [nth=193]:
+        - /url: https://www.linkedin.com/in/gleb-korn/
+        - figure:
+          - img "Gleb KornÔÇÖs profile picture"
+      - link "Gleb Korn Project manager | FinTech, Trading & Banking Platforms | SaaS Solutions" [ref=e786]:
+        - /url: https://www.linkedin.com/in/gleb-korn/
+        - paragraph: Gleb Korn
+        - paragraph: Project manager | FinTech, Trading & Banking Platforms | SaaS Solutions
+      - paragraph: Connected on November 16, 2025
+      - link "Message" [ref=e787] [nth=193]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAEWyC2YBl8IrP2KvJ2Su3vbY8H5IqGasnOQ&recipient=ACoAAEWyC2YBl8IrP2KvJ2Su3vbY8H5IqGasnOQ&interop=msgOverlay
+      - button "Show more actions" [ref=e788] [nth=193]
+      - link [ref=e789] [nth=194]:
+        - /url: https://www.linkedin.com/in/hussein-salah-33898b23/
+        - figure:
+          - img "Hussein Salah is open to work"
+      - link "Hussein Salah ­ƒÜÇ PMO, Program & Project Management Leader | Turning Complexity into Predictable Value | PMP┬«- PRMG | Telecom & Healthcare IT" [ref=e790]:
+        - /url: https://www.linkedin.com/in/hussein-salah-33898b23/
+        - paragraph: Hussein Salah
+        - paragraph: ­ƒÜÇ PMO, Program & Project Management Leader | Turning Complexity into Predictable Value | PMP┬«- PRMG | Telecom & Healthcare IT
+      - paragraph: Connected on November 16, 2025
+      - link "Message" [ref=e791] [nth=194]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAATzMBwBwU_WyNg3opRHkrUlpsMzrthfHB8&recipient=ACoAAATzMBwBwU_WyNg3opRHkrUlpsMzrthfHB8&interop=msgOverlay
+      - button "Show more actions" [ref=e792] [nth=194]
+      - link [ref=e793] [nth=195]:
+        - /url: https://www.linkedin.com/in/jefferson-faria-a8947022/
+        - figure:
+          - img "Jefferson FariaÔÇÖs profile picture"
+      - link "Jefferson Faria Operational Excellence Executive | Platform Mgmt" [ref=e794]:
+        - /url: https://www.linkedin.com/in/jefferson-faria-a8947022/
+        - paragraph: Jefferson Faria
+        - paragraph: Operational Excellence Executive | Platform Mgmt
+      - paragraph: Connected on November 16, 2025
+      - link "Message" [ref=e795] [nth=195]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAASyDQkBTr5mrvpzyROh8sekoeOdvj4J82I&recipient=ACoAAASyDQkBTr5mrvpzyROh8sekoeOdvj4J82I&interop=msgOverlay
+      - button "Show more actions" [ref=e796] [nth=195]
+      - link [ref=e797] [nth=196]:
+        - /url: https://www.linkedin.com/in/steevenapazahinojosa/
+        - figure:
+          - img "Steeven Apaza HinojosaÔÇÖs profile picture"
+      - link "Steeven Apaza Hinojosa Ser BUENA PERSONA me permite liderar con integridad, adaptarme a escenarios complejos y formar equipos de alto rendimiento que logran proyectos estrat├®gicos con impacto." [ref=e798]:
+        - /url: https://www.linkedin.com/in/steevenapazahinojosa/
+        - paragraph: Steeven Apaza Hinojosa
+        - paragraph: Ser BUENA PERSONA me permite liderar con integridad, adaptarme a escenarios complejos y formar equipos de alto rendimiento que logran proyectos estrat├®gicos con impacto.
+      - paragraph: Connected on November 16, 2025
+      - link "Message" [ref=e799] [nth=196]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAOnbAABpxZPPiVMfS72b4r0VHUfSBMGe-M&recipient=ACoAAAOnbAABpxZPPiVMfS72b4r0VHUfSBMGe-M&interop=msgOverlay
+      - button "Show more actions" [ref=e800] [nth=196]
+      - link [ref=e801] [nth=197]:
+        - /url: https://www.linkedin.com/in/sindycol/en/
+        - figure:
+          - img "Sindy A. Hern├índez R. is open to work"
+      - link "Sindy A. Hern├índez R. Systems engineer" [ref=e802]:
+        - /url: https://www.linkedin.com/in/sindycol/en/
+        - paragraph: Sindy A. Hern├índez R.
+        - paragraph: Systems engineer
+      - paragraph: Connected on November 16, 2025
+      - link "Message" [ref=e803] [nth=197]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAABUy0p8Bz-MZpS892H6kTh7E6HD6xHHzlkc&recipient=ACoAABUy0p8Bz-MZpS892H6kTh7E6HD6xHHzlkc&interop=msgOverlay
+      - button "Show more actions" [ref=e804] [nth=197]
+      - link [ref=e805] [nth=198]:
+        - /url: https://www.linkedin.com/in/daniel-robles-palacios/en/
+        - figure:
+          - img "V├¡ctor Daniel Robles PalaciosÔÇÖ profile picture"
+      - link "V├¡ctor Daniel Robles Palacios Commercial Leader" [ref=e806]:
+        - /url: https://www.linkedin.com/in/daniel-robles-palacios/en/
+        - paragraph: V├¡ctor Daniel Robles Palacios
+        - paragraph: Commercial Leader
+      - paragraph: Connected on November 16, 2025
+      - link "Message" [ref=e807] [nth=198]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAATQOlQBxQKUeMOFqT8shEQ4iIpJT4DsKo0&recipient=ACoAAATQOlQBxQKUeMOFqT8shEQ4iIpJT4DsKo0&interop=msgOverlay
+      - button "Show more actions" [ref=e808] [nth=198]
+      - link [ref=e809] [nth=199]:
+        - /url: https://www.linkedin.com/in/mehrazin-lotfi-06b212222/
+        - figure:
+          - img "Mehrazin LotfiÔÇÖs profile picture"
+      - link "Mehrazin Lotfi Project Control Engineer Planning Engineer Scheduler" [ref=e810]:
+        - /url: https://www.linkedin.com/in/mehrazin-lotfi-06b212222/
+        - paragraph: Mehrazin Lotfi
+        - paragraph: Project Control Engineer Planning Engineer Scheduler
+      - paragraph: Connected on November 15, 2025
+      - link "Message" [ref=e811] [nth=199]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAADfqltMBzcyO3_hGkKzAmkMw1Hr7VnofNDo&recipient=ACoAADfqltMBzcyO3_hGkKzAmkMw1Hr7VnofNDo&interop=msgOverlay
+      - button "Show more actions" [ref=e812] [nth=199]
+      - link [ref=e813] [nth=200]:
+        - /url: https://www.linkedin.com/in/carme-frau-431b83106/
+        - figure:
+          - img "Carme FrauÔÇÖs profile picture"
+      - link "Carme Frau Contabilidad" [ref=e814]:
+        - /url: https://www.linkedin.com/in/carme-frau-431b83106/
+        - paragraph: Carme Frau
+        - paragraph: Contabilidad
+      - paragraph: Connected on November 15, 2025
+      - link "Message" [ref=e815] [nth=200]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAABrewqUBgj9ZY9pjRfU2R8EHEAvhoHErKzc&recipient=ACoAABrewqUBgj9ZY9pjRfU2R8EHEAvhoHErKzc&interop=msgOverlay
+      - button "Show more actions" [ref=e816] [nth=200]
+      - link [ref=e817] [nth=201]:
+        - /url: https://www.linkedin.com/in/kyly-hennings-829a94139/
+        - figure:
+          - img "Kyly HenningsÔÇÖ profile picture"
+      - link "Kyly Hennings Prince 2 Practitioner | Project Manager | Change Manager | Founder & CEO SET Bespoke Project Solutions" [ref=e818]:
+        - /url: https://www.linkedin.com/in/kyly-hennings-829a94139/
+        - paragraph: Kyly Hennings
+        - paragraph: Prince 2 Practitioner | Project Manager | Change Manager | Founder & CEO SET Bespoke Project Solutions
+      - paragraph: Connected on November 15, 2025
+      - link "Message" [ref=e819] [nth=201]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAACHMQKEBdmJm-fmXyfKcYW3CsMGBr6f_Yjc&recipient=ACoAACHMQKEBdmJm-fmXyfKcYW3CsMGBr6f_Yjc&interop=msgOverlay
+      - button "Show more actions" [ref=e820] [nth=201]
+      - link [ref=e821] [nth=202]:
+        - /url: https://www.linkedin.com/in/muzaffer-y%C3%BCzge%C3%A7-7a0428124/
+        - figure:
+          - img "Muzaffer Y├╝zge├ºÔÇÖs profile picture"
+      - link "Muzaffer Y├╝zge├º Project Director / Director Project & Program Management" [ref=e822]:
+        - /url: https://www.linkedin.com/in/muzaffer-y%C3%BCzge%C3%A7-7a0428124/
+        - paragraph: Muzaffer Y├╝zge├º
+        - paragraph: Project Director / Director Project & Program Management
+      - paragraph: Connected on November 15, 2025
+      - link "Message" [ref=e823] [nth=202]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAB6szGgBP-7L55rdZViSdV453pJvIfGuSi8&recipient=ACoAAB6szGgBP-7L55rdZViSdV453pJvIfGuSi8&interop=msgOverlay
+      - button "Show more actions" [ref=e824] [nth=202]
+      - link [ref=e825] [nth=203]:
+        - /url: https://www.linkedin.com/in/oscardiazl/
+        - figure:
+          - img "Oscar D├¡az LisboaÔÇÖs profile picture"
+      - link "Oscar D├¡az Lisboa Senior Risk & Contract Manager | CAPEX OPEX | EPC | ERM | Project Controls | Mining | LOA & Portfolio | Chile" [ref=e826]:
+        - /url: https://www.linkedin.com/in/oscardiazl/
+        - paragraph: Oscar D├¡az Lisboa
+        - paragraph: Senior Risk & Contract Manager | CAPEX OPEX | EPC | ERM | Project Controls | Mining | LOA & Portfolio | Chile
+      - paragraph: Connected on November 15, 2025
+      - link "Message" [ref=e827] [nth=203]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAqA7kcBKpsp-F7sHnbFv7P-XCCjQIqHe6w&recipient=ACoAAAqA7kcBKpsp-F7sHnbFv7P-XCCjQIqHe6w&interop=msgOverlay
+      - button "Show more actions" [ref=e828] [nth=203]
+      - link [ref=e829] [nth=204]:
+        - /url: https://www.linkedin.com/in/danielaavoliohernandez0211/
+        - figure:
+          - img "Daniela Avolio Hern├índezÔÇÖs profile picture"
+      - link "Daniela Avolio Hern├índez Ingeniera Civil especializada en Hidrolog├¡a y Construcciones Civiles" [ref=e830]:
+        - /url: https://www.linkedin.com/in/danielaavoliohernandez0211/
+        - paragraph: Daniela Avolio Hern├índez
+        - paragraph: Ingeniera Civil especializada en Hidrolog├¡a y Construcciones Civiles
+      - paragraph: Connected on November 15, 2025
+      - link "Message" [ref=e831] [nth=204]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAACOJm3ABU9shdKstMdNtWMXLqBCz-C3gTHU&recipient=ACoAACOJm3ABU9shdKstMdNtWMXLqBCz-C3gTHU&interop=msgOverlay
+      - button "Show more actions" [ref=e832] [nth=204]
+      - link [ref=e833] [nth=205]:
+        - /url: https://www.linkedin.com/in/carlota-moncasi/
+        - figure:
+          - img "Carlota MoncasiÔÇÖs profile picture"
+      - link "Carlota Moncasi Computer Engineer, MSc in IT Management. ML Engineer @ DLR | Embedded Systems" [ref=e834]:
+        - /url: https://www.linkedin.com/in/carlota-moncasi/
+        - paragraph: Carlota Moncasi
+        - paragraph: Computer Engineer, MSc in IT Management. ML Engineer @ DLR | Embedded Systems
+      - paragraph: Connected on November 15, 2025
+      - link "Message" [ref=e835] [nth=205]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAFPOI3YBSTPKCzUdd8wz6yVFh5AQLwLbxXA&recipient=ACoAAFPOI3YBSTPKCzUdd8wz6yVFh5AQLwLbxXA&interop=msgOverlay
+      - button "Show more actions" [ref=e836] [nth=205]
+      - link [ref=e837] [nth=206]:
+        - /url: https://www.linkedin.com/in/saurabh-varier/
+        - figure:
+          - img "Saurabh Varier ChPP PMP┬«ÔÇÖs profile picture"
+      - link "Saurabh Varier ChPP PMP┬« Project Planning & Project Controls; AtkinsRealis (SNC Lavalin); Ex SP E&C" [ref=e838]:
+        - /url: https://www.linkedin.com/in/saurabh-varier/
+        - paragraph: Saurabh Varier ChPP PMP┬«
+        - paragraph: Project Planning & Project Controls; AtkinsRealis (SNC Lavalin); Ex SP E&C
+      - paragraph: Connected on November 15, 2025
+      - link "Message" [ref=e839] [nth=206]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAABR9qRoBEdYNYn8FSuruhosO7aJ6TQ5slzQ&recipient=ACoAABR9qRoBEdYNYn8FSuruhosO7aJ6TQ5slzQ&interop=msgOverlay
+      - button "Show more actions" [ref=e840] [nth=206]
+      - link [ref=e841] [nth=207]:
+        - /url: https://www.linkedin.com/in/ayman-zaki-12117944/
+        - figure:
+          - img "Ayman ZakiÔÇÖs profile picture"
+      - link "Ayman Zaki PMO Project Manager | Hotels & Mixed-Use Megaprojects | Governance ÔÇó Risk ÔÇó Claims PMP┬« RMP┬« PBA┬« PMOCPÔäó GPM-bÔäó P3O┬« LEED┬«Green AssociateÔäó SFCÔäó SSYBÔäó PBP" [ref=e842]:
+        - /url: https://www.linkedin.com/in/ayman-zaki-12117944/
+        - paragraph: Ayman Zaki
+        - paragraph: PMO Project Manager | Hotels & Mixed-Use Megaprojects | Governance ÔÇó Risk ÔÇó Claims PMP┬« RMP┬« PBA┬« PMOCPÔäó GPM-bÔäó P3O┬« LEED┬«Green AssociateÔäó SFCÔäó SSYBÔäó PBP
+      - paragraph: Connected on November 14, 2025
+      - link "Message" [ref=e843] [nth=207]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAlHgGkBB4DAcsHKmWNDCZHc4I6NfNPibBs&recipient=ACoAAAlHgGkBB4DAcsHKmWNDCZHc4I6NfNPibBs&interop=msgOverlay
+      - button "Show more actions" [ref=e844] [nth=207]
+      - link [ref=e845] [nth=208]:
+        - /url: https://www.linkedin.com/in/andrea-pavon-avila/
+        - figure:
+          - img "Andrea Pav├│n AvilaÔÇÖs profile picture"
+      - link "Andrea Pav├│n Avila Project Manager Professional || PMP┬« || PMI PMO-CPÔäó || Gesti├│n Estrat├®gica de Proyectos || Agile Project Manager || Scrum Master || Projects || Portafolios" [ref=e846]:
+        - /url: https://www.linkedin.com/in/andrea-pavon-avila/
+        - paragraph: Andrea Pav├│n Avila
+        - paragraph: Project Manager Professional || PMP┬« || PMI PMO-CPÔäó || Gesti├│n Estrat├®gica de Proyectos || Agile Project Manager || Scrum Master || Projects || Portafolios
+      - paragraph: Connected on November 14, 2025
+      - link "Message" [ref=e847] [nth=208]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAABc7tGEBHjYbpZzznsX62kziPZLWGWYHP70&recipient=ACoAABc7tGEBHjYbpZzznsX62kziPZLWGWYHP70&interop=msgOverlay
+      - button "Show more actions" [ref=e848] [nth=208]
+      - link [ref=e849] [nth=209]:
+        - /url: https://www.linkedin.com/in/danielramirezbrizuela/
+        - figure:
+          - img "Daniel Ramirez Brizuela, PMP, PMI-ACP, PMI-PMOCPÔÇÖs profile picture"
+      - link "Daniel Ramirez Brizuela, PMP, PMI-ACP, PMI-PMOCP PMP┬« | PMI-ACP┬« | PMI-PMOCPÔäó | ProjectÔÇôProgramÔÇôPortfolio Management | GRI Professional | ESG, AI & Digital Transformation | MasterÔÇÖs in Strategy & Sustainability" [ref=e850]:
+        - /url: https://www.linkedin.com/in/danielramirezbrizuela/
+        - paragraph: Daniel Ramirez Brizuela, PMP, PMI-ACP, PMI-PMOCP
+        - paragraph: PMP┬« | PMI-ACP┬« | PMI-PMOCPÔäó | ProjectÔÇôProgramÔÇôPortfolio Management | GRI Professional | ESG, AI & Digital Transformation | MasterÔÇÖs in Strategy & Sustainability
+      - paragraph: Connected on November 14, 2025
+      - link "Message" [ref=e851] [nth=209]:
+        - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAACNMgjEBad0Tpa6zifYvCe4O512yCABSMt8&recipient=ACoAACNMgjEBad0Tpa6zifYvCe4O512yCABSMt8&interop=msgOverlay
+      - button "Show more actions" [ref=e852] [nth=209]
+      - button "Load more" [ref=e853]
+      - link "About" [ref=e854]:
+        - /url: https://about.linkedin.com/
+        - paragraph: About
+      - link "Accessibility" [ref=e855]:
+        - /url: https://www.linkedin.com/accessibility/
+        - paragraph: Accessibility
+      - link "Help Center" [ref=e856]:
+        - /url: https://www.linkedin.com/help/linkedin/
+        - paragraph: Help Center
+      - button "Privacy & Terms" [ref=e857]:
+        - paragraph: Privacy & Terms
+      - link "Ad Choices" [ref=e858]:
+        - /url: https://www.linkedin.com/help/linkedin/answer/62931/
+        - paragraph: Ad Choices
+      - link "Advertising" [ref=e859]:
+        - /url: https://www.linkedin.com/ad/start/?trk=n_nav_ads_rr
+        - paragraph: Advertising
+      - button "Business Services" [ref=e860]:
+        - paragraph: Business Services
+      - link "Get the LinkedIn app" [ref=e861]:
+        - /url: https://www.linkedin.com/mobile/
+        - paragraph: Get the LinkedIn app
+      - link "More" [ref=e862]:
+        - /url: https://www.linkedin.com/mynetwork/invite-connect/connections/
+        - paragraph: More
+      - paragraph: LinkedIn Corporation ┬® 2026
+  - complementary:
+    - img "Jose Barato"
+    - text: Status is online
+    - button "You are on the messaging overlay. Press enter to open the list of conversations." [ref=e863]
+    - button "Open messenger dropdown menu" [ref=e864]:
+      - img "Open messenger dropdown menu"
+    - button "Compose message" [ref=e865]
+    - button "You are on the messaging overlay. Press enter to open the list of conversations." [ref=e866] [nth=1]
+    - link "PMPeople picture PMPeople" [ref=e867]:
+      - /url: https://www.linkedin.com/company/10244643/admin/inbox
+      - img "PMPeople picture"
+      - text: PMPeople
+    - dialog "Messaging":
+      - img "Dmytro Hraf"
+      - text: Status is online
+      - heading "Dmytro Hraf" [ref=e868] [level=2]:
+        - link "Dmytro Hraf" [ref=e869]:
+          - /url: /in/ACoAADOZoBUBNH16b08eq9w0quHgYPggL339Bn0/
+      - text: Active now
+      - button "Open the options list in your conversation with Jose Barato and Dmytro Hraf" [ref=e870]
+      - button "Minimize your conversation with Jose and Dmytro" [ref=e871] [expanded]
+      - button "Close your conversation with Jose Barato and Dmytro Hraf" [ref=e872]
+      - list:
+        - listitem
+        - listitem:
+          - time: Nov 21, 2025
+          - text: Dmytro Hraf sent the following messages at 10:41 AM
+          - link "View DmytroÔÇÖs profile Dmytro Hraf" [ref=e873]:
+            - /url: https://www.linkedin.com/in/ACoAADOZoBUBNH16b08eq9w0quHgYPggL339Bn0
+            - text: View DmytroÔÇÖs profile
+            - img "Dmytro Hraf"
+          - link "Dmytro Hraf" [ref=e874] [nth=1]:
+            - /url: https://www.linkedin.com/in/ACoAADOZoBUBNH16b08eq9w0quHgYPggL339Bn0
+          - img "LinkedIn Verified"
+          - text: (He/Him)
+          - time: ÔÇó 10:41 AM
+          - paragraph: Hi Jose, IÔÇÖve been exploring how companies are applying blockchain to real business problems, data integrity, traceability, and system trust, not token hype. At Hygge Software, we help tech teams test and scale emerging tech like blockchain, AI, and AR, especially when legacy systems or manual processes hold them back. Curious, have you seen any blockchain use cases in your space that actually worked, or is it still mostly ÔÇ£too early to tellÔÇØ?
+        - listitem:
+          - time: Nov 26, 2025
+          - link "View DmytroÔÇÖs profile Dmytro Hraf" [ref=e875] [nth=1]:
+            - /url: https://www.linkedin.com/in/ACoAADOZoBUBNH16b08eq9w0quHgYPggL339Bn0
+            - text: View DmytroÔÇÖs profile
+            - img "Dmytro Hraf"
+          - link "Dmytro Hraf" [ref=e876] [nth=2]:
+            - /url: https://www.linkedin.com/in/ACoAADOZoBUBNH16b08eq9w0quHgYPggL339Bn0
+          - img "LinkedIn Verified"
+          - text: (He/Him)
+          - time: ÔÇó 10:51 AM
+          - paragraph: Hi Jose, More and more teams are experimenting with blockchain in small, pragmatic ways, like verifiable audit logs, selective data transparency, or secure partner communication. Have you looked into anything like that yet, or is blockchain still a bit outside your roadmap for now?
+        - listitem:
+          - time: Dec 2, 2025
+          - link "View DmytroÔÇÖs profile Dmytro Hraf" [ref=e877] [nth=2]:
+            - /url: https://www.linkedin.com/in/ACoAADOZoBUBNH16b08eq9w0quHgYPggL339Bn0
+            - text: View DmytroÔÇÖs profile
+            - img "Dmytro Hraf"
+          - link "Dmytro Hraf" [ref=e878] [nth=3]:
+            - /url: https://www.linkedin.com/in/ACoAADOZoBUBNH16b08eq9w0quHgYPggL339Bn0
+          - img "LinkedIn Verified"
+          - text: (He/Him)
+          - time: ÔÇó 11:34 AM
+          - paragraph: Hi Jose, From what weÔÇÖve seen, blockchain only starts making sense when thereÔÇÖs a trust gap, like unreliable data between systems, manual verification steps, or compliance bottlenecks. Do any of those resonate with what your teamÔÇÖs currently dealing with?
+        - listitem:
+          - time: Dec 10, 2025
+          - link "View DmytroÔÇÖs profile Dmytro Hraf" [ref=e879] [nth=3]:
+            - /url: https://www.linkedin.com/in/ACoAADOZoBUBNH16b08eq9w0quHgYPggL339Bn0
+            - text: View DmytroÔÇÖs profile
+            - img "Dmytro Hraf"
+          - link "Dmytro Hraf" [ref=e880] [nth=4]:
+            - /url: https://www.linkedin.com/in/ACoAADOZoBUBNH16b08eq9w0quHgYPggL339Bn0
+          - img "LinkedIn Verified"
+          - text: (He/Him)
+          - time: ÔÇó 12:20 AM
+          - paragraph: Hi Jose, Just leaving this here in case itÔÇÖs relevant down the line, weÔÇÖve been helping teams validate blockchain pilots before investing months of development. If your team ever wants to test something around traceability, audit trails, or data verification, IÔÇÖd be happy to share what actually works in production. Either way, appreciate the connection and hope to stay in touch!
+          - img "Seen by Dmytro Hraf at 12:20 AM."
+        - listitem
+        - listitem
+      - textbox "Write a messageÔÇª" [ref=e881]:
+        - paragraph
+      - button "Maximize compose field" [ref=e882]
+      - button "Attach an image to your conversation with Dmytro Hraf" [ref=e883]
+      - button "Attach a file to your conversation with Dmytro Hraf" [ref=e884]
+      - button "Open GIF Keyboard" [ref=e885]
+      - button "Open Emoji Keyboard" [ref=e886]
+      - text: Press Enter to Send
+      - button "Open send options" [ref=e887]
+  - complementary "AI-powered assistant to get help with your career, jobs etc"
+  - iframe

@@ -38,10 +38,10 @@ module.exports = {
     debug: process.env.DEBUG === 'true',
   },
   delays: {
-    minBetweenActions: 800,
-    maxBetweenActions: 3000,
-    minBetweenMessages: 30000,
-    maxBetweenMessages: 60000, // Reduced for testing
+    minBetweenActions: 100,
+    maxBetweenActions: 500,
+    minBetweenMessages: 10000,
+    maxBetweenMessages: 20000, // Reduced for testing
     sessionBreakMin: 300000,
     sessionBreakMax: 600000,
     ...(userSettings.delays || {})

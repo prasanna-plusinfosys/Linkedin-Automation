@@ -1,6 +1,6 @@
 const fs = require('fs');
 const logger = require('../utils/logger');
-const { delayBetweenActions, delayTyping } = require('../utils/delays');
+const { randomDelay, delayBetweenActions, delayTyping } = require('../utils/delays');
 
 /**
  * Parse snapshot output from agent-browser to extract contacts
@@ -127,6 +127,200 @@ function findConversationCloseRef(snapshotText) {
 }
 
 /**
+ * Find the message textbox ref in the LinkedIn message modal.
+ */
+function findMessageTextboxRef(snapshotText) {
+  if (!snapshotText || snapshotText.trim().length === 0) {
+    return null;
+  }
+
+  const patterns = [
+    /textbox\s+"Write a message[^"]*"\s+\[ref=(e\d+)\]/i,
+  ];
+
+  for (const pattern of patterns) {
+    const match = snapshotText.match(pattern);
+    if (match) {
+      return match[1];
+    }
+  }
+
+  return null;
+}
+
+/**
+ * Check if the message dialog already has existing messages
+ */
+function hasExistingMessages(snapshotText) {
+  if (!snapshotText || snapshotText.trim().length === 0) {
+    return false;
+  }
+
+  const lines = snapshotText.split('\n');
+  let messageListItemCount = 0;
+  let inDialog = false;
+  let dialogIndent = -1;
+
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i];
+    const trimmedLine = line.trim();
+    const currentIndent = line.indexOf('-');
+
+    // Track if we are inside the chat dialog popup to avoid scanning underlying lists
+    if (currentIndent !== -1) {
+      if (trimmedLine.startsWith('- dialog') || trimmedLine.startsWith('- complementary')) {
+        inDialog = true;
+        dialogIndent = currentIndent;
+      } else if (inDialog && currentIndent <= dialogIndent) {
+        inDialog = false;
+      }
+    }
+
+    if (!inDialog) {
+      continue;
+    }
+
+    // Check if this line is a listitem (could be "- listitem:" or "- listitem")
+    if (trimmedLine.startsWith('- listitem:') || trimmedLine === '- listitem') {
+      const parentIndent = currentIndent;
+      
+      let hasTime = false;
+      let hasMessageParagraph = false;
+      
+      // Search ahead to find if this listitem contains message-like content
+      // We limit to 50 lines to prevent runaway loops
+      for (let j = i + 1; j < Math.min(i + 50, lines.length); j++) {
+        const nextLine = lines[j];
+        if (nextLine === undefined) break;
+        const nextTrimmed = nextLine.trim();
+        const nextIndent = nextLine.indexOf('-');
+
+        // If we hit a line that's on the same or higher level, we stepped out of the listitem
+        if (nextIndent !== -1 && nextIndent <= parentIndent && nextTrimmed !== '') {
+          break;
+        }
+        
+        // Also break if we explicitly see another listitem, even if differently indented
+        if (nextTrimmed.startsWith('- listitem:') || nextTrimmed === '- listitem') {
+            break;
+        }
+
+        if (nextTrimmed.startsWith('- time:')) {
+          hasTime = true;
+        }
+
+        // We consider it a message if there's a paragraph or time flag typically found in messages
+        // Exclude the compose field placeholder
+        if (nextTrimmed.startsWith('- paragraph:') && !nextTrimmed.includes('Write a message')) {
+          hasMessageParagraph = true;
+        }
+        
+        // Also check if text is being used instead of paragraph for a message
+        if (nextTrimmed.startsWith('- text:') && !nextTrimmed.includes('Write a message') && 
+            !nextTrimmed.match(/Status is online|Active now|Seen by|\(He\/Him\)|degree connection/i)) {
+          // If it's pure text but not generic status messages, it might be the message itself
+          hasMessageParagraph = true;
+        }
+      }
+      
+      // If we found a time stamp or a generic non-placeholder message, count it
+      if (hasTime || hasMessageParagraph) {
+        messageListItemCount++;
+      }
+    }
+  }
+
+  // If we find at least 1 message listitem with a paragraph or time, there is message history
+  return messageListItemCount > 0;
+}
+
+/**
+ * Send message when the message dialog is already open
+ */
+async function sendMessageWhenDialogOpen(message, browserTool) {
+  try {
+    logger.info(`📤 Sending message in open dialog...`);
+    
+    // Step 1: Take snapshot of the popup to find the textbox
+    logger.info(`  📸 Taking snapshot of message popup to find textbox...`);
+    const popupSnapshot = await browserTool.execute({ command: 'snapshot -i' });
+    
+    const textboxRef = findMessageTextboxRef(popupSnapshot);
+    
+    if (textboxRef) {
+      logger.info(`  1️⃣ Clicking textbox (@${textboxRef})`);
+      await browserTool.execute({ command: `click @${textboxRef}` });
+      await randomDelay(1500, 3000);
+    } else {
+      logger.warn('  ⚠️ Could not find message textbox, proceeding without clicking it');
+    }
+    
+    try {
+      logger.info(`  📸 Taking screenshot of message popup...`);
+      require('child_process').execSync('npx agent-browser --cdp 9222 screenshot out.png', { stdio: 'ignore' });
+    } catch (e) {
+      logger.debug('Failed to take screenshot', e.message);
+    }
+
+    // Step 2: Use human-like keyboard typing
+    logger.info(`  2️⃣ Typing message with human-like rhythm...`);
+    await randomDelay(1500, 3000); // Additional delay before typing
+    await executeHumanTyping(message, browserTool);
+    await randomDelay(1500, 3000);
+    
+    // Step 3: Press Enter to send
+    logger.info(`  3️⃣ Sending message (Pressing Enter)...`);
+    await browserTool.execute({ command: `press Enter` });
+    
+    // Wait for message to be sent and UI to update
+    await randomDelay(1500, 3000);
+    
+    // Step 4: Take FRESH snapshot of the popup to find the close button
+    logger.info(`  4️⃣ Finding cross button to close popup (taking fresh snapshot)...`);
+    const closeSnapshot = await browserTool.execute({ command: 'snapshot -i' });
+
+    const closeRef = findConversationCloseRef(closeSnapshot);
+
+    if (closeRef) {
+      logger.info(`  5️⃣ Clicking close button (@${closeRef})`);
+      await browserTool.execute({ command: `click @${closeRef}` });
+    } else {
+      logger.warn('  ⚠️ Could not find "Close your conversation with ..." button, attempting to press Escape multiple times');
+      await browserTool.execute({ command: 'press Escape' });
+      await randomDelay(1500, 3000);
+      await browserTool.execute({ command: 'press Escape' });
+    }
+    
+    await randomDelay(1500, 3000);
+
+    // Step 5: Take another snapshot after closing so the next profile uses fresh refs
+    logger.info(`  🔄 Taking post-close snapshot before continuing to the next profile...`);
+    const postCloseSnapshot = await browserTool.execute({ command: 'snapshot -i' });
+    const remainingCloseRef = findConversationCloseRef(postCloseSnapshot);
+
+    if (remainingCloseRef) {
+      logger.warn(`  ⚠️ Conversation modal still appears open after close attempt (@${remainingCloseRef}), retrying once with the fresh ref...`);
+      await browserTool.execute({ command: `click @${remainingCloseRef}` });
+      await randomDelay(1500, 3000);
+      await browserTool.execute({ command: 'snapshot -i' });
+    }
+
+    try {
+      logger.info(`  📸 Taking final screenshot...`);
+      require('child_process').execSync('npx agent-browser --cdp 9222 screenshot out.png', { stdio: 'ignore' });
+    } catch (e) {
+      logger.debug('Failed to take screenshot', e.message);
+    }
+    
+    logger.info(`✅ Message sent successfully`);
+    return `msg_${Date.now()}`;
+  } catch (error) {
+    logger.error(`Failed to send message`, { error: error.message });
+    return null;
+  }
+}
+
+/**
  * Display contacts for user confirmation
  */
 function displayContacts(contacts) {
@@ -165,10 +359,11 @@ function getUserConfirmation() {
 /**
  * Simulation of human typing using multiple keyboard commands
  * Includes word-by-word typing, typos, and corrections
+ * Handles newlines by pressing Shift+Enter
  */
 async function executeHumanTyping(message, browserTool) {
   const { randomDelay } = require('../utils/delays');
-  const words = message.split(' ');
+  const lines = message.split('\n');
 
   const splitWordIntoChunks = (word) => {
     const chunks = [];
@@ -183,7 +378,7 @@ async function executeHumanTyping(message, browserTool) {
       } else if (remaining <= 4) {
         chunkSize = Math.min(2, remaining - 1);
       } else {
-        chunkSize = Math.floor(Math.random() * 2) + 2; // 2-3 chars
+        chunkSize = Math.floor(Math.random() * 2) + 2;
       }
 
       chunks.push(word.slice(index, index + chunkSize));
@@ -192,46 +387,61 @@ async function executeHumanTyping(message, browserTool) {
 
     return chunks;
   };
-  
-  for (let i = 0; i < words.length; i++) {
-    const word = words[i];
-    
-    // Randomly introduce a typo (2% chance)
-    const shouldMakeTypo = Math.random() < 0.01 && word.length > 3;
-    
-    if (shouldMakeTypo) {
-      // Create a typo by replacing the last character
-      const typoWord = word.substring(0, word.length - 1) + String.fromCharCode(97 + Math.floor(Math.random() * 26));
-      await browserTool.execute({ command: `keyboard type "${typoWord}"` });
-      await randomDelay(120, 260); // Brief "confusion" pause
-      
-      // Fix: Backspace and type correct char
-      await browserTool.execute({ command: `press Backspace` });
-      await randomDelay(60, 140);
-      await browserTool.execute({ command: `keyboard type "${word.slice(-1)}"` });
-    } else {
-      const chunks = splitWordIntoChunks(word);
 
-      for (let j = 0; j < chunks.length; j++) {
-        await browserTool.execute({ command: `keyboard type "${chunks[j]}"` });
+  const typeLine = async (line) => {
+    const words = line.split(' ');
 
-        if (j < chunks.length - 1) {
-          await randomDelay(1,9);
+    for (let i = 0; i < words.length; i++) {
+      const word = words[i];
+
+      // Randomly introduce a typo (2% chance)
+      const shouldMakeTypo = Math.random() < 0.01 && word.length > 3;
+
+      if (shouldMakeTypo) {
+        // Create a typo by replacing the last character
+        const typoWord = word.substring(0, word.length - 1) + String.fromCharCode(97 + Math.floor(Math.random() * 26));
+        await browserTool.execute({ command: `keyboard type "${typoWord}"` });
+        await randomDelay(0,0); // Brief "confusion" pause
+
+        // Fix: Backspace and type correct char
+        await browserTool.execute({ command: `press Backspace` });
+        await randomDelay(0, 0);
+        await browserTool.execute({ command: `keyboard type "${word.slice(-1)}"` });
+      } else {
+        const chunks = splitWordIntoChunks(word);
+
+        for (let j = 0; j < chunks.length; j++) {
+          await browserTool.execute({ command: `keyboard type "${chunks[j]}"` });
+
+          if (j < chunks.length - 1) {
+            await randomDelay(0,0);
+          }
         }
       }
-    }
 
-    // Add space after word
-    if (i < words.length - 1) {
-      await browserTool.execute({ command: `keyboard type " "` });
-    }
+      // Add space after word
+      if (i < words.length - 1) {
+        await browserTool.execute({ command: `keyboard type " "` });
+      }
 
-    // Natural pauses closer to normal chat typing speed.
-    const isEndofSentence = /[.!?]$/.test(word);
-    const isMidSentencePause = /[,;:]$/.test(word);
-    const pauseMin = isEndofSentence ? 5 : isMidSentencePause ? 5 : 15;
-    const pauseMax = isEndofSentence ? 15 : isMidSentencePause ? 5 : 10;
-    await randomDelay(pauseMin, pauseMax);
+      // Natural pauses closer to normal chat typing speed.
+      const isEndofSentence = /[.!?]$/.test(word);
+      const isMidSentencePause = /[,;:]$/.test(word);
+      const pauseMin = 0;
+      const pauseMax = 0;
+      await randomDelay(pauseMin, pauseMax);
+    }
+  };
+
+  for (let lineIndex = 0; lineIndex < lines.length; lineIndex++) {
+    const line = lines[lineIndex];
+    await typeLine(line);
+
+    // Press Shift+Enter for newline, except after the last line
+    if (lineIndex < lines.length - 1) {
+      await browserTool.execute({ command: `press Shift+Enter` });
+      await randomDelay(0,0); // Pause after newline
+    }
   }
 }
 
@@ -246,7 +456,21 @@ async function executeMessageSend(contact, message, browserTool) {
     // Step 1: Click message button
     logger.info(`  1️⃣ Clicking message button (@${contact.messageButtonRef})`);
     await browserTool.execute({ command: `click @${contact.messageButtonRef}` });
-    await delayBetweenActions();
+    await randomDelay(1500, 3000);
+    
+    // Step 1.5: Take snapshot of the popup to find the textbox
+    logger.info(`  📸 Taking snapshot of message popup to find textbox...`);
+    const popupSnapshot = await browserTool.execute({ command: 'snapshot -i' });
+    
+    const textboxRef = findMessageTextboxRef(popupSnapshot);
+    
+    if (textboxRef) {
+      logger.info(`  1️⃣5️⃣ Clicking textbox (@${textboxRef})`);
+      await browserTool.execute({ command: `click @${textboxRef}` });
+      await randomDelay(1500, 3000);
+    } else {
+      logger.warn('  ⚠️ Could not find message textbox, proceeding without clicking it');
+    }
     
     try {
       logger.info(`  📸 Taking screenshot of message popup...`);
@@ -257,21 +481,22 @@ async function executeMessageSend(contact, message, browserTool) {
 
     // Step 2: Use human-like keyboard typing
     logger.info(`  2️⃣ Typing message with human-like rhythm...`);
+    await randomDelay(1500, 3000); // Additional delay before typing
     await executeHumanTyping(message, browserTool);
-    await delayBetweenActions();
+    await randomDelay(1500, 3000);
     
     // Step 3: Press Control+Enter to send
     logger.info(`  3️⃣ Sending message (Pressing Control+Enter)...`);
-    await browserTool.execute({ command: `press Control+Enter` });
+    await browserTool.execute({ command: `press Enter` });
     
     // Wait for message to be sent and UI to update
-    await new Promise(resolve => setTimeout(resolve, 2000));
+    await randomDelay(1500, 3000);
     
     // Step 4: Take FRESH snapshot of the popup to find the close button
     logger.info(`  4️⃣ Finding cross button to close popup (taking fresh snapshot)...`);
-    const popupSnapshot = await browserTool.execute({ command: 'snapshot -i' });
+    const closeSnapshot = await browserTool.execute({ command: 'snapshot -i' });
 
-    const closeRef = findConversationCloseRef(popupSnapshot);
+    const closeRef = findConversationCloseRef(closeSnapshot);
 
     if (closeRef) {
       logger.info(`  5️⃣ Clicking close button (@${closeRef})`);
@@ -279,11 +504,11 @@ async function executeMessageSend(contact, message, browserTool) {
     } else {
       logger.warn('  ⚠️ Could not find "Close your conversation with ..." button, attempting to press Escape multiple times');
       await browserTool.execute({ command: 'press Escape' });
-      await delayBetweenActions();
+      await randomDelay(1500, 3000);
       await browserTool.execute({ command: 'press Escape' });
     }
     
-    await delayBetweenActions();
+    await randomDelay(1500, 3000);
 
     // Step 6: Take another snapshot after closing so the next profile uses fresh refs
     logger.info(`  🔄 Taking post-close snapshot before continuing to the next profile...`);
@@ -293,7 +518,7 @@ async function executeMessageSend(contact, message, browserTool) {
     if (remainingCloseRef) {
       logger.warn(`  ⚠️ Conversation modal still appears open after close attempt (@${remainingCloseRef}), retrying once with the fresh ref...`);
       await browserTool.execute({ command: `click @${remainingCloseRef}` });
-      await delayBetweenActions();
+      await randomDelay(1500, 3000);
       await browserTool.execute({ command: 'snapshot -i' });
     }
 
@@ -341,4 +566,7 @@ module.exports = {
   loadSnapshotFromFile,
   snapshotToJson,
   findConversationCloseRef,
+  findMessageTextboxRef,
+  hasExistingMessages,
+  sendMessageWhenDialogOpen,
 };
