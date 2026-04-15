@@ -24,11 +24,11 @@ async function contactAlreadyMessaged(linkedinProfileUrl, fullName = '') {
 /**
  * Save or update contact
  */
-async function saveContact(contactData) {
+async function saveContact(contactData, userId = null) {
   try {
     const result = await db.query(
-      `INSERT INTO contacts (linkedin_profile_url, linkedin_id, full_name, headline, company, location, notes)
-       VALUES ($1, $2, $3, $4, $5, $6, $7)
+      `INSERT INTO contacts (linkedin_profile_url, linkedin_id, full_name, headline, company, location, notes, user_id)
+       VALUES ($1, $2, $3, $4, $5, $6, $7, $8)
        ON CONFLICT (linkedin_profile_url) DO UPDATE SET
          updated_at = NOW(),
          headline = EXCLUDED.headline,
@@ -43,6 +43,7 @@ async function saveContact(contactData) {
         contactData.company || null,
         contactData.location || null,
         contactData.notes || null,
+        userId,
       ]
     );
     return result.rows[0].id;
@@ -78,13 +79,13 @@ async function getEligibleContacts(limit = 10) {
 /**
  * Save sent message
  */
-async function saveMessage(contactId, messageContent, campaignId = null) {
+async function saveMessage(contactId, messageContent, campaignId = null, userId = null) {
   try {
     const result = await db.query(
-      `INSERT INTO messages (contact_id, message_content, campaign_id, delivery_status)
-       VALUES ($1, $2, $3, 'sent')
+      `INSERT INTO messages (contact_id, message_content, campaign_id, user_id, delivery_status)
+       VALUES ($1, $2, $3, $4, 'sent')
        RETURNING id`,
-      [contactId, messageContent, campaignId]
+      [contactId, messageContent, campaignId, userId]
     );
     return result.rows[0].id;
   } catch (error) {

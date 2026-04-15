@@ -13,6 +13,7 @@ CREATE TABLE IF NOT EXISTS contacts (
     company TEXT,
     location TEXT,
     notes TEXT,
+    user_id TEXT,
     is_active BOOLEAN DEFAULT TRUE,
     created_at TIMESTAMP DEFAULT NOW(),
     updated_at TIMESTAMP DEFAULT NOW()
@@ -32,6 +33,7 @@ CREATE TABLE IF NOT EXISTS messages (
     response_received BOOLEAN DEFAULT FALSE,
     response_at TIMESTAMP,
     campaign_id INTEGER,
+    user_id TEXT,
     metadata JSONB,
     created_at TIMESTAMP DEFAULT NOW()
 );

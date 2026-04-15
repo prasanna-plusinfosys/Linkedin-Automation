@@ -15,10 +15,24 @@ const {
 const { generatePersonalizedMessage, runMessageAgent } = require('./agents/orchestrator');
 const { delayBetweenMessages } = require('./utils/delays');
 
+const readline = require('readline');
+
+function askQuestion(query) {
+  const rl = readline.createInterface({
+    input: process.stdin,
+    output: process.stdout,
+  });
+
+  return new Promise(resolve => rl.question(query, ans => {
+    rl.close();
+    resolve(ans);
+  }));
+}
+
 /**
  * Main entry point for real LinkedIn automation
  */
-async function main() {
+async function main(userId, filterRoles) {
   const startTime = Date.now();
   const sessionId = uuidv4();
   
@@ -129,7 +143,7 @@ async function main() {
 
       try {
         // Run automated message agent
-        const messageId = await runMessageAgent(contact);
+        const messageId = await runMessageAgent(contact, userId, filterRoles);
         
         if (messageId) {
           sentCount++;
@@ -184,16 +198,35 @@ async function run() {
   try {
     logger.info('🔧 Checking database setup...');
     
+    let userId = null;
+    
     try {
       await db.query('SELECT 1 FROM contacts LIMIT 1');
       logger.info('✓ Database already initialized');
+      
+      // Check if user_id column exists
+      try {
+        await db.query('SELECT user_id FROM contacts LIMIT 1');
+      } catch (err) {
+        logger.info('📦 Adding user_id column to existing tables...');
+        userId = await askQuestion('\nPlease enter your User ID: ');
+        await db.query('ALTER TABLE contacts ADD COLUMN user_id TEXT');
+        await db.query('ALTER TABLE messages ADD COLUMN user_id TEXT');
+        logger.info('✓ Added user_id column successfully');
+      }
     } catch (error) {
       logger.info('📦 Initializing database schema...');
       await setupDatabase();
+      userId = await askQuestion('\nPlease enter your User ID for this new database: ');
       logger.info('✓ Database initialized');
     }
+
+    const filterAnswer = await askQuestion('\nSend to specific managerial roles? (Press Enter for YES, or type "all" to send to everyone): ');
     
-    await main();
+    // If they typed 'all', filterRoles is false. Otherwise (empty enter, 'yes', etc), it is true.
+    const filterRoles = filterAnswer.trim().toLowerCase() !== 'all';
+    
+    await main(userId, filterRoles);
   } catch (error) {
     logger.error('Setup failed', { error: error.message });
     process.exit(1);

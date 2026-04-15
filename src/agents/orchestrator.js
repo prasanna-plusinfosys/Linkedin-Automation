@@ -4,7 +4,7 @@ const { browserTool } = require('../browser/browserTool');
 const { delayBetweenMessages, sessionBreak, randomDelay } = require('../utils/delays');
 const dbQueries = require('../database/queries');
 const config = require('../config');
-const { hasExistingMessages, findConversationCloseRef, sendMessageWhenDialogOpen } = require('./contactParser');
+const { hasExistingMessages, findConversationCloseRef, findMessageTextboxRef, sendMessageWhenDialogOpen } = require('./contactParser');
 
 /**
  * Main Orchestrator Agent - coordinates the entire automation workflow
@@ -111,14 +111,63 @@ async function runOrchestratorAgent(sessionId, contactList = []) {
 }
 
 /**
+ * Classify if contact is targeted role
+ */
+async function classifyRole(contact) {
+  try {
+    logger.info(`🤖 Classifying role for ${contact.name}...`);
+    const prompt = `Based on the following LinkedIn profile information, determine if this person holds an executive or managerial role such as Project Manager, PMO, Head, CxO, MD, Chairman, Founder, CIO, CFO, COO, Vice President, or Director.
+    Reply strictly with "YES" if they do, or "NO" if they do not. No other text or explanations.
+    Name: ${contact.name}
+    Headline: ${contact.headline || 'Not provided'}
+    Company: ${contact.company || 'Not provided'}`;
+
+    const response = await fetch(`${config.ollama.baseURL}/api/generate`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        model: config.ollama.model,
+        prompt,
+        stream: false,
+        temperature: 0.1,
+      }),
+    });
+    
+    if (!response.ok) throw new Error(`Ollama API error: ${response.statusText}`);
+    
+    const data = await response.json();
+    const answer = data.response.trim().toUpperCase();
+    return answer.includes('YES');
+  } catch (err) {
+    logger.warn('Role classification failed, defaulting to YES', { error: err.message });
+    return true; // default true if LLM fails
+  }
+}
+
+/**
  * Message Agent - generates and sends personalized messages
  */
-async function runMessageAgent(contact) {
+async function runMessageAgent(contact, userId, filterRoles) {
   try {
     logger.info(`📨 Processing message for ${contact.name}...`);
     
+    if (filterRoles) {
+      const isTarget = await classifyRole(contact);
+      if (!isTarget) {
+        logger.info(`  ⏭️ Skipping ${contact.name} - Role Mismatch`);
+        contact.linkedinProfileUrl = `https://www.linkedin.com/in/${contact.name.toLowerCase().replace(/\s+/g, '-')}/`;
+        contact.fullName = contact.name;
+        const contactId = await dbQueries.saveContact(contact, userId);
+        await dbQueries.saveMessage(contactId, 'Skipped - Role Mismatch', null, userId);
+        return null;
+      }
+    }
+    
     // Add an explicit delay before interacting with this contact's row
     await randomDelay(3000, 5000);
+    
+    let modalOpened = false;
+    let snapshot = '';
     
     // Step 1: Click message button to open dialog
     logger.info(`  1️⃣ Clicking message button (@${contact.messageButtonRef})`);
@@ -126,30 +175,58 @@ async function runMessageAgent(contact) {
     await randomDelay(3000, 5000);
     
     // Step 2: Take snapshot of the dialog
-    logger.info(`  📸 Taking snapshot of message dialog...`);
-    const snapshot = await browserTool.execute({ command: 'snapshot' });
+    logger.info(`  📸 Taking snapshot to verify if dialog opened...`);
+    snapshot = await browserTool.execute({ command: 'snapshot' });
+    
+    const isTextboxFound = findMessageTextboxRef(snapshot);
+    const isCloseFound = findConversationCloseRef(snapshot); 
+    
+    const snapLower = snapshot.toLowerCase();
+    if (isTextboxFound || isCloseFound || snapLower.includes('- dialog') || snapLower.includes('close your conversation') || snapLower.includes('write a message') || snapLower.includes('press enter to send')) {
+      modalOpened = true;
+    } else {
+      logger.warn(`  ⚠️ Dialog verification failed to confidentially confirm modal presence.`);
+    }
+    
+    if (!modalOpened) {
+      logger.warn(`  ⏭️ Skipping ${contact.name} - Failed to accurately detect if message dialog opened. Not saving to DB.`);
+      return null;
+    }
     
     // Step 3: Check if there are existing messages
     if (hasExistingMessages(snapshot)) {
       logger.info(`  ⏭️ Skipping ${contact.name} - chat already has messages`);
       
-      // Close the dialog
-      await randomDelay(1000, 2000);
-      const closeRef = findConversationCloseRef(snapshot);
-      if (closeRef) {
-        logger.info(`  4️⃣ Closing dialog (@${closeRef})`);
-        await browserTool.execute({ command: `click @${closeRef}` });
-      } else {
-        logger.info(`  4️⃣ Closing dialog (pressing Escape)`);
-        await browserTool.execute({ command: 'press Escape' });
+      // Close the dialog with retries
+      let closed = false;
+      for (let cTry = 1; cTry <= 3; cTry++) {
+         const closeRef = findConversationCloseRef(snapshot);
+         if (closeRef) {
+           logger.info(`  4️⃣ Closing dialog (@${closeRef}) - Attempt ${cTry}`);
+           await browserTool.execute({ command: `click @${closeRef}` });
+         } else {
+           logger.info(`  4️⃣ Closing dialog (pressing Escape) - Attempt ${cTry}`);
+           await browserTool.execute({ command: 'press Escape' });
+         }
+         await randomDelay(2000, 3000);
+         
+         // Verify it's closed
+         snapshot = await browserTool.execute({ command: 'snapshot' });
+         if (!findConversationCloseRef(snapshot)) {
+            closed = true;
+            break;
+         }
       }
-      await randomDelay(2000, 4000);
+      
+      if (!closed) {
+        logger.warn('  ⚠️ Dialog still open after 3 close attempts, continuing anyway...');
+      }
       
       // Save to database to mark as already messaged
       contact.linkedinProfileUrl = `https://www.linkedin.com/in/${contact.name.toLowerCase().replace(/\s+/g, '-')}/`;
       contact.fullName = contact.name;
-      const contactId = await dbQueries.saveContact(contact);
-      await dbQueries.saveMessage(contactId, 'Skipped - existing conversation');
+      const contactId = await dbQueries.saveContact(contact, userId);
+      await dbQueries.saveMessage(contactId, 'Skipped - existing conversation', null, userId);
       logger.info(`  💾 Recorded skip for ${contact.name}`);
       
       return null;
@@ -166,8 +243,8 @@ async function runMessageAgent(contact) {
       // Step 5: Save to database
       contact.linkedinProfileUrl = `https://www.linkedin.com/in/${contact.name.toLowerCase().replace(/\s+/g, '-')}/`;
       contact.fullName = contact.name;
-      const contactId = await dbQueries.saveContact(contact);
-      await dbQueries.saveMessage(contactId, message);
+      const contactId = await dbQueries.saveContact(contact, userId);
+      await dbQueries.saveMessage(contactId, message, null, userId);
       logger.info(`  ✅ Message sent to ${contact.name}`);
       return messageId;
     }

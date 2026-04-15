@@ -20,6 +20,7 @@ const browserTool = tool({
       const output = execSync(fullCommand, { 
         encoding: 'utf-8',
         timeout: 30000,
+        maxBuffer: 100 * 1024 * 1024, // 100 MB buffer
       });
       
       if (output) {

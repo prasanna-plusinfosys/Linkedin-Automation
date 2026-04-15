@@ -275,34 +275,33 @@ async function sendMessageWhenDialogOpen(message, browserTool) {
     // Wait for message to be sent and UI to update
     await randomDelay(1500, 3000);
     
-    // Step 4: Take FRESH snapshot of the popup to find the close button
+    // Step 4: Take FRESH snapshot of the popup to find the close button and use retries
     logger.info(`  4️⃣ Finding cross button to close popup (taking fresh snapshot)...`);
-    const closeSnapshot = await browserTool.execute({ command: 'snapshot -i' });
-
-    const closeRef = findConversationCloseRef(closeSnapshot);
-
-    if (closeRef) {
-      logger.info(`  5️⃣ Clicking close button (@${closeRef})`);
-      await browserTool.execute({ command: `click @${closeRef}` });
-    } else {
-      logger.warn('  ⚠️ Could not find "Close your conversation with ..." button, attempting to press Escape multiple times');
-      await browserTool.execute({ command: 'press Escape' });
+    
+    let closed = false;
+    for (let cTry = 1; cTry <= 3; cTry++) {
+      const closeSnapshot = await browserTool.execute({ command: 'snapshot -i' });
+      const closeRef = findConversationCloseRef(closeSnapshot);
+  
+      if (closeRef) {
+        logger.info(`  5️⃣ Clicking close button (@${closeRef}) - Attempt ${cTry}`);
+        await browserTool.execute({ command: `click @${closeRef}` });
+      } else {
+        logger.warn(`  ⚠️ Could not find close button, pressing Escape - Attempt ${cTry}`);
+        await browserTool.execute({ command: 'press Escape' });
+      }
+      
       await randomDelay(1500, 3000);
-      await browserTool.execute({ command: 'press Escape' });
+      
+      const verifySnapshot = await browserTool.execute({ command: 'snapshot -i' });
+      if (!findConversationCloseRef(verifySnapshot) && !findMessageTextboxRef(verifySnapshot)) {
+        closed = true;
+        break;
+      }
     }
     
-    await randomDelay(1500, 3000);
-
-    // Step 5: Take another snapshot after closing so the next profile uses fresh refs
-    logger.info(`  🔄 Taking post-close snapshot before continuing to the next profile...`);
-    const postCloseSnapshot = await browserTool.execute({ command: 'snapshot -i' });
-    const remainingCloseRef = findConversationCloseRef(postCloseSnapshot);
-
-    if (remainingCloseRef) {
-      logger.warn(`  ⚠️ Conversation modal still appears open after close attempt (@${remainingCloseRef}), retrying once with the fresh ref...`);
-      await browserTool.execute({ command: `click @${remainingCloseRef}` });
-      await randomDelay(1500, 3000);
-      await browserTool.execute({ command: 'snapshot -i' });
+    if (!closed) {
+      logger.warn('  ⚠️ Dialog might still be open after 3 close attempts!');
     }
 
     try {
@@ -492,34 +491,32 @@ async function executeMessageSend(contact, message, browserTool) {
     // Wait for message to be sent and UI to update
     await randomDelay(1500, 3000);
     
-    // Step 4: Take FRESH snapshot of the popup to find the close button
+    // Step 4: Finding cross button to close popup (with retries)
     logger.info(`  4️⃣ Finding cross button to close popup (taking fresh snapshot)...`);
-    const closeSnapshot = await browserTool.execute({ command: 'snapshot -i' });
-
-    const closeRef = findConversationCloseRef(closeSnapshot);
-
-    if (closeRef) {
-      logger.info(`  5️⃣ Clicking close button (@${closeRef})`);
-      await browserTool.execute({ command: `click @${closeRef}` });
-    } else {
-      logger.warn('  ⚠️ Could not find "Close your conversation with ..." button, attempting to press Escape multiple times');
-      await browserTool.execute({ command: 'press Escape' });
+    let closed = false;
+    for (let cTry = 1; cTry <= 3; cTry++) {
+      const closeSnapshot = await browserTool.execute({ command: 'snapshot -i' });
+      const closeRef = findConversationCloseRef(closeSnapshot);
+  
+      if (closeRef) {
+        logger.info(`  5️⃣ Clicking close button (@${closeRef}) - Attempt ${cTry}`);
+        await browserTool.execute({ command: `click @${closeRef}` });
+      } else {
+        logger.warn(`  ⚠️ Could not find close button, pressing Escape - Attempt ${cTry}`);
+        await browserTool.execute({ command: 'press Escape' });
+      }
+      
       await randomDelay(1500, 3000);
-      await browserTool.execute({ command: 'press Escape' });
+      
+      const verifySnapshot = await browserTool.execute({ command: 'snapshot -i' });
+      if (!findConversationCloseRef(verifySnapshot) && !findMessageTextboxRef(verifySnapshot)) {
+        closed = true;
+        break;
+      }
     }
     
-    await randomDelay(1500, 3000);
-
-    // Step 6: Take another snapshot after closing so the next profile uses fresh refs
-    logger.info(`  🔄 Taking post-close snapshot before continuing to the next profile...`);
-    const postCloseSnapshot = await browserTool.execute({ command: 'snapshot -i' });
-    const remainingCloseRef = findConversationCloseRef(postCloseSnapshot);
-
-    if (remainingCloseRef) {
-      logger.warn(`  ⚠️ Conversation modal still appears open after close attempt (@${remainingCloseRef}), retrying once with the fresh ref...`);
-      await browserTool.execute({ command: `click @${remainingCloseRef}` });
-      await randomDelay(1500, 3000);
-      await browserTool.execute({ command: 'snapshot -i' });
+    if (!closed) {
+      logger.warn('  ⚠️ Dialog might still be open after 3 close attempts!');
     }
 
     try {
