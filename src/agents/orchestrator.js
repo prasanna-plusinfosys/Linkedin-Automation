@@ -62,10 +62,10 @@ async function runOrchestratorAgent(sessionId, contactList = []) {
       }
       
       // Check if already messaged
-      const alreadyMessaged = await dbQueries.contactAlreadyMessaged(contact.linkedinProfileUrl);
+      const alreadyMessaged = await dbQueries.contactAlreadyMessaged(contact.linkedinProfileUrl, contact.fullName || contact.name);
       
       if (alreadyMessaged) {
-        logger.info(`⏭️  Skipping ${contact.fullName} - already messaged`);
+        logger.info(`⏭️  Skipping ${contact.fullName} - already in database`);
         processedCount++;
         continue;
       }
@@ -203,7 +203,7 @@ async function generatePersonalizedMessage(contact) {
     Personalised short message here.
     
     ALWAYS end your message with exactly this text (you may modify the version of it, but keep the core content and the link):
-    "PMPeople AI-enabled EPPM platform aligning with all 40 PMI processes. As a PMP, you may find it valuable. I'd be glad to learn about your PM interests. 
+    "PMPeople AI-enabled EPPM platform aligning with all 40 PMI processes. You may find it valuable. I'd be glad to learn about your PM interests. 
     
     Regards,
     Jose
@@ -241,7 +241,7 @@ async function generatePersonalizedMessage(contact) {
     logger.error('Failed to generate message', { error: error.message });
     // Robust Fallback message
     const fallbackName = (contact.name || contact.fullName || 'there').split(' ')[0];
-    return `Hi ${fallbackName}, I'd like to connect with you on LinkedIn. Looking forward to networking!\n\nPMPeople AI-enabled EPPM platform aligning with all 40 PMI processes. As a PMP, you may find it valuable.\n\nRegards,\nJose\nhttps://www.pmpeople.ai`;
+    return `Hi ${fallbackName}, I'd like to connect with you on LinkedIn. Looking forward to networking!\n\nPMPeople AI-enabled EPPM platform aligning with all 40 PMI processes.You may find it valuable.\n\nRegards,\nJose\nhttps://www.pmpeople.ai`;
   }
 }
 

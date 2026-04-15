@@ -93,10 +93,10 @@ async function main() {
       
       // Check if already messaged
       const linkedinUrl = `https://www.linkedin.com/in/${contact.name.toLowerCase().replace(/\s+/g, '-')}/`;
-      const alreadyMessaged = await dbQueries.contactAlreadyMessaged(linkedinUrl);
+      const alreadyMessaged = await dbQueries.contactAlreadyMessaged(linkedinUrl, contact.name);
       
       if (alreadyMessaged) {
-        logger.info(`⏭️  Skipping ${contact.name} - already messaged in last 30 days`);
+        logger.info(`⏭️  Skipping ${contact.name} - already in database`);
         processedCount++;
         continue;
       }

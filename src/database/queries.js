@@ -4,16 +4,15 @@ const logger = require('../utils/logger');
 /**
  * Check if contact already received a message (deduplication)
  */
-async function contactAlreadyMessaged(linkedinProfileUrl, daysBack = 30) {
+async function contactAlreadyMessaged(linkedinProfileUrl, fullName = '') {
   try {
     const result = await db.query(
       `SELECT EXISTS(
-        SELECT 1 FROM messages m
-        JOIN contacts c ON m.contact_id = c.id
+        SELECT 1 FROM contacts c
         WHERE c.linkedin_profile_url = $1
-        AND m.sent_at > NOW() - INTERVAL '${daysBack} days'
+        OR ($2 != '' AND c.full_name ILIKE $2 || '%')
       ) AS already_messaged`,
-      [linkedinProfileUrl]
+      [linkedinProfileUrl, fullName]
     );
     return result.rows[0].already_messaged;
   } catch (error) {
@@ -60,7 +59,7 @@ async function getEligibleContacts(limit = 10) {
   try {
     const result = await db.query(
       `SELECT c.* FROM contacts c
-       LEFT JOIN messages m ON c.id = m.contact_id AND m.sent_at > NOW() - INTERVAL '30 days'
+       LEFT JOIN messages m ON c.id = m.contact_id
        LEFT JOIN blocklist b ON c.id = b.contact_id
        WHERE b.id IS NULL
        AND m.id IS NULL

@@ -15,8 +15,8 @@ function parseSnapshot(snapshotText) {
   
   const contactMap = {};
 
-  // Pattern A: Traditional "Send a message to [Name]" button
-  const buttonPattern = /button\s+"Send a message to ([^"]+)"\s+\[ref=(e\d+)\]/gm;
+  // Pattern A: Traditional "Send a message to [Name]" button or link
+  const buttonPattern = /(?:button|link)\s+"Send a message to ([^"]+)"\s+\[ref=(e\d+)\]/gm;
   let match;
   while ((match = buttonPattern.exec(snapshotText)) !== null) {
     const name = match[1].trim();
