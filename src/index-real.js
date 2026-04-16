@@ -198,7 +198,7 @@ async function run() {
   try {
     logger.info('🔧 Checking database setup...');
     
-    let userId = null;
+    const userId = config.user.userId;
     
     try {
       await db.query('SELECT 1 FROM contacts LIMIT 1');
@@ -209,7 +209,6 @@ async function run() {
         await db.query('SELECT user_id FROM contacts LIMIT 1');
       } catch (err) {
         logger.info('📦 Adding user_id column to existing tables...');
-        userId = await askQuestion('\nPlease enter your User ID: ');
         await db.query('ALTER TABLE contacts ADD COLUMN user_id TEXT');
         await db.query('ALTER TABLE messages ADD COLUMN user_id TEXT');
         logger.info('✓ Added user_id column successfully');
@@ -217,8 +216,15 @@ async function run() {
     } catch (error) {
       logger.info('📦 Initializing database schema...');
       await setupDatabase();
-      userId = await askQuestion('\nPlease enter your User ID for this new database: ');
       logger.info('✓ Database initialized');
+    }
+    
+    // Backfill any null user_ids dynamically with the env variables
+    try {
+      await db.query('UPDATE contacts SET user_id = $1 WHERE user_id IS NULL', [userId]);
+      await db.query('UPDATE messages SET user_id = $1 WHERE user_id IS NULL', [userId]);
+    } catch (e) {
+      logger.debug('Failed to backfill user_id', e.message);
     }
 
     const filterAnswer = await askQuestion('\nSend to specific managerial roles? (Press Enter for YES, or type "all" to send to everyone): ');

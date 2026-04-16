@@ -92,6 +92,9 @@ OLLAMA_MODEL=llama3.1:8b
 DAILY_MESSAGE_LIMIT=20
 MESSAGES_PER_HOUR=5
 DEBUG=true
+
+SENDER_NAME="Jose"
+USER_ID="josebarato"
 ```
 
 ### 3. Initialize Database
@@ -252,6 +255,8 @@ npm install
 | DAILY_MESSAGE_LIMIT | 20 | Max messages per day |
 | MESSAGES_PER_HOUR | 5 | Max messages per hour |
 | DEBUG | true | Debug logging |
+| SENDER_NAME | Jose | The name injected into the message signature |
+| USER_ID | default_user | Used to tag DB entries logically inside contacts |
 
 ## License
 

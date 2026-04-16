@@ -13,6 +13,10 @@ if (fs.existsSync(userSettingsPath)) {
 }
 
 module.exports = {
+  user: {
+    senderName: process.env.SENDER_NAME || 'Jose',
+    userId: process.env.USER_ID || 'default_user'
+  },
   database: {
     host: process.env.DB_HOST || 'localhost',
     port: process.env.DB_PORT || 5432,

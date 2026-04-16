@@ -268,6 +268,7 @@ async function generatePersonalizedMessage(contact) {
     const prompt = `Generate a short, professional LinkedIn message to connect with this person. 
     Keep it under 150 characters. Be personalized based on their profile just one line of greeting. Base the main content on their headline, company, and experience.
     Always start the message with a greeting using their first name.
+    Do not use em-dashes and emojis.
     Name: ${contact.name}
     Headline: ${contact.headline || 'Not provided'}
     Company: ${contact.company || 'Not provided'}
@@ -283,7 +284,7 @@ async function generatePersonalizedMessage(contact) {
     "PMPeople AI-enabled EPPM platform aligning with all 40 PMI processes. You may find it valuable. I'd be glad to learn about your PM interests. 
     
     Regards,
-    Jose
+    ${config.user.senderName}
     https://www.pmpeople.ai"
     
     Generate only the message text with proper spacing and newlines, no explanations.`;
@@ -318,7 +319,7 @@ async function generatePersonalizedMessage(contact) {
     logger.error('Failed to generate message', { error: error.message });
     // Robust Fallback message
     const fallbackName = (contact.name || contact.fullName || 'there').split(' ')[0];
-    return `Hi ${fallbackName}, I'd like to connect with you on LinkedIn. Looking forward to networking!\n\nPMPeople AI-enabled EPPM platform aligning with all 40 PMI processes.You may find it valuable.\n\nRegards,\nJose\nhttps://www.pmpeople.ai`;
+    return `Hi ${fallbackName}, I'd like to connect with you on LinkedIn. Looking forward to networking!\n\nPMPeople AI-enabled EPPM platform aligning with all 40 PMI processes.You may find it valuable.\n\nRegards,\n${config.user.senderName}\nhttps://www.pmpeople.ai`;
   }
 }
 
