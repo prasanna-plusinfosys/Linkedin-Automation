@@ -6,10 +6,12 @@
   "scripts": {
     "start": "node src/index.js",
     "start-real": "node src/index-real.js",
+    "start-pagination": "node src/pagination.js",
     "serve": "node server.js",
     "debug-snapshot": "node src/utils/debugSnapshot.js",
     "test": "echo \"Error: no test specified\" && exit 1",
     "setup-db": "node src/database/setup.js",
+    "setup-pagination-db": "node src/database/pagination-setup.js",
     "dev": "node src/index.js"
   },
   "keywords": [

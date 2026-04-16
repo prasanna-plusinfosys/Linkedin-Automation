@@ -352,4 +352,5 @@ module.exports = {
   runMessageAgent,
   generatePersonalizedMessage,
   sendMessageViaLinkedIn,
+  classifyRole,
 };

@@ -2,7 +2,7 @@
 
 Automate LinkedIn message sending with local Ollama LLM, PostgreSQL tracking, and Vercel agent-browser.
 
-## Current Status: Phase 1.9 & 2.0 Complete 🚀
+## Current Status: Phase 2.1 Complete 🚀
 
 This project has evolved into a fully functional automation suite:
 - ✅ **Database Tracking**: PostgreSQL logs all contacts and messages.
@@ -11,6 +11,9 @@ This project has evolved into a fully functional automation suite:
 - ✅ **Robust Parsing**: Dual-parser handles both LinkedIn buttons and link-based message triggers.
 - ✅ **Human-Like Typing**: Advanced simulation with word-by-word typing, rhythmic pauses, and simulated typos/fixes.
 - ✅ **Anti-Blocking**: Random delays and rate limiting built-in.
+- ✅ **Role Filtering**: LLM-based classification filters contacts by executive/managerial roles.
+- ✅ **Multi-User Support**: `user_id` tracked on all contacts and messages via `.env`.
+- ✅ **Pagination Mode**: New memory-safe mode using the search page with hard pagination.
 
 ---
 
@@ -24,13 +27,22 @@ This project has evolved into a fully functional automation suite:
 - **Login**: Navigate to LinkedIn and log in manually in that Chrome instance.
 
 ### 2. Usage
-```bash
-# First, capture a snapshot of your network page
-agent-browser --cdp 9222 snapshot -i > doc4.md
 
-# Run the real browser automation
+#### Mode A — Connections Page (infinite scroll)
+```bash
+# Run on: linkedin.com/mynetwork/invite-connect/connections/
 npm run start-real
 ```
+
+#### Mode B — Search Page (paginated, memory-safe) ⭐ Recommended
+```bash
+# Navigate Chrome to:
+# https://www.linkedin.com/search/results/people/?network=%5B%22F%22%5D
+# Then run:
+npm run start-pagination
+```
+
+Pagination mode automatically remembers which page it left off on (stored in the DB).
 
 ### 3. Safety & Human Presence
 The automation now mimics human behavior using the following strategies:
@@ -134,19 +146,24 @@ npm start
 
 ```
 src/
-├── config.js                 # Configuration loader
-├── index.js                  # Main entry point
+├── config.js                      # Configuration loader (reads .env)
+├── index.js                       # Prototype / test entry point
+├── index-real.js                  # Mode A: Connections page automation
+├── pagination.js                  # Mode B: Paginated search automation
 ├── agents/
-│   └── orchestrator.js       # Agent orchestration
+│   ├── orchestrator.js            # Message generation, role filtering, modal flow
+│   └── contactParser.js           # DOM snapshot parsing, typing, modal helpers
 ├── browser/
-│   └── browserTool.js        # Browser automation tool
+│   └── browserTool.js             # agent-browser CLI wrapper (100 MB buffer)
 ├── database/
-│   ├── db.js                 # PostgreSQL connection
-│   ├── setup.js              # Schema setup
-│   └── queries.js            # Database queries
+│   ├── db.js                      # PostgreSQL connection pool
+│   ├── setup.js                   # Schema for contacts/messages tables
+│   ├── queries.js                 # Queries for Mode A tables
+│   ├── pagination-setup.js        # Schema for pagination_contacts/messages
+│   └── pagination-queries.js      # Queries + page state for Mode B
 └── utils/
-    ├── delays.js             # Random delay generators
-    └── logger.js             # Logging setup
+    ├── delays.js                  # Random delay generators
+    └── logger.js                  # Logging setup
 ```
 
 ## Logs
@@ -157,12 +174,18 @@ src/
 
 ## Database Tables
 
-- `contacts` - LinkedIn profiles
-- `messages` - Sent messages with tracking
-- `campaigns` - Message campaigns
-- `automation_logs` - Session logs
-- `rate_limits` - Rate limit tracking
-- `blocklist` - Blocked contacts
+### Mode A (Connections Page)
+- `contacts` — LinkedIn profiles messaged
+- `messages` — Sent messages with tracking
+- `campaigns` — Message campaigns
+- `automation_logs` — Session logs
+- `rate_limits` — Rate limit tracking
+- `blocklist` — Blocked contacts
+
+### Mode B (Pagination)
+- `pagination_contacts` — LinkedIn profiles messaged via pagination
+- `pagination_messages` — Messages sent in pagination mode
+- `pagination_state` — Current page number per user (auto-resumes)
 
 ## Testing Workflow
 
