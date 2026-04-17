@@ -266,14 +266,14 @@ async function main(userId, filterRoles) {
     logger.info(`📋 Session ID: ${sessionId}`);
     logger.info('═'.repeat(60));
 
-    // Resume from stored page
-    let currentPage = await pgQueries.getCurrentPage(userId);
-    logger.info(`📄 Resuming from page ${currentPage}`);
+    // Always start from page 1 per user request
+    let currentPage = 1;
+    logger.info(`📄 Starting fresh from page ${currentPage}`);
     logger.info(`ℹ️  Make sure Chrome/Brave is open at: ${SEARCH_URL}`);
     
     // Wait briefly for any pending page loads to settle
     logger.info('⏳ Waiting for page to stabilize...');
-    await randomDelay(5000, 7000);
+    await randomDelay(3000, 5000);
 
     while (true) {
       // Check daily limit
@@ -308,7 +308,11 @@ async function main(userId, filterRoles) {
 
       const toProcess = pageContacts.filter(c => !c.linkedinProfileUrl || unprocessedUrls.has(c.linkedinProfileUrl));
 
-      logger.info(`  Found ${pageContacts.length} contacts, ${toProcess.length} new (not in DB)`);
+      if (toProcess.length === 0) {
+        logger.info(`  ⏭️ All ${pageContacts.length} contacts on Page ${currentPage} already exist in the database! Skipping page entirely.`);
+      } else {
+        logger.info(`  Found ${pageContacts.length} total contacts, ${toProcess.length} new (not in DB) will be processed.`);
+      }
 
       for (const contact of toProcess) {
         const limitHit2 = await pgQueries.checkDailyLimitExceeded(config.automation.dailyMessageLimit);
